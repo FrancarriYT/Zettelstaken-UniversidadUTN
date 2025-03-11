@@ -21,14 +21,10 @@
             "id": "dad53899cab8dabc",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: workspace.json"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
@@ -89,7 +85,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "ad65efe9f3abbd0e",
@@ -174,7 +170,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 720.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,8 +184,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "600b5a931bc961df",
+  "active": "dad53899cab8dabc",
   "lastOpenFiles": [
+    "1- Notas en bruto/Conectivos Lógicos.md",
+    "1- Notas en bruto/el fran es gay.md",
+    "1- Notas en bruto/Lógica Proposicional.md",
+    "1- Notas en bruto/Prioridad de Conectivos Lógicos.md",
+    "1- Notas en bruto/Tipos de Proposiciones Compuestas.md",
+    "1- Notas en bruto/Lógica de Conectivos.md",
     "Zettelstaken-Universidad/Excalidraw/LógicaDeProposicioesAtómicas.md",
     "Zettelstaken-Universidad/Excalidraw",
     "Zettelstaken-Universidad/6- Notas completas",
@@ -210,13 +212,8 @@
     "Zettelstaken-Universidad/1- Notas en bruto/Lógica Proposicional.md",
     "Zettelstaken-Universidad/1- Notas en bruto/Lógica de Conectivos.md",
     "Zettelstaken-Universidad/1- Notas en bruto/Conectivos Lógicos.md",
-    "1- Notas en bruto/Prioridad de Conectivos Lógicos.md",
     "Excalidraw/LógicaDeProposicioesAtómicas.md",
-    "1- Notas en bruto/Lógica de Conectivos.md",
-    "1- Notas en bruto/Conectivos Lógicos.md",
     "4- Índices/Lógica y Estructuras Discretas.md",
-    "1- Notas en bruto/Lógica Proposicional.md",
-    "1- Notas en bruto/Tipos de Proposiciones Compuestas.md",
     "5- Plantillas/Plantilla Completa.md",
     "3- Etiquetas/Lógica.md",
     "2- Material fuente/Artículos/Sexo.md",
