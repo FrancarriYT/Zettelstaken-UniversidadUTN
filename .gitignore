@@ -1,0 +1,6 @@
+# Ignorar configuraciones locales de Obsidian
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/graph.json
+.obsidian/cache
+.obsidian/index.json
