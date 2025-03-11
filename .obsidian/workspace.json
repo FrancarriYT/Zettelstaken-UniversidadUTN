@@ -4,35 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "c6d76e806581e1aa",
+        "id": "d27e8eeaff50f21f",
         "type": "tabs",
         "children": [
           {
-            "id": "89b526c24b7277e0",
+            "id": "b6f07e52d5973218",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "dad53899cab8dabc",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "1- Notas en bruto/Lógica Proposicional.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json"
+              "icon": "lucide-file",
+              "title": "Lógica Proposicional"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -89,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 203.5
   },
   "right": {
     "id": "ad65efe9f3abbd0e",
@@ -174,7 +163,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 720.5
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,8 +178,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "600b5a931bc961df",
+  "active": "b6f07e52d5973218",
   "lastOpenFiles": [
+    "1- Notas en bruto/Lógica de Conectivos.md",
+    "1- Notas en bruto/Conectivos Lógicos.md",
+    "1- Notas en bruto/Lógica Proposicional.md",
+    "Excalidraw/LógicaDeProposicioesAtómicas.md",
+    "1- Notas en bruto/Prioridad de Conectivos Lógicos.md",
+    "2- Material fuente/Cuadernillos/1 Lógica UTN 2024.pdf",
+    "4- Índices/Lógica y Estructuras Discretas.md",
+    "1- Notas en bruto/Tipos de Proposiciones Compuestas.md",
+    "5- Plantillas/Fuente Completa.md",
+    "6- Notas completas/2025-03-11.md",
+    "1- Notas en bruto/Matrices cuadradas.md",
+    "3- Etiquetas/Lógica.md",
     "Zettelstaken-Universidad/Excalidraw/LógicaDeProposicioesAtómicas.md",
     "Zettelstaken-Universidad/Excalidraw",
     "Zettelstaken-Universidad/6- Notas completas",
@@ -204,23 +206,13 @@
     "Zettelstaken-Universidad/2- Material fuente/Videos",
     "Zettelstaken-Universidad/2- Material fuente/Podcasts",
     "Zettelstaken-Universidad/2- Material fuente/Papers",
-    "Zettelstaken-Universidad/2- Material fuente/Otros",
     "Zettelstaken-Universidad/1- Notas en bruto/Tipos de Proposiciones Compuestas.md",
     "Zettelstaken-Universidad/1- Notas en bruto/Prioridad de Conectivos Lógicos.md",
     "Zettelstaken-Universidad/1- Notas en bruto/Lógica Proposicional.md",
     "Zettelstaken-Universidad/1- Notas en bruto/Lógica de Conectivos.md",
     "Zettelstaken-Universidad/1- Notas en bruto/Conectivos Lógicos.md",
-    "1- Notas en bruto/Prioridad de Conectivos Lógicos.md",
-    "Excalidraw/LógicaDeProposicioesAtómicas.md",
-    "1- Notas en bruto/Lógica de Conectivos.md",
-    "1- Notas en bruto/Conectivos Lógicos.md",
-    "4- Índices/Lógica y Estructuras Discretas.md",
-    "1- Notas en bruto/Lógica Proposicional.md",
-    "1- Notas en bruto/Tipos de Proposiciones Compuestas.md",
     "5- Plantillas/Plantilla Completa.md",
-    "3- Etiquetas/Lógica.md",
     "2- Material fuente/Artículos/Sexo.md",
-    "5- Plantillas/Fuente Completa.md",
     "Excalidraw/Drawing 2025-03-05 18.48.48.excalidraw.md",
     "2025-03-05.md"
   ]
