@@ -8,31 +8,16 @@
         "type": "tabs",
         "children": [
           {
-            "id": "89b526c24b7277e0",
+            "id": "dad53899cab8dabc",
             "type": "leaf",
             "state": {
               "type": "graph",
               "state": {},
               "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "dad53899cab8dabc",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: workspace.json"
+              "title": "Vista gráfica"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -55,7 +40,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de archivos"
             }
           },
           {
@@ -174,22 +159,25 @@
       }
     ],
     "direction": "horizontal",
-    "width": 720.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "600b5a931bc961df",
+  "active": "dad53899cab8dabc",
   "lastOpenFiles": [
+    "1- Notas en bruto/plantilla completa.md",
+    "1- Notas en bruto/Tipos de Proposiciones Compuestas.md",
+    "1- Notas en bruto/Conectivos Lógicos.md",
     "Zettelstaken-Universidad/Excalidraw/LógicaDeProposicioesAtómicas.md",
     "Zettelstaken-Universidad/Excalidraw",
     "Zettelstaken-Universidad/6- Notas completas",
@@ -213,10 +201,8 @@
     "1- Notas en bruto/Prioridad de Conectivos Lógicos.md",
     "Excalidraw/LógicaDeProposicioesAtómicas.md",
     "1- Notas en bruto/Lógica de Conectivos.md",
-    "1- Notas en bruto/Conectivos Lógicos.md",
     "4- Índices/Lógica y Estructuras Discretas.md",
     "1- Notas en bruto/Lógica Proposicional.md",
-    "1- Notas en bruto/Tipos de Proposiciones Compuestas.md",
     "5- Plantillas/Plantilla Completa.md",
     "3- Etiquetas/Lógica.md",
     "2- Material fuente/Artículos/Sexo.md",
