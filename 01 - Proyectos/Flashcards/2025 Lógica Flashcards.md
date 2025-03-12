@@ -77,5 +77,5 @@ si... entonces
 ### Doble Implicación o Bicondicional (↔)
 ?
 Si y solo sí...
-> **Ejemplo:** Te ayudo si y solo si me ayudas.
-> **Formalización:** P ↔ Q <!--SR:!2025-03-13,1,246-->
+> **Ejemplo:** Te ayudo si y solo si me ayudas..
+> **Formalización:** P ↔ Q 
