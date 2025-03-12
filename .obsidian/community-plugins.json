@@ -1,7 +1,17 @@
 [
-  "obsidian-checklist-reset",
+  "obsidian-spaced-repetition",
+  "obsidian-smart-typography",
+  "obsidian-importer",
+  "settings-search",
+  "obsidian-completr",
+  "obsidian-icon-folder",
+  "url-into-selection",
   "obsidian-excalidraw-plugin",
-  "media-notes",
-  "tab-navigator",
-  "obsidian-git"
+  "tag-wrangler",
+  "recent-files-obsidian",
+  "obsidian-text-format",
+  "templater-obsidian",
+  "homepage",
+  "obsidian-advanced-slides",
+  "calendar"
 ]

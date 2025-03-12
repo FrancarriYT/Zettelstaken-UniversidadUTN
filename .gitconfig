@@ -1,0 +1,2 @@
+[filter "clean-sr"]
+    clean = sed '/<!--SR:.*-->/d'
