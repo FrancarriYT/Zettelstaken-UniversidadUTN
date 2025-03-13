@@ -33,7 +33,7 @@
         "order": 3
       },
       {
-        "rule": " - Notas en Bruto",
+        "rule": " - Notas en bruto",
         "icon": "BoBxsPencil",
         "for": "folders",
         "order": 4
@@ -57,16 +57,16 @@
         "order": 7
       },
       {
-        "rule": "- Archivado",
-        "icon": "BoBxsArchive",
-        "for": "folders",
-        "order": 9
-      },
-      {
         "rule": "- Notas finales",
         "icon": "BoBxsFile",
         "for": "everything",
         "order": 8
+      },
+      {
+        "rule": "- Archivado",
+        "icon": "BoBxsArchive",
+        "for": "folders",
+        "order": 9
       }
     ],
     "extraMargin": {

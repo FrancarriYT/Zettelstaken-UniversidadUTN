@@ -13,5 +13,9 @@
   "templater-obsidian",
   "homepage",
   "obsidian-advanced-slides",
-  "calendar"
+  "calendar",
+  "table-editor-obsidian",
+  "obsidian-git",
+  "media-notes",
+  "tab-navigator"
 ]

@@ -50,7 +50,7 @@
     "maximumInterval": 36525,
     "maxLinkFactor": 1,
     "dataStore": "NOTES",
-    "cardCommentOnSameLine": true,
+    "cardCommentOnSameLine": false,
     "showSchedulingDebugMessages": false,
     "showParserDebugMessages": false,
     "showDebugMessages": false
