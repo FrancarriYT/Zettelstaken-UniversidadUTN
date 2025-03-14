@@ -29,18 +29,24 @@
       "path": "05 - Notas en bruto/Lógica Proposicional.md"
     },
     {
+<<<<<<< Updated upstream
       "basename": "Pinillas",
       "path": "05 - Notas en bruto/Pinillas.md"
     },
     {
+=======
+>>>>>>> Stashed changes
       "basename": "Thomas, G. B. Cálculo, una variable. 12ª Ed",
       "path": "03 - Recursos/Libros/Thomas, G. B. Cálculo, una variable. 12ª Ed.md"
     },
     {
+<<<<<<< Updated upstream
       "basename": "20250314",
       "path": "06 - Diario/20250314.md"
     },
     {
+=======
+>>>>>>> Stashed changes
       "basename": "Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed",
       "path": "03 - Recursos/Libros/Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed.md"
     },
@@ -157,10 +163,13 @@
       "path": "05 - Notas en bruto/Prioridad de Conectivos Lógicos.md"
     },
     {
+<<<<<<< Updated upstream
       "basename": "Traslación y Reflexión de Gráficas",
       "path": "05 - Notas en bruto/Traslación y Reflexión de Gráficas.md"
     },
     {
+=======
+>>>>>>> Stashed changes
       "basename": "Lógica de Conectivos",
       "path": "05 - Notas en bruto/Lógica de Conectivos.md"
     },
