@@ -1,6 +1,7 @@
 {
   "recentFiles": [
     {
+<<<<<<< HEAD
       "basename": "20250313",
       "path": "06 - Diario/20250313.md"
     },
@@ -37,6 +38,24 @@
       "path": "05 - Notas en bruto/Funciones.md"
     },
     {
+=======
+      "basename": "Tizi",
+      "path": "04- Notas finales/Tizi.md"
+    },
+    {
+      "basename": "Lógica y Estructuras Discretas",
+      "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
+    },
+    {
+      "basename": "Conectivos Lógicos",
+      "path": "05 - Notas en bruto/Conectivos Lógicos.md"
+    },
+    {
+      "basename": "Funciones",
+      "path": "05 - Notas en bruto/Funciones.md"
+    },
+    {
+>>>>>>> 858a95246c7ec4694b8f18feaede577e5eed0e94
       "basename": "Coordenadas Cartesianas",
       "path": "05 - Notas en bruto/Coordenadas Cartesianas.md"
     },
@@ -49,12 +68,81 @@
       "path": "05 - Notas en bruto/Valor Absoluto.md"
     },
     {
+<<<<<<< HEAD
       "basename": "Lógica y Estructuras Discretas",
       "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
     },
     {
       "basename": "Intervalos e Inecuaciones",
       "path": "05 - Notas en bruto/Intervalos e Inecuaciones.md"
+=======
+      "basename": "Lógica Proposicional",
+      "path": "05 - Notas en bruto/Lógica Proposicional.md"
+    },
+    {
+      "basename": "Thomas, G. B. Cálculo, una variable. 12ª Ed",
+      "path": "03 - Recursos/Libros/Thomas, G. B. Cálculo, una variable. 12ª Ed.md"
+    },
+    {
+      "basename": "Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed",
+      "path": "03 - Recursos/Libros/Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed.md"
+    },
+    {
+      "basename": "Análisis Matemático I",
+      "path": "02 - Areas/indices/Análisis Matemático I.md"
+    },
+    {
+      "basename": "Matemática",
+      "path": "02 - Areas/etiquetas/Matemática.md"
+    },
+    {
+      "basename": "Lógica",
+      "path": "02 - Areas/etiquetas/Lógica.md"
+    },
+    {
+      "basename": "2025 Lógica Flashcards",
+      "path": "01 - Proyectos/Flashcards/2025 Lógica Flashcards.md"
+    },
+    {
+      "basename": "20250313",
+      "path": "06 - Diario/20250313.md"
+    },
+    {
+      "basename": "20250312",
+      "path": "06 - Diario/20250312.md"
+    },
+    {
+      "basename": "flashcards",
+      "path": "flashcards.md"
+    },
+    {
+      "basename": "LógicaDeProposicioesAtómicas",
+      "path": "Excalidraw/LógicaDeProposicioesAtómicas.md"
+    },
+    {
+      "basename": "Pasted image 20250312185850",
+      "path": "99 - Meta/attachments/Pasted image 20250312185850.png"
+    },
+    {
+      "basename": "Pasted image 20250312185736",
+      "path": "99 - Meta/attachments/Pasted image 20250312185736.png"
+    },
+    {
+      "basename": "FuncionRaizCuadrada",
+      "path": "99 - Meta/attachments/FuncionRaizCuadrada.png"
+    },
+    {
+      "basename": "Parábola",
+      "path": "99 - Meta/attachments/Parábola.png"
+    },
+    {
+      "basename": "FuncionLineal",
+      "path": "99 - Meta/attachments/FuncionLineal.png"
+    },
+    {
+      "basename": "Plantilla Completa con vease también",
+      "path": "99 - Meta/00 - Templates/Plantilla Completa con vease también.md"
+>>>>>>> 858a95246c7ec4694b8f18feaede577e5eed0e94
     },
     {
       "basename": "Plantilla Completa",
@@ -69,6 +157,13 @@
       "path": "05 - Notas en bruto/Matrices.md"
     },
     {
+<<<<<<< HEAD
+=======
+      "basename": "Matriz Triangular Inferior",
+      "path": "05 - Notas en bruto/Matriz Triangular Inferior.md"
+    },
+    {
+>>>>>>> 858a95246c7ec4694b8f18feaede577e5eed0e94
       "basename": "Matriz Cuadrada",
       "path": "05 - Notas en bruto/Matriz Cuadrada.md"
     },
@@ -115,6 +210,7 @@
     {
       "basename": "Tipos de Proposiciones Compuestas",
       "path": "05 - Notas en bruto/Tipos de Proposiciones Compuestas.md"
+<<<<<<< HEAD
     },
     {
       "basename": "(TEMPLATE) DAILY",
@@ -155,6 +251,8 @@
     {
       "basename": "Lógica",
       "path": "02 - Areas/etiquetas/Lógica.md"
+=======
+>>>>>>> 858a95246c7ec4694b8f18feaede577e5eed0e94
     }
   ],
   "omittedPaths": [],
