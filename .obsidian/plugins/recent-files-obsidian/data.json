@@ -1,41 +1,20 @@
 {
   "recentFiles": [
     {
-<<<<<<< Updated upstream
       "basename": "Tizi",
       "path": "04- Notas finales/Tizi.md"
-=======
-      "basename": "Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed",
-      "path": "03 - Recursos/Libros/Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed.md"
     },
     {
-      "basename": "1 Lógica UTN 2024",
-      "path": "03 - Recursos/Cuadernillos/1 Lógica UTN 2024.pdf"
-    },
-    {
-      "basename": "Análisis Matemático I",
-      "path": "02 - Areas/indices/Análisis Matemático I.md"
-    },
-    {
-      "basename": "Algebra y Geometría Analítica",
-      "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
-    },
-    {
-      "basename": "Funciones Pares e Impares",
-      "path": "05 - Notas en bruto/Funciones Pares e Impares.md"
-    },
-    {
-      "basename": "Parábola",
-      "path": "99 - Meta/attachments/Parábola.png"
->>>>>>> Stashed changes
-    },
-    {
-      "basename": "Funciones",
-      "path": "05 - Notas en bruto/Funciones.md"
+      "basename": "Lógica y Estructuras Discretas",
+      "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
     },
     {
       "basename": "Conectivos Lógicos",
       "path": "05 - Notas en bruto/Conectivos Lógicos.md"
+    },
+    {
+      "basename": "Funciones",
+      "path": "05 - Notas en bruto/Funciones.md"
     },
     {
       "basename": "Coordenadas Cartesianas",
@@ -50,10 +29,6 @@
       "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
     },
     {
-      "basename": "Lógica y Estructuras Discretas",
-      "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
-    },
-    {
       "basename": "Lógica Proposicional",
       "path": "05 - Notas en bruto/Lógica Proposicional.md"
     },
@@ -62,24 +37,18 @@
       "path": "03 - Recursos/Libros/Thomas, G. B. Cálculo, una variable. 12ª Ed.md"
     },
     {
-<<<<<<< Updated upstream
       "basename": "Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed",
       "path": "03 - Recursos/Libros/Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed.md"
     },
     {
       "basename": "Análisis Matemático I",
       "path": "02 - Areas/indices/Análisis Matemático I.md"
-=======
-      "basename": "Conectivos Lógicos",
-      "path": "05 - Notas en bruto/Conectivos Lógicos.md"
->>>>>>> Stashed changes
     },
     {
       "basename": "Matemática",
       "path": "02 - Areas/etiquetas/Matemática.md"
     },
     {
-<<<<<<< Updated upstream
       "basename": "Lógica",
       "path": "02 - Areas/etiquetas/Lógica.md"
     },
@@ -148,8 +117,6 @@
       "path": "05 - Notas en bruto/Matrices.md"
     },
     {
-=======
->>>>>>> Stashed changes
       "basename": "Matriz Triangular Inferior",
       "path": "05 - Notas en bruto/Matriz Triangular Inferior.md"
     },
@@ -200,49 +167,6 @@
     {
       "basename": "Tipos de Proposiciones Compuestas",
       "path": "05 - Notas en bruto/Tipos de Proposiciones Compuestas.md"
-<<<<<<< Updated upstream
-=======
-    },
-    {
-      "basename": "(TEMPLATE) DAILY",
-      "path": "99 - Meta/00 - Templates/(TEMPLATE) DAILY.md"
-    },
-    {
-      "basename": "(TEMPLATE) UNIQUE",
-      "path": "99 - Meta/00 - Templates/(TEMPLATE) UNIQUE.md"
-    },
-    {
-      "basename": "Matemática",
-      "path": "02 - Areas/etiquetas/Matemática.md"
-    },
-    {
-      "basename": "2025 Lógica Flashcards",
-      "path": "01 - Proyectos/Flashcards/2025 Lógica Flashcards.md"
-    },
-    {
-      "basename": "20250312",
-      "path": "06 - Diario/20250312.md"
-    },
-    {
-      "basename": "Pasted image 20250312185736",
-      "path": "99 - Meta/attachments/Pasted image 20250312185736.png"
-    },
-    {
-      "basename": "DAILY NOTE TEMP",
-      "path": "99 - Meta/00 - Templates/DAILY NOTE TEMP.md"
-    },
-    {
-      "basename": "Pasted image 20250312185850",
-      "path": "99 - Meta/attachments/Pasted image 20250312185850.png"
-    },
-    {
-      "basename": "flashcards",
-      "path": "flashcards.md"
-    },
-    {
-      "basename": "Lógica",
-      "path": "02 - Areas/etiquetas/Lógica.md"
->>>>>>> Stashed changes
     }
   ],
   "omittedPaths": [],
