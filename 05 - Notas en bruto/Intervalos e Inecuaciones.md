@@ -15,7 +15,7 @@ Los **intervalos** son subconjuntos de los números reales $(\mathbb{R})$ que re
 	-  $[a, b) = \{ x \in \mathbb{R} \mid a \leq x < b \}$
 	-  $(a, b] = \{ x \in \mathbb{R} \mid a < x \leq b \}$
 
-Las **inecuaciones** son desigualdades que involucran expresiones algebraicas y se resuelven para encontrar los valores de \(x\) que las satisfacen. Por ejemplo:
+Las **inecuaciones** son desigualdades que involucran expresiones algebraicas y se resuelven para encontrar los valores de $(x)$ que las satisfacen. Por ejemplo:
 
 - $(2x + 3 < 7)$ se resuelve como $(x < 2)$, lo que corresponde al intervalo $(-\infty, 2)$.
 - $(x^2 - 4 \geq 0)$ se resuelve como $(x \leq -2)$ o $(x \geq 2$), representado por $((-\infty, -2] \cup [2, \infty))$.

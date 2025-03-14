@@ -87,7 +87,7 @@ Una función puede **no ser par ni impar** si no cumple ninguna de las dos condi
 
 1. **Simplificación de integrales**:
    - Si $f(x)$ es par, entonces:
-     $$
+    $$
      \int_{-a}^{a} f(x) \, dx = 2 \int_{0}^{a} f(x) \, dx.
      $$
    - Si $f(x)$ es impar, entonces:
@@ -103,9 +103,8 @@ Una función puede **no ser par ni impar** si no cumple ninguna de las dos condi
 
 ## Véase también o relacionado
 - [[Funciones: Definición y Dominio]]
-- [[Simetría de Funciones]]
-- [[Gráficas de Funciones]]
-- [[Integrales de Funciones Pares e Impares]]
+
+
 
 ---
 #### Referencias
