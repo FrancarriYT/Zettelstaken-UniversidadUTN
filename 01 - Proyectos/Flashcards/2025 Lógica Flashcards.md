@@ -65,7 +65,8 @@ Y, pero, ,("coma")
 
 ### Disyunción (∨ o ⊻)
 ?
-O <!--SR:!2025-03-16,4,281-->  
+O
+<!--SR:!2025-03-28,11,281-->  
 
 #### Disyunción Incluyente (∨)
 > **Ejemplo:** Iré al cine o me quedaré en casa. (Podría hacer ambas)  
