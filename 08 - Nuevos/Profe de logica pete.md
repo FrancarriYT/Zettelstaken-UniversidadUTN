@@ -7,7 +7,7 @@ tags: []
 
 # Profe de logica pete
 Profe pete
-profe pete pelado
+profe pete pelado hijo 
 
 ---
 #### Vease también o relacionado
