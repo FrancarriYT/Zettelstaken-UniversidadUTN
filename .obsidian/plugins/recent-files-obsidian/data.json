@@ -1,12 +1,12 @@
 {
   "recentFiles": [
     {
-      "basename": "Profe de logica pete",
-      "path": "08 - Nuevos/Profe de logica pete.md"
+      "basename": "Matemática",
+      "path": "02 - Areas/etiquetas/Matemática.md"
     },
     {
-      "basename": "flashcards",
-      "path": "flashcards.md"
+      "basename": "Números Reales",
+      "path": "05 - Notas en bruto/Números Reales.md"
     },
     {
       "basename": "Análisis Matemático I",
@@ -17,16 +17,28 @@
       "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
     },
     {
+      "basename": "Matrices",
+      "path": "05 - Notas en bruto/Matrices.md"
+    },
+    {
+      "basename": "Profe de logica pete",
+      "path": "08 - Nuevos/Profe de logica pete.md"
+    },
+    {
+      "basename": "20250318",
+      "path": "06 - Diario/20250318.md"
+    },
+    {
+      "basename": "flashcards",
+      "path": "flashcards.md"
+    },
+    {
       "basename": "Lógica",
       "path": "02 - Areas/etiquetas/Lógica.md"
     },
     {
       "basename": "Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed",
       "path": "03 - Recursos/Libros/Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed.md"
-    },
-    {
-      "basename": "Números Reales",
-      "path": "05 - Notas en bruto/Números Reales.md"
     },
     {
       "basename": "Matriz Triangular Superior",
@@ -39,14 +51,6 @@
     {
       "basename": "Matriz Nula",
       "path": "05 - Notas en bruto/Matriz Nula.md"
-    },
-    {
-      "basename": "Matrices",
-      "path": "05 - Notas en bruto/Matrices.md"
-    },
-    {
-      "basename": "Matemática",
-      "path": "02 - Areas/etiquetas/Matemática.md"
     },
     {
       "basename": "20250312",
@@ -66,9 +70,9 @@
     }
   ],
   "omittedPaths": [],
+  "maxLength": null,
+  "openType": "tab",
   "omittedTags": [],
   "updateOn": "file-open",
-  "omitBookmarks": false,
-  "maxLength": null,
-  "openType": "tab"
+  "omitBookmarks": false
 }
