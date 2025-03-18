@@ -27,7 +27,8 @@ Las matrices se clasifican en los siguientes tipos:
 - [[Matriz Cuadrada]] (Posee subclasificaciones]
 - [[Matriz Nula]]
 - [[Matriz Fila y Matriz Columna]]
-
+- [[Matriz Diagonal y Matriz Escalar]]
+- [[Matriz Identidad]]
 
 
 ---
