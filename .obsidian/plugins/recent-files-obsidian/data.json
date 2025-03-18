@@ -1,12 +1,44 @@
 {
   "recentFiles": [
     {
+      "basename": "Matriz Transpuesta",
+      "path": "Matriz Transpuesta.md"
+    },
+    {
       "basename": "Operaciones con Matrices",
-      "path": "Operaciones con Matrices.md"
+      "path": "05 - Notas en bruto/Operaciones con Matrices.md"
+    },
+    {
+      "basename": "Matrices",
+      "path": "05 - Notas en bruto/Matrices.md"
     },
     {
       "basename": "Matriz Identidad",
       "path": "05 - Notas en bruto/Matriz Identidad.md"
+    },
+    {
+      "basename": "flashcards",
+      "path": "flashcards.md"
+    },
+    {
+      "basename": "Matriz Diagonal y Matriz Escalar",
+      "path": "05 - Notas en bruto/Matriz Diagonal y Matriz Escalar.md"
+    },
+    {
+      "basename": "Matriz Fila y Matriz Columna",
+      "path": "05 - Notas en bruto/Matriz Fila y Matriz Columna.md"
+    },
+    {
+      "basename": "Matemática",
+      "path": "02 - Areas/etiquetas/Matemática.md"
+    },
+    {
+      "basename": "Análisis Matemático I",
+      "path": "02 - Areas/indices/Análisis Matemático I.md"
+    },
+    {
+      "basename": "20250318",
+      "path": "06 - Diario/20250318.md"
     },
     {
       "basename": "Intervalos e Inecuaciones",
@@ -37,10 +69,6 @@
       "path": "05 - Notas en bruto/Lógica Proposicional.md"
     },
     {
-      "basename": "Matrices",
-      "path": "05 - Notas en bruto/Matrices.md"
-    },
-    {
       "basename": "Matriz Cuadrada",
       "path": "05 - Notas en bruto/Matriz Cuadrada.md"
     },
@@ -61,24 +89,12 @@
       "path": "05 - Notas en bruto/Números Reales.md"
     },
     {
-      "basename": "Matriz Diagonal y Matriz Escalar",
-      "path": "05 - Notas en bruto/Matriz Diagonal y Matriz Escalar.md"
-    },
-    {
-      "basename": "Matriz Fila y Matriz Columna",
-      "path": "05 - Notas en bruto/Matriz Fila y Matriz Columna.md"
-    },
-    {
       "basename": "Matriz Nula",
       "path": "05 - Notas en bruto/Matriz Nula.md"
     },
     {
       "basename": "Matriz Triangular Inferior",
       "path": "05 - Notas en bruto/Matriz Triangular Inferior.md"
-    },
-    {
-      "basename": "flashcards",
-      "path": "flashcards.md"
     },
     {
       "basename": "Matriz Triangular Superior",
@@ -93,20 +109,8 @@
       "path": "08 - Nuevos/Tipos de Matrices.md"
     },
     {
-      "basename": "Análisis Matemático I",
-      "path": "02 - Areas/indices/Análisis Matemático I.md"
-    },
-    {
-      "basename": "Matemática",
-      "path": "02 - Areas/etiquetas/Matemática.md"
-    },
-    {
       "basename": "Profe de logica pete",
       "path": "08 - Nuevos/Profe de logica pete.md"
-    },
-    {
-      "basename": "20250318",
-      "path": "06 - Diario/20250318.md"
     },
     {
       "basename": "Lógica",
