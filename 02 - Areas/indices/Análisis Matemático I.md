@@ -40,6 +40,7 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 - **Concepto clave**: Derivadas, rectas tangentes y aplicaciones.
 - Contenido:
 	- [[Recta Secante y Tangente]]
+	- [[Tangentes]]
 	- [[Derivada de una Función]]
 	- [[Interpretación Geométrica de la Derivada]]
 	- [[Derivadas Laterales]]

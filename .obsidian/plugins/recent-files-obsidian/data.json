@@ -1,12 +1,48 @@
 {
   "recentFiles": [
     {
-      "basename": "20250318",
-      "path": "06 - Diario/20250318.md"
+      "basename": "Recta Secante y Tangente",
+      "path": "05 - Notas en bruto/Recta Secante y Tangente.md"
+    },
+    {
+      "basename": "Análisis Matemático I",
+      "path": "02 - Areas/indices/Análisis Matemático I.md"
+    },
+    {
+      "basename": "Derivada de una Función",
+      "path": "08 - Nuevos/Derivada de una Función.md"
+    },
+    {
+      "basename": "Tangentes",
+      "path": "08 - Nuevos/Tangentes.md"
+    },
+    {
+      "basename": "Lógica y Estructuras Discretas",
+      "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
     },
     {
       "basename": "Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed",
       "path": "03 - Recursos/Libros/Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed.md"
+    },
+    {
+      "basename": "Profe de logica pete",
+      "path": "08 - Nuevos/Profe de logica pete.md"
+    },
+    {
+      "basename": "Tipos de Matrices",
+      "path": "08 - Nuevos/Tipos de Matrices.md"
+    },
+    {
+      "basename": "Operaciones con Matrices",
+      "path": "05 - Notas en bruto/Operaciones con Matrices.md"
+    },
+    {
+      "basename": "Matriz Identidad",
+      "path": "05 - Notas en bruto/Matriz Identidad.md"
+    },
+    {
+      "basename": "20250318",
+      "path": "06 - Diario/20250318.md"
     },
     {
       "basename": "Thomas, G. B. Cálculo, una variable. 12ª Ed",
@@ -21,36 +57,8 @@
       "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
     },
     {
-      "basename": "Tipos de Matrices",
-      "path": "08 - Nuevos/Tipos de Matrices.md"
-    },
-    {
-      "basename": "Análisis Matemático I",
-      "path": "02 - Areas/indices/Análisis Matemático I.md"
-    },
-    {
-      "basename": "Matemática",
-      "path": "02 - Areas/etiquetas/Matemática.md"
-    },
-    {
-      "basename": "Profe de logica pete",
-      "path": "08 - Nuevos/Profe de logica pete.md"
-    },
-    {
-      "basename": "20250318",
-      "path": "06 - Diario/20250318.md"
-    },
-    {
       "basename": "Lógica",
       "path": "02 - Areas/etiquetas/Lógica.md"
-    },
-    {
-      "basename": "Lógica y Estructuras Discretas",
-      "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
-    },
-    {
-      "basename": "Análisis Matemático I",
-      "path": "02 - Areas/indices/Análisis Matemático I.md"
     },
     {
       "basename": "Calendario",
@@ -63,10 +71,6 @@
     {
       "basename": "20250317",
       "path": "06 - Diario/20250317.md"
-    },
-    {
-      "basename": "Profe de logica pete",
-      "path": "08 - Nuevos/Profe de logica pete.md"
     },
     {
       "basename": "Coordenadas Cartesianas",
@@ -195,22 +199,6 @@
     {
       "basename": "Fuente Completa",
       "path": "99 - Meta/00 - Templates/Fuente Completa.md"
-    },
-    {
-      "basename": "(TEMPLATE) UNIQUE",
-      "path": "99 - Meta/00 - Templates/(TEMPLATE) UNIQUE.md"
-    },
-    {
-      "basename": "(TEMPLATE) DAILY",
-      "path": "99 - Meta/00 - Templates/(TEMPLATE) DAILY.md"
-    },
-    {
-      "basename": "DAILY NOTE TEMP",
-      "path": "99 - Meta/00 - Templates/DAILY NOTE TEMP.md"
-    },
-    {
-      "basename": "Matriz Nula",
-      "path": "05 - Notas en bruto/Matriz Nula.md"
     }
   ],
   "omittedPaths": [],
