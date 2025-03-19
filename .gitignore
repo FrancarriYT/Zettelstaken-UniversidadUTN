@@ -4,7 +4,6 @@
 .obsidian/graph.json
 .obsidian/cache/
 .obsidian/index.json
-.obsidian/plugins/recent-files-obsidian/data.json
 
 # Ignorar archivos de caché y de sistema
 .DS_Store
@@ -15,3 +14,4 @@ Thumbs.db
 *.swp
 *.tmp
 .obsidian/plugins/recent-files-obsidian/data.json
+/.obsidian/plugins/recent-files-obsidian
