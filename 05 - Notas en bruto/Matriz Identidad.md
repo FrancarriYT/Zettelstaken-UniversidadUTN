@@ -11,10 +11,10 @@ Es una matriz escalar cuyos elementos de la diagonal principal son igual a 1
 
 Ejemplos:
 
-	 $I_{2} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}$
+	 $I_{2} = \begin{bmatrix} \color{green}1 & 0 \\ 0 & \color{green}1 \end{bmatrix}$
 	 
 
-     $I_{3} = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}$
+     $I_{3} = \begin{bmatrix} \color{green}1 & 0 & 0 \\ 0 & \color{green}1 & 0 \\ 0 & 0 & \color{green}1 \end{bmatrix}$
 
 ---
 #### Vease también o relacionado
