@@ -2,6 +2,15 @@
 .obsidian/workspace
 .obsidian/workspace.json
 .obsidian/graph.json
-.obsidian/cache
+.obsidian/cache/
 .obsidian/index.json
 .obsidian/plugins/recent-files-obsidian/data.json
+
+# Ignorar archivos de caché y de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos de respaldo y notas temporales
+*.bak
+*.swp
+*.tmp
