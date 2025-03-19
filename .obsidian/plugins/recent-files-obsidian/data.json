@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "TiposFunciones",
+      "path": "Excalidraw/TiposFunciones.excalidraw"
+    },
+    {
+      "basename": "20250319",
+      "path": "06 - Diario/20250319.md"
+    },
+    {
+      "basename": "Matriz Fila y Matriz Columna",
+      "path": "05 - Notas en bruto/Matriz Fila y Matriz Columna.md"
+    },
+    {
       "basename": "Lógica y Estructuras Discretas",
       "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
     },
@@ -153,10 +165,6 @@
       "path": "06 - Diario/20250314.md"
     },
     {
-      "basename": "Matriz Fila y Matriz Columna",
-      "path": "05 - Notas en bruto/Matriz Fila y Matriz Columna.md"
-    },
-    {
       "basename": "Matriz Triangular Inferior",
       "path": "05 - Notas en bruto/Matriz Triangular Inferior.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "Plantilla Completa con vease también",
       "path": "99 - Meta/00 - Templates/Plantilla Completa con vease también.md"
-    },
-    {
-      "basename": "Plantilla Completa",
-      "path": "99 - Meta/00 - Templates/Plantilla Completa.md"
-    },
-    {
-      "basename": "Fuente Completa",
-      "path": "99 - Meta/00 - Templates/Fuente Completa.md"
     }
   ],
   "omittedPaths": [],
