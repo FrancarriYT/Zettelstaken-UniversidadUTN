@@ -15,6 +15,9 @@ a & \text{si } a \geq 0, \\
 -a & \text{si } a < 0.
 \end{cases}
 $$
+    $|x| = \text{Distancia de x al Origen }$
+
+     $|x - y| = \text{Distancia de x e y }$
 
 En otras palabras, el valor absoluto representa la distancia de un número al cero en la recta real, sin importar su dirección. Por ejemplo:
 - $(|5| = 5)$
