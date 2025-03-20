@@ -1,8 +1,52 @@
 {
   "recentFiles": [
     {
+      "basename": "Matemática",
+      "path": "02 - Areas/etiquetas/Matemática.md"
+    },
+    {
+      "basename": "Funciones Inversas",
+      "path": "08 - Nuevos/Funciones Inversas.md"
+    },
+    {
       "basename": "Análisis Matemático I",
       "path": "02 - Areas/indices/Análisis Matemático I.md"
+    },
+    {
+      "basename": "Funciones",
+      "path": "05 - Notas en bruto/Funciones.md"
+    },
+    {
+      "basename": "FuncionInversa",
+      "path": "99 - Meta/attachments/FuncionInversa.png"
+    },
+    {
+      "basename": "Función Inyectiva, Sobreyectiva y Biyectiva",
+      "path": "05 - Notas en bruto/Función Inyectiva, Sobreyectiva y Biyectiva.md"
+    },
+    {
+      "basename": "Composición de Funciones (F. Compuesta)",
+      "path": "05 - Notas en bruto/Composición de Funciones (F. Compuesta).md"
+    },
+    {
+      "basename": "Matriz Cuadrada",
+      "path": "05 - Notas en bruto/Matriz Cuadrada.md"
+    },
+    {
+      "basename": "Operaciones con Funciones",
+      "path": "05 - Notas en bruto/Operaciones con Funciones.md"
+    },
+    {
+      "basename": "Operaciones con Matrices",
+      "path": "05 - Notas en bruto/Operaciones con Matrices.md"
+    },
+    {
+      "basename": "flashcards",
+      "path": "flashcards.md"
+    },
+    {
+      "basename": "Conectivos Lógicos",
+      "path": "05 - Notas en bruto/Conectivos Lógicos.md"
     },
     {
       "basename": "20250320",
@@ -27,10 +71,6 @@
     {
       "basename": "20250317",
       "path": "06 - Diario/20250317.md"
-    },
-    {
-      "basename": "Operaciones con Funciones",
-      "path": "05 - Notas en bruto/Operaciones con Funciones.md"
     }
   ],
   "omittedPaths": [],
