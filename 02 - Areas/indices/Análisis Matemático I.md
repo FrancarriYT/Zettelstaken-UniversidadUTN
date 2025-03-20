@@ -9,7 +9,7 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 - Contenido:
 	- [[Números Reales]]
 	- [[Intervalos e Inecuaciones]]
-	- [[05 - Notas en bruto/Valor Absoluto]]
+	- [[Valor Absoluto]]
 	- [[Coordenadas Cartesianas]]
 	- [[Funciones]]
 	- [[Funciones Pares e Impares]]
