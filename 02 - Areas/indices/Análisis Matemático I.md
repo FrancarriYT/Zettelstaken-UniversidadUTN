@@ -15,8 +15,7 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 	- [[Funciones Pares e Impares]]
 	- [[Traslación y Reflexión de Gráficas]]
 	- [[Funciones Inversas]]
-	- [[Funciones Algebraicas y Trascendentes]]
-	- [[Funciones Potenciales, Racionales, Exponenciales, Logarítmicas, Trigonométricas e Hiperbólicas]]
+	- [[Funciones Monótonas, Signo, Parte Entera, Mantisa, Hiperbólicas]]
 
 ---
 

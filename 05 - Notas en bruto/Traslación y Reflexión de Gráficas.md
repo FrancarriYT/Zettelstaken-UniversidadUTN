@@ -45,3 +45,21 @@ $$( f(x) = \sqrt{X} )-  a -   (f(x) \sqrt{-X}) $$
 
 - 𝑦 = −𝑓(𝑥) → reflexión respecto al eje x
 $$ (f(x) = \sqrt{X}) -  a -  ( f(x) -\sqrt{X}) $$ ![[Pasted image 20250319172125.png|300]] 
+
+
+
+## Conjunto o Intervalo de Positividad 
+
+El Conjunto o Intervalo de Positividad es aquel intervalo  
+o aquellos intervalos (de la variable independiente x) en  
+el que o en los que la función es positiva.  
+
+$$ \mathbb{C+} = \begin{Bmatrix} x : x \in Domf \wedge f(x) > 0 \\ \end{Bmatrix}$$
+
+## Conjunto o Intervalo de Negatividad
+
+El Conjunto o Intervalo de Negatividad es aquel intervalo o  
+aquellos intervalos (de la variable independiente x) en el que  
+o en los que la función es negativa.
+
+$$\mathbb{C-} = \begin{Bmatrix} x : x \in Domf \wedge f(x) < 0 \\ \end{Bmatrix}$$ 

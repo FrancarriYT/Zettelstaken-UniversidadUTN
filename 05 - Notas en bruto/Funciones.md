@@ -89,6 +89,8 @@ Para evaluar una función en un punto específico, sustituimos el valor de $x$ e
 
 Una curva en el plano cartesiano es la gráfica de una función si y solo si **ninguna recta vertical** corta la curva más de una vez. Esto garantiza que cada valor de $x$ tiene un único valor de $f(x)$ y que la función cumple el principio de unicidad.
 
+
+
 ---
 
 ## Véase también o relacionado
