@@ -27,7 +27,9 @@ $a) E(2;4)$
 $x_{1} = a+r = 2+4 = 6$
 $x_{2} = a-r = 2-4 = -2$
 $\Rightarrow I = (-2,6)$
-$\Rightarrow |x-2|<4$
+$* |x-a| < r$
+$\Rightarrow E=|x-2|<4$
+
 
 # Entorno Reducido ($E\text{' } \text{o } E^*$)
 
@@ -46,7 +48,7 @@ $b) E^* (-2; 0,5)$
 $x_{1} = a+r = -2+0,5 = -1,5$
 $x_{2} = a-r = -2-0,5 = -2.5$
 $\Rightarrow I = (-2,5 ; -2)u(-2;-1,5)  \text{ (No estoy seguro si tiene que estar I) }$
-$\Rightarrow 0<|x+2|<0,5$
+$\Rightarrow E^* = 0<|x+2|<0,5$
 
 
 ---
