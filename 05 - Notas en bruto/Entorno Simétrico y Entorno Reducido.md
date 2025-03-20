@@ -21,6 +21,14 @@ $$(a - h, a + h)$$
 
      $(a - h, a + h) = E_{(a , h)}$
 
+Ejemplo:
+$a) E(2;4)$
+
+$x_{1} = a+r = 2+4 = 6$
+$x_{2} = a-r = 2-4 = -2$
+$\Rightarrow I = (-2,6)$
+$\Rightarrow |x-2|<4$
+
 # Entorno Reducido ($E\text{' } \text{o } E^*$)
 
 Es un entorno en el cual se excluye el centro $a$.
@@ -33,7 +41,12 @@ $$E^*(a;h) = \left\{ x \mid x \in \mathbb{R} \wedge 0 < |x - a| < h \right\}$$
 
 $$ x ∈ \mathbb{R} \Leftrightarrow 0 < |x - a| < h$$
 
+$b) E^* (-2; 0,5)$
 
+$x_{1} = a+r = -2+0,5 = -1,5$
+$x_{2} = a-r = -2-0,5 = -2.5$
+$\Rightarrow I = (-2,5 ; -2)u(-2;-1,5)  \text{ (No estoy seguro si tiene que estar I) }$
+$\Rightarrow 0<|x+2|<0,5$
 
 
 ---
