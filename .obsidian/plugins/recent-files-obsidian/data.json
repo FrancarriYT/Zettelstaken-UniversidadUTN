@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Análisis Matemático I",
+      "path": "02 - Areas/indices/Análisis Matemático I.md"
+    },
+    {
+      "basename": "20250320",
+      "path": "06 - Diario/20250320.md"
+    },
+    {
       "basename": "20250318",
       "path": "06 - Diario/20250318.md"
     },
@@ -27,10 +35,6 @@
     {
       "basename": "()",
       "path": "08 - Nuevos/().md"
-    },
-    {
-      "basename": "Análisis Matemático I",
-      "path": "02 - Areas/indices/Análisis Matemático I.md"
     }
   ],
   "omittedPaths": [],
