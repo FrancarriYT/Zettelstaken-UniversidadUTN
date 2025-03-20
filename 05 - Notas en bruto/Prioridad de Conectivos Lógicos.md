@@ -2,7 +2,7 @@
 
 Status: #Kid 
 
-Tags: [[Lógica y Estructuras Discretas]] [[Lógica Proposicional]]
+Tags: [[Lógica y Estructuras Discretas]] [[Lógica]]
 
 # Prioridad de Conectivos Lógicos
 
