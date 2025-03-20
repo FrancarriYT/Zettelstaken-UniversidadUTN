@@ -12,6 +12,6 @@ Un **Razonamiento** es una proposición compuesta con la siguiente forma: 𝑃1 
 
 ---
 #### Véase también o relacionado
-
+[[Reglas de Inferencia]]
 
 #### Referencias

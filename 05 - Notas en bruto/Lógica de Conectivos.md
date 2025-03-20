@@ -66,7 +66,7 @@ Si apruebo el primer parcial de lógica, entonces no rindo el recuperatorio del 
 
 ### Vease también
 
-- Lógica de árbol de proposiciones (Gráfico): [[LógicaDeProposicioesAtómicas]]
+- Lógica de árbol de proposiciones (Gráfico): [[Lógica De Proposicioes Atómicas]]
 ### Referencias  
 
 - [[1 Lógica UTN 2024.pdf]]
