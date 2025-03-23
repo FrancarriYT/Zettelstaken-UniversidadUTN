@@ -6,7 +6,7 @@ tags: []
 **Etiquetas**: [[Análisis Matemático I]]
 
 # Definición de Límite
-
+![[LimiteImagen.png]]
 ## Introducción
 
 En cálculo, el concepto de **límite** es fundamental para entender cómo las funciones se comportan cuando la variable independiente se acerca a un valor específico. Los límites nos permiten analizar el comportamiento de una función cerca de un punto, incluso si la función no está definida en ese punto (Cuando la función TIENDE a ese punto).
@@ -25,16 +25,55 @@ $$
 $$
 
 En términos más simples, esto significa que podemos hacer que $f(x)$ esté tan cerca de $L$ como queramos, tomando $x$ suficientemente cerca de $a$, pero sin que $x$ sea igual a $a$.
+![[LímiteConEpsilonYDelta.png]]
+## Definición Simbólica Lógica
+La definición formal de límite se expresa de dos maneras equivalentes:
 
+1. **Usando entornos**:
+   $$
+   \lim_{x \to c} f(x) = L \iff \forall \epsilon > 0, \, \exists \delta > 0 \text{ / } \forall x \in D_f \land x \in E^*(c, \delta) \implies f(x) \in E(L, \epsilon)
+   $$
+
+2. **Usando desigualdades**:
+   $$
+   \lim_{x \to c} f(x) = L \iff \forall \epsilon > 0, \, \exists \delta > 0 \text{ / } \forall x \in D_f \land 0 < |x - c| < \delta \implies |f(x) - L| < \epsilon
+   $$
+
+Explicación: 
+1. **$\forall \epsilon > 0$**: Para cualquier valor positivo de $\epsilon$ (por pequeño que sea).  
+2. **$\exists \delta > 0$**: Existe un valor positivo de $\delta$ que depende de $\epsilon$.  
+3. **$\forall x \in D_f \land x \in E^*(c, \delta)$**: Para todo $x$ en el dominio de $f$ que esté en el entorno reducido de $c$ (es decir, $0 < |x - c| < \delta$).  
+4. **$\implies f(x) \in E(L, \epsilon)$**: Entonces $f(x)$ estará en el entorno de $L$ (es decir, $|f(x) - L| < \epsilon$).
 ## Interpretación Geométrica
 
-La definición de límite se puede visualizar geométricamente:
+La definición se visualiza mediante dos "entornos":  
+1. **Entorno reducido en $X$**:  
+   $$E^*(c, \delta) = \{x \in \mathbb{R} \mid 0 < |x - c| < \delta\}$$  
+   - Define qué tan cerca debe estar $x$ de $c$, excluyendo $c$ mismo.  
 
-- **Entorno de $a$**: Un intervalo $(a - \delta, a + \delta)$ alrededor de $a$.
-- **Entorno de $L$**: Un intervalo $(L - \epsilon, L + \epsilon)$ alrededor de $L$.
+2. **Entorno en $Y$**:  
+   $$E(L, \epsilon) = \{y \in \mathbb{R} \mid |y - L| < \epsilon\}$$  
+   - Define qué tan cerca debe estar $f(x)$ de $L$.
 
-Si para cualquier $\epsilon > 0$ podemos encontrar un $\delta > 0$ tal que todos los valores de $f(x)$ estén dentro del entorno de $L$ cuando $x$ está en el entorno de $a$, entonces el límite existe y es $L$.
+**Relación**: Para todo $\epsilon > 0$, existe un $\delta > 0$ tal que si $x$ está en el entorno reducido de $c$, entonces $f(x)$ está en el entorno de $L$.
+## Épsilon y Delta
 
+### 1. Papel de $\epsilon$ (Precisión Deseada)
+- **Objetivo**: Asegurar que $f(x)$ esté arbitrariamente cerca de $L$.  
+- **Ejemplo**: Si $\epsilon = 0.01$, queremos que $f(x)$ esté entre $L - 0.01$ y $L + 0.01$.  
+- **Nota**: $\epsilon$ es elegido por la persona que resuelve y puede ser tan pequeño como se desee.
+
+### 2. Papel de $\delta$ (Control de la Distancia)
+- **Objetivo**: Encontrar una distancia $\delta$ alrededor de $c$ que garantice que $f(x)$ cumple con el $\epsilon$ dado.  
+- **Ejemplo**: Si $\delta = 0.005$, todos los $x$ en $(c - 0.005, c + 0.005)$ (excepto $c$) harán que $f(x)$ esté dentro de $\epsilon = 0.01$.  
+- **Nota**: $\delta$ depende de $\epsilon$ y de la función $f(x)$.
+
+### 3. Entorno Reducido
+- **Definición**:  
+  $$E^*(c, \delta) = \{x \in \mathbb{R} \mid 0 < |x - c| < \delta\}$$  
+- **Importancia**: El límite ignora el valor de $f(c)$ (si existe), centrándose en el comportamiento **alrededor** de $c$.
+
+---
 ## Ejemplo 1: Límite de una Función Polinómica
 
 Consideremos la función $f(x) = x^2 - x + 2$. Queremos encontrar:
@@ -52,7 +91,7 @@ Solución:
    $$
    \lim_{x \to 2} f(x) = f(2) = 4
    $$
-
+![[LímitePolinomicoEjemplo.png]]
 ## Propiedades de los Límites
 
 1. **Límite de una constante**:
