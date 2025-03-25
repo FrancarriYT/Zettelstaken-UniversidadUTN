@@ -19,4 +19,5 @@ Tags: [[Lógica y Estructuras Discretas]] [[Lógica]]
 
 - [[Lógica de Conectivos]]
 - [[Conectivos Lógicos]]
+- [[Leyes Lógicas]]
 - [[1 Lógica UTN 2024.pdf]]
