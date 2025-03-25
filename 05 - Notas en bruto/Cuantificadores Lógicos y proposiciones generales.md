@@ -4,7 +4,7 @@
 
 **Etiquetas**: [[Lógica y Estructuras Discretas]] [[02 - Areas/etiquetas/Lógica]]
 
-# Cuantificar
+# Cuantificación y proposiciones generales
 
 Cuantificar es decir cuantos elementos de una proposición cumplen el enunciado.
 En estos cuantificadores se usan palabras como “todos, algunos, algún, existen un, al menos un, ninguno”
