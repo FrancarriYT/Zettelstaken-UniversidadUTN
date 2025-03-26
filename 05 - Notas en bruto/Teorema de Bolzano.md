@@ -48,11 +48,7 @@ El Teorema de Bolzano es un **caso particular** del Teorema del Valor Intermedio
 3. **Generalización**: Es la versión "raíz cero" del Teorema del Valor Intermedio
 
 ---
-### Véase también
-- [[Teorema del Valor Intermedio (TVI)]]
-- [[Continuidad de Funciones]]
-
----
 #### Vease también o relacionado
 - [[Teorema del Valor Intermedio (TVI)]]
+- [[Continuidad de Funciones]]
 #### Referencias
