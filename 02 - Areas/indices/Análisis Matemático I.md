@@ -32,9 +32,10 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 	- [[Límites Trigonométricos Fundamentales]]
 	- [[Asíntotas Horizontales]]
 	- [[Límites Infinitos al Infinito]]
+	- [[Teorema del Valor Intermedio (TVI)]]
 	- [[Teorema de Bolzano]]
 	- [[Teorema de Weierstrass]]
-	- [[Teorema del Valor Intermedio]]
+
 
 ---
 
