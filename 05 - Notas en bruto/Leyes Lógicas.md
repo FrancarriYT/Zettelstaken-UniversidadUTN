@@ -1,27 +1,114 @@
 ---
-date: 2025-03-18T21:20
+date: 2025-03-25T17:06
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Lógica y Estructuras Discretas]] [[02 - Areas/etiquetas/Lógica]]  
-
+**Etiquetas**: [[Lógica y Estructuras Discretas]]
 
 # Leyes Lógicas
 
-Ciertas tautologías son muy útiles y originan las denominadas **leyes lógicas**. Algunas leyes lógicas son:
+## Equivalencias Lógicas
 
-## 🔹Doble Negación: ¬(¬p)↔p
-## 🔹Simplificación Conjuntiva: p∧q⇒p
-## 🔹Adición Disyuntiva: p⇒p∨q
-## 🔹Conmutatividad de la Conjunción: p∧q↔q∧p
-## 🔹Asociatividad de la Disyunción: (p∨q)∨r↔p∨(q∨r)
-## 🔹Distributividad de la disyunción: (p∧q)∨r↔(p∨r)∧(q∨r)
-## 🔹Contraposición: (p→q)↔(¬q→¬p)
-## 🔹Negación del condicional: ¬(p→q)↔p∧¬q
-## 🔹Ley de Morgan (para la disyunción): ¬(p∨q)↔¬p∧¬q
-## 🔹Reducción al absurdo ( en un condicional): (p→q)↔(p∧¬q→r∧¬r)
-## 🔹Equivalencia del bicondicional: (p↔q)↔(p→q)∧(q→p)
----
-#### Véase también o relacionado
-[[Razonamiento]]
-#### Referencias
+### 🔷Doble Negación: 
+## . $¬¬p ≡ p$
+
+### 🔷Leyes Conmutativas:
+
+## . $p∨q ≡ q∨p$
+## . $p∧q ≡ q∧p$
+## . $p↔q ≡ q↔p$
+
+### 🔷Leyes Asociativas:
+
+## . $p∨(q∨r) ≡ (p∨q)∨r$
+## . $p∧(q∧r) ≡ (p∧q)∧r$
+
+### 🔷Leyes Distributivas:
+
+## . $p∨(q∧r) ≡ (p∨q)∧(p∨r)$
+## . $p∧(q∨r) ≡ (p∧q)∨(p∧r)$
+
+### 🔷Leyes de Idempotencia: 
+## . $p∨p ≡ p$
+## . $p∧p ≡ p$
+
+### 🔷Tautología:
+
+## . $p∨¬p ≡ 1$
+## . $p∧¬p ≡ 0$
+
+### 🔷Leyes de Morgan:
+
+## . $¬(p∨q) ≡ ¬p∧¬q$
+## . $¬(p∧p) ≡ ¬p∨¬q$
+
+### 🔷Implicación:
+
+## . $p→q ≡ ¬p∨q$
+
+### 🔷Contrarrecíproca:
+
+## . $p→q ≡ ¬q→¬p$
+
+### 🔷Negación de otros conectivos:
+
+## . $¬(p→q) ≡ p∧¬q$
+## . $¬(p↔q) ≡ (p∧¬q)∨(q∧¬p)$
+
+### 🔷Equivalencia:
+
+## . $p↔q ≡ (p→q)∧(q→p)$
+
+### 🔷Reducción al absurdo:
+
+## . $p→q ≡ p∧¬q→0$
+
+### 🔷Distributiva del Condicional sobre la Disyunción:
+
+## . $(p→r)∨(q→r) ≡ (p∨q)→r$
+
+### 🔷Distributiva del Condicional sobre la Conjunción:
+
+## . $(p→r)∧(q→r) ≡ (p∨q)→r$
+
+
+## Implicaciones Lógicas
+
+### ♦️Adición:
+## . $p ⟹ p ∨ q$
+
+### ♦️Simplificación:
+## . $p∧q ⟹ p$
+
+### ♦️Modus Ponens:
+## . $p∧(p→q) ⟹ q$
+
+### ♦️Modus Tollens:
+## . $(p→q)∧ ¬q ⟹ ¬p$
+
+### ♦️Silogismo Hipotético:
+## . $(p→q)∧ (q→r) ⟹ (p→r)$
+
+### ♦️Silogismo Disyuntivo:
+## . $(p∨q)∧ ¬p ⟹ q$
+
+### ♦️Transitividad de ↔ :
+## . $(p↔q)∧ (q↔r) ⟹ (p↔r)$
+
+### ♦️??? (1) :
+## . $(p→q) ⟹ (p∨r)→(q∨r)$
+## . $(p→q) ⟹ (p∧r)→(q∧r)$
+
+### ♦️Dilemas Constructivos :
+## . $(p→q)∨ (r→s) ⟹ (p∨r)→(q∨s)$
+## . $(p→q)∧ (r→s) ⟹ (p∧r)→(q∧s)$
+
+
+
+## Símbolos con ¬ (en algunos casos)
+
+## $¬ . (∨) = $
+## $¬ . (∧) = $
+## $¬ . (→) = $
+## $¬ . (↔) = $
+

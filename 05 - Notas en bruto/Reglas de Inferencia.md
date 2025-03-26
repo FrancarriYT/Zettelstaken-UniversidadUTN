@@ -42,6 +42,6 @@ $$
 
 ---
 #### Vease también o relacionado
-[[Proposiciones Generales]]
+[[Cuantificadores Lógicos y proposiciones generales]]
 #### Referencias
 [[1 Lógica UTN 2024.pdf]]

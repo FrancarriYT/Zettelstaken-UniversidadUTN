@@ -33,3 +33,4 @@ Las matrices se clasifican en los siguientes tipos:
 
 ---
 #### Referencias
+- https://www.universoformulas.com/matematicas/algebra/matriz-traspuesta/ 
