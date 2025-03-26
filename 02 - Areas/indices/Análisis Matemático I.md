@@ -26,12 +26,15 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 	- [[Límites Laterales]]
 	- [[Límites Infinitos]]
 	- [[Indeterminaciones]]
-	- [[Continuidad en un Punto]]
+	- [[Teorema de la Compresión]]
+	- [[Continuidad de Funciones]]
 	- [[Tipos de Discontinuidades]]
+	- [[Límites Trigonométricos Fundamentales]]
+	- [[Asíntotas Horizontales]]
+	- [[Límites Infinitos al Infinito]]
 	- [[Teorema de Bolzano]]
 	- [[Teorema de Weierstrass]]
 	- [[Teorema del Valor Intermedio]]
-	- [[Asíntotas Verticales, Horizontales y Oblicuas]]
 
 ---
 

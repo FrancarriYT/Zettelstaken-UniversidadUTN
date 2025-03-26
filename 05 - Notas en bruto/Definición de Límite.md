@@ -104,7 +104,7 @@ Solución:
    $$
 3. **Límite de la suma**:
    $$
-   \lim_{x \to a} [f(x) + g(x)] = \lim_{x \to a} f(x) + \lim_{x \to a} g(x)
+   \lim_{x \to a} [f(x) ± g(x)] = \lim_{x \to a} f(x) ± \lim_{x \to a} g(x)
    $$
 4. **Límite del producto**:
    $$
@@ -113,6 +113,20 @@ Solución:
 5. **Límite del cociente**:
    $$
    \lim_{x \to a} \frac{f(x)}{g(x)} = \frac{\lim_{x \to a} f(x)}{\lim_{x \to a} g(x)} \quad \text{(si $\lim_{x \to a} g(x) \neq 0$)}
+   $$
+6. **Límite de la potencia**:
+   $$
+   \lim_{x \to a} [f(x)]^n = \left[\lim_{x \to a} f(x)\right]^n \quad \text{(para } n \in \mathbb{R}\text{)}
+   $$
+
+7. **Límite de la raíz**:
+   $$
+   \lim_{x \to a} \sqrt[n]{f(x)} = \sqrt[n]{\lim_{x \to a} f(x)} \quad \text{(si } \lim_{x \to a} f(x) \geq 0 \text{ cuando } n \text{ es par)}
+   $$
+
+8. **Límite de la composición**:
+   $$
+   \lim_{x \to a} g(f(x)) = g\left(\lim_{x \to a} f(x)\right) \quad \text{(si } g \text{ es continua en } \lim_{x \to a} f(x)\text{)}
    $$
 
 
