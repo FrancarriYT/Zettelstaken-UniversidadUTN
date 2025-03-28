@@ -11,4 +11,5 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
 	- [[Tipos de Matrices]]
 	- [[Operaciones con Matrices]]
 	- [[Matriz Inversa]]
+	- [[ Método de lo Absurdo]] 
 	- [[Rango de una Matriz]]
