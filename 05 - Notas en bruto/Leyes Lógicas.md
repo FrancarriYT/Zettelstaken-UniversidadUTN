@@ -3,7 +3,9 @@ date: 2025-03-25T17:06
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Lógica y Estructuras Discretas]]
+**Etiquetas**: [[Lógica y Estructuras Discretas]][[Lógica]]
+
+
 
 # Leyes Lógicas
 

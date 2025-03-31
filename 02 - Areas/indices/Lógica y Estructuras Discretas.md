@@ -14,4 +14,6 @@ Lógica y Estructuras Discretas es una materia de la UTN en ingeniería en Siste
 - [[Cuantificadores Anidados]]
 ## Unidad 2
 
-- 
+- [[Métodos de demostración]]
+- [[Inducción Matemática]]
+- [[Sucesiones y recurrencia]] 
