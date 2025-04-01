@@ -26,7 +26,7 @@ Una **recta tangente** (del latín *tangens*, que significa "tocar") es una rect
   O, equivalentemente:
   $m = f'(a)$
   Donde $f'(a)$ es la derivada de $f$ en $( x = a )$.
-
+![[PendienteRectaTangente.png]]
 ---
 
 ## Ejemplo: Recta Tangente a una Parábola
@@ -62,4 +62,4 @@ Cuando $Q$ se aproxima a $P$ a lo largo de la curva, las rectas secantes $PQ$ gi
 #### Vease también o relacionado
 
 #### Referencias
-- [[Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed]]
+- [[Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed]] (2.7)
