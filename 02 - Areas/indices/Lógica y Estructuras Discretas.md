@@ -5,6 +5,8 @@ Lógica y Estructuras Discretas es una materia de la UTN en ingeniería en Siste
 - [[Lógica Proposicional]]
 - [[Proposición]]
 - [[Conectivos Lógicos]]
+- [[Tipos de condicionales]]
+- [[Tablas de Verdad]]
 - [[Prioridad de Conectivos Lógicos]]
 - [[Implicaciones Asociadas]]
 - [[Tipos de Proposiciones Compuestas]]

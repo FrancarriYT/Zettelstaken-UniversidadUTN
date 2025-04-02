@@ -46,7 +46,7 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 	- [[Recta Tangente Reducida]]
 	- [[Derivada de una Función]]
 	- [[Razones de Cambio]]
-	- [[Interpretación Geométrica de la Derivada]]
+	- [[La Derivada Como Una Función]]
 	- [[Derivadas Laterales]]
 	- [[Derivadas de Funciones Compuestas]]
 	- [[Derivadas de Funciones Trigonométricas e Hiperbólicas]]
