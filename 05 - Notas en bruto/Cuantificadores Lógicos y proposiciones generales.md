@@ -7,7 +7,7 @@
 # Cuantificación y proposiciones generales
 
 Cuantificar es decir cuantos elementos de una proposición cumplen el enunciado.
-En estos cuantificadores se usan palabras como “todos, algunos, algún, existen un, al menos un, ninguno”
+En estos cuantificadores se usan palabras como “todos, algunos, algún, existen un, al menos un, ninguno”.
 
 #### 🔹Ejemplos
 

@@ -13,8 +13,12 @@ Lógica y Estructuras Discretas es una materia de la UTN en ingeniería en Siste
 - [[Relaciones Lógicas]]
 - [[Leyes Lógicas]]
 - [[Razonamiento]]
+- [[Funciones Proposicionales o Predicado]]
 - [[Cuantificadores Lógicos y proposiciones generales]]  
 - [[Cuantificadores Anidados]]
+
+Glosario Lógico: 
+- [[Contrapositiva en Lógica Proposicional]]
 ## Unidad 2
 
 - [[Métodos de demostración]]
