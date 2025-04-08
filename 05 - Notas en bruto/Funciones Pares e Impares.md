@@ -15,6 +15,7 @@ Las funciones pueden clasificarse como **pares**, **impares** o **ninguna de las
 
 Una función $f(x)$ es **par** si cumple la siguiente condición para todo $x$ en su dominio:
 
+
 $$
 f(-x) = f(x)
 $$
@@ -36,6 +37,7 @@ Para $f(x) = x^2$:
 ## Definición de Funciones Impares
 
 Una función $f(x)$ es **impar** si cumple la siguiente condición para todo $x$ en su dominio:
+
 
 $$
 f(-x) = -f(x)

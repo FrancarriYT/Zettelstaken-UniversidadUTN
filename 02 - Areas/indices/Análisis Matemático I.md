@@ -12,6 +12,7 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 	- [[Valor Absoluto]]
 	- [[Coordenadas Cartesianas]]
 	- [[Funciones]]
+	- [[Dominio, Dominio Natural y Dominio Restringido]]
 	- [[Funciones Pares e Impares]]
 	- [[Traslación y Reflexión de Gráficas]]
 	- [[Funciones Inversas]]

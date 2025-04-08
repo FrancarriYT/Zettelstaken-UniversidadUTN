@@ -24,9 +24,10 @@ $$ 5) \left ( A^{n} \right )^{-1}=\left ( A^{-1} \right )^{n}$$
 2) Si la forma escalonada tiene una fila de ceros, entonces A no es inversible 
 3) Si es equivalente por filas a la matriz identidad, entonces la matriz escalonada reducida de [ A ].[ Ɪ ] es:
 $$[ A ].[I^{-1} ]$$
+Caso 2x2
 Ejemplo:
 
-$$Matriz \begin{bmatrix} 1 & -2 \\ -3 & 4 \\ \end{bmatrix}$$
+$$\text{Matriz } \begin{bmatrix} 1 & -2 \\ -3 & 4 \\ \end{bmatrix}$$
 
 $$\begin{bmatrix} 1 & -2 &\vdots 1 & 0 \\ -3 & 4 &\vdots 0 & 1 \\ \end{bmatrix}$$
 
@@ -44,3 +45,78 @@ Volvemos a realizar las mismas operaciones tomando el pivote de a22 y multiplic�
 $$\begin{bmatrix} 1 & 0 &\vdots  -2 & -1 \\ 0 & 1 &\vdots -\frac{3}{2} & -\frac{1}{2} \\ \end{bmatrix}$$ La inversa de la matriz del inicio del ejemplo es el resultado de la matriz de la derecha
 
 $$ A = \begin{bmatrix} 1 & -2 \\ -3 & 4 \\ \end{bmatrix}$$$$ A^{-1}=\begin{bmatrix} -2 & -1 \\ -\frac{3}{2} & -\frac{1}{2} \\ \end{bmatrix}$$ Para verificar resultados solo tenemos que multiplicar la matriz A por su inversa y que su resultado de la matriz Identidad (Ɪ) 
+
+Caso 3x3
+$$\text{Matriz }_{3x3} \begin{bmatrix} 1 & -2 & 3 \\ -3 & 2 & 0 \\ 2 & 4 & 1 \end{bmatrix}$$
+
+$$\begin{bmatrix} \color{green}1 & -2 & 3 &\vdots 1 & 0 & 0 \\ -3 & 2 & 0 &\vdots 0 & 1 & 0 \\ 2 & 4 & 1 &\vdots 0 & 0 & 1 \end{bmatrix}$$
+
+En este caso, el elemento $a_{11}$ tiene $1$ como pivote entonces no hace falta una operación elemental. Los elementos debajo de 1 (en su columna) se harán 0 y su fila no se modificara.
+
+$$ \begin{bmatrix} \color{green}1 & -2 & 3 &\vdots 1 & 0 & 0 \\ -3 & 2 & 0 &\vdots 0 & 1 & 0 \\ 2 & 4 & 1 &\vdots 0 & 0 & 1 \end{bmatrix} \sim  \begin{bmatrix} \color{green}1 & \color{skyblue}-2 & \color{skyblue}3 &\vdots \color{skyblue}1 & \color{skyblue}0 & \color{skyblue}0 \\ \color{red}0 & - & - &\vdots - & - & - \\ \color{red} 0 & - & - &\vdots - & - & - \end{bmatrix}$$
+Luego haremos multiplicación cruzada (la multiplicación se hara en la matriz anterior y se pondrá el resultado en la matriz siguiente). Truco (la fila que modificaremos, será la fila con la cual haremos la multiplicación cruzada)
+
+$\color{yellow}F_{2}$:
+- $a_{22}$ = $(a_{11} .a_{22})-(a_{21}.a_{12})$ = (1 . 2) - (-3 . -2) = -4
+- $a_{23}$ = $(a_{11}.a_{23})-(a_{21}.a_{13})$ = (1 . 0) - (-3 . 3) = 9
+- $a_{24}$ = $(a_{11}.a_{24})-(a_{21}.a_{14})$ = (1 . 0) - (-3 . 1) = 3
+-  $a_{25}$ = $(a_{11}.a_{25})-(a_{21}.a_{15})$ = (1 . 1) - (-3 . 0) = 1
+- $a_{26}$ = $(a_{11}.a_{26})-(a_{21}.a_{16})$ = (1 . 0) - (-3 . 0) = 0
+
+$\color{violet}F_{3}$:
+- $a_{32}$ = $(a_{11} .a_{32})-(a_{31}.a_{12})$ = (1 . 4) - (2 . -2) = 8 
+- $a_{33}$ = $(a_{11}.a_{33})-(a_{31}.a_{13})$ = (1 . 1) - (2 . 3) = -5
+- $a_{34}$ = $(a_{11}.a_{34})-(a_{31}.a_{14})$ = (1 . 0) - (2 . 1) = -2
+-  $a_{35}$ = $(a_{11}.a_{35})-(a_{31}.a_{15})$ = (1 . 0) - (2 . 0) = 0
+- $a_{36}$ = $(a_{11}.a_{36})-(a_{31}.a_{16})$ = (1 . 1) - (2 . 0) = 1
+  
+$$ \begin{bmatrix} \color{green}1 & -2 & 3 &\vdots 1 & 0 & 0 \\ -3 & 2 & 0 &\vdots 0 & 1 & 0 \\ 2 & 4 & 1 &\vdots 0 & 0 & 1 \end{bmatrix} \sim  \begin{bmatrix} \color{green}1 & -2 & 3 &\vdots 1 & 0 & 0 \\ 0 & \color{yellow}-4 & \color{yellow}9 &\vdots \color{yellow}3 & \color{yellow}1 & \color{yellow}0 \\ \ 0 & \color{violet}8 & \color{violet}-5 &\vdots \color{violet}-2 & \color{violet}0 & \color{violet}1 \end{bmatrix}$$
+Como en la fila 2 necesitamos que el elemento $a_{22}$ sea un 1, multiplicaremos $-\frac{1}{4}$$F_{2}$ . 
+
+$$\begin{bmatrix} 1 & -2 & 3 &\vdots 1 & 0 & 0 \\ 0 & \color{yellow}1 & \color{yellow} -\frac{9}{4} &\vdots \color{yellow} -\frac{3}{4} & \color{yellow} -\frac{1}{4} & \color{yellow}0 \\ \ 0 & 8 & -5 &\vdots -2 & 0 & 1 \end{bmatrix}$$
+
+Ahora que tenemos en $a_{22}$ un 1 como pivote, haremos los elementos de arriba y abajo se harán 0 (los de su columna) y su fila no se modificara. 
+
+$$\begin{bmatrix} 1 & -2 & 3 &\vdots 1 & 0 & 0 \\ 0 & \color{green}1 & -\frac{9}{4} &\vdots -\frac{3}{4} & -\frac{1}{4} & 0 \\ \ 0 & 8 & -5 &\vdots -2 & 0 & 1 \end{bmatrix} \sim  \begin{bmatrix} 1 & \color{red} 0 & - &\vdots - & - & - \\ \color{skyblue}0 & \color{green}1 & \color{skyblue}-\frac{9}{4} &\vdots \color{skyblue}-\frac{3}{4} & \color{skyblue}-\frac{1}{4} & \color{skyblue}0 \\ \ 0 & \color{red} 0 & - &\vdots - & - & - \end{bmatrix}$$
+
+Hacemos el mismo paso, haremos multiplicación cruzada.
+
+$\color{yellow}F_{1}$:
+- $a_{13}$ = $(a_{22} .a_{13})-(a_{12}.a_{23})$ = (1 . 3) - (-2 . -9/4) = -3/2
+- $a_{14}$ = $(a_{22}.a_{14})-(a_{12}.a_{24})$ = (1 . 1) - (-2 . -3/4) = -1/2
+- $a_{15}$ = $(a_{22}.a_{15})-(a_{12}.a_{25})$ = (1 . 0) - (-2 . -1/4) = -1/2
+-  $a_{16}$ = $(a_{22}.a_{16})-(a_{12}.a_{26})$ = (1 . 0) - (-2 . 0) = 0
+
+$\color{violet}F_{3}$:
+- $a_{33}$ = $(a_{22} .a_{33})-(a_{32}.a_{23})$ = (1 . -5) - (8 . -9/4) = 13
+- $a_{34}$ = $(a_{22}.a_{34})-(a_{32}.a_{24})$ = (1 . -2) - (8 . -3/4) = 4
+- $a_{35}$ = $(a_{22}.a_{35})-(a_{32}.a_{25})$ = (1 . 0) - (8 . -1/4) = 2
+-  $a_{36}$ = $(a_{22}.a_{36})-(a_{32}.a_{26})$ = (1 . 1) - (8 . 0) = 1
+
+  $$\begin{bmatrix} 1 & -2 & 3 &\vdots 1 & 0 & 0 \\ 0 & \color{green}1 & -\frac{9}{4} &\vdots -\frac{3}{4} & -\frac{1}{4} & 0 \\ \ 0 & 8 & -5 &\vdots -2 & 0 & 1 \end{bmatrix} \sim \begin{bmatrix} 1 & 0 & \color{yellow}-\frac{3}{2} &\vdots \color{yellow}-\frac{1}{2} & \color{yellow}-\frac{1}{2} & \color{yellow}0 \\ 0 & \color{green}1 & -\frac{9}{4} &\vdots -\frac{3}{4} & -\frac{1}{4} & 0 \\ \ 0 & 0 & \color{violet}13 &\vdots \color{violet}4 & \color{violet}2 & \color{violet}1 \end{bmatrix} $$
+
+Ahora vemos que en $a_{33}$ hay un 13, tendremos que multiplicar por $\frac{1}{3}$$F_{3}$ para que $a_{33}$ sea 1.
+
+$$\begin{bmatrix} 1 & 0 & -\frac{3}{2} &\vdots -\frac{1}{2} & -\frac{1}{2} & 0 \\ 0 & 1 & -\frac{9}{4} &\vdots -\frac{3}{4} & -\frac{1}{4} & 0 \\ \ 0 & 0 & \color{yellow}1 &\vdots \color{yellow}\frac{4}{13} & \color{yellow}\frac{2}{13} & \color{yellow}\frac{1}{13} \end{bmatrix}$$
+
+Logramos tener en $a_{33}$ un 1 como pivote, haremos que los elementos de arriba sean 0 (los de su columna) y su fila no se modificara.
+
+$$\begin{bmatrix} 1 & 0 & -\frac{3}{2} &\vdots -\frac{1}{2} & -\frac{1}{2} & 0 \\ 0 & 1 & -\frac{9}{4} &\vdots -\frac{3}{4} & -\frac{1}{4} & 0 \\ \ 0 & 0 & 1 &\vdots \frac{4}{13} & \frac{2}{13} & \frac{1}{13} \end{bmatrix} \sim \begin{bmatrix} 1 & 0 & \color{red}0 &\vdots - & - & - \\ 0 & 1 & \color{red}0 &\vdots - & - & - \\ \ \color{skyblue}0 & \color{skyblue}0 & \color{green}1 &\vdots \color{skyblue}\frac{4}{13} & \color{skyblue}\frac{2}{13} & \color{skyblue}\frac{1}{13} \end{bmatrix} $$
+
+Mismo paso, haremos multiplicación cruzada.
+
+$\color{yellow}F_{1}$:
+- $a_{14}$ = $(a_{33}.a_{14})-(a_{13}.a_{34})$ = (1 . -1/2) - (-3/2 . 4/13) = -1/26
+- $a_{15}$ = $(a_{33}.a_{15})-(a_{13}.a_{35})$ = (1 . -1/2) - (-3/2 . 2/13) = -7/26
+-  $a_{16}$ = $(a_{33}.a_{16})-(a_{13}.a_{36})$ = (1 . 0) - (-3/2 . 1/13) = 3/26
+
+$\color{violet}F_{2}$:
+- $a_{24}$ = $(a_{33}.a_{24})-(a_{23}.a_{34})$ = (1 . -3/4) - (-9/4 . 4/13) = -3/52
+- $a_{25}$ = $(a_{33}.a_{25})-(a_{23}.a_{35})$ = (1 . -1/4) - (-9/4 . 2/13) = 5/52
+-  $a_{26}$ = $(a_{33}.a_{26})-(a_{23}.a_{36})$ = (1 . 0) - (-9/4 . 1/13) = 9/52 
+
+$$\begin{bmatrix} 1 & 0 & \frac{3}{2} &\vdots -\frac{1}{2} & -\frac{1}{2} & 0 \\ 0 & 1 & -\frac{9}{4} &\vdots -\frac{3}{4} & -\frac{1}{4} & 0 \\ \ 0 & 0 & 1 &\vdots \frac{4}{13} & \frac{2}{13} & \frac{1}{13} \end{bmatrix} \sim \begin{bmatrix} 1 & 0 & 0 &\vdots \color{yellow}-\frac{1}{26} & \color{yellow}-\frac{7}{26} & \color{yellow}\frac{3}{26} \\ 0 & 1 & 0 &\vdots \color{violet}-\frac{3}{52} & \color{violet}\frac{5}{52} & \color{violet}\frac{9}{52} \\ \ 0 & 0 & \color{green}1 &\vdots \frac{4}{13} & \frac{2}{13} & \frac{1}{13} \end{bmatrix} $$
+
+Una vez hecho todo esto, podemos decir que la matriz inversa es:
+
+$$A^{-1} = \begin{bmatrix} -\frac{1}{26} & -\frac{7}{26} & \frac{3}{26} \\  -\frac{3}{52} & \frac{5}{52} & \frac{9}{52} \\  \frac{4}{13} & \frac{2}{13} & \frac{1}{13} \end{bmatrix}$$
