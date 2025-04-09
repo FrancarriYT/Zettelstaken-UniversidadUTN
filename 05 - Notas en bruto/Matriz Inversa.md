@@ -1,6 +1,6 @@
 # Matriz Inversa 
 
-Sea una matriz CUADRADA de orden n, se llama inversa de A a una matriz B de igual orden tal que B . A = A . B = Ɪ , se dice que B es la investible de A 
+Sea una matriz CUADRADA de orden n, se llama inversa de A a una matriz B de igual orden tal que B . A = A . B = Ɪ , se dice que B es la invertible de A 
 
 $$\begin{bmatrix} 2 & -3 &\vdots 1 & 0 \\ 0 & 5 &\vdots 0 & 1 \\ \end{bmatrix} \sim \frac{1}{2}F_{1}\to F_{1}\sim \begin{bmatrix} 1 & -\frac{3}{2} & \vdots \frac{1}{2} & 0 \\ 0 & 5 & \vdots 0 & 1 \\ \end{bmatrix}$$
 $$\begin{bmatrix} 1 & -\frac{3}{2} & \vdots \frac{1}{2} & 0 \\ 0 & 5 & \vdots 0 & 1 \\ \end{bmatrix} \sim \frac{1}{5}F_{2}\to F_{2} \sim \begin{bmatrix} 1 & -\frac{3}{2} & \vdots \frac{1}{2} & 0 \\ 0 & 1 & \vdots 0 & \frac{1}{5} \\ \end{bmatrix}$$
