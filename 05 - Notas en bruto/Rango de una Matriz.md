@@ -10,8 +10,8 @@ Es una matriz escalonada por filas si se cumple las siguientes condiciones:
 Ejemplos:
 $$\begin{bmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \\ \end{bmatrix} Escalonada$$
 $$\begin{bmatrix} 1 & 1 & 0 & 2 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ \end{bmatrix} Escalonada$$
-$$\begin{bmatrix} 3 & 1 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 1 & 2 \\ \end{bmatrix} No Escalonada$$
-$$\begin{bmatrix} 2 & 0\\ 0 & 1 \\ 0&0 \\ \end{bmatrix} NoEscalonada$$
+$$\begin{bmatrix} 3 & 1 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 1 & 2 \\ \end{bmatrix} \text{No Escalonada }$$
+$$\begin{bmatrix} 2 & 0\\ 0 & 1 \\ 0&0 \\ \end{bmatrix} \text{No Escalonada }$$
 
 
 - ### Matriz Escalonada-Reducida 

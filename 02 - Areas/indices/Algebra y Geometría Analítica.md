@@ -13,3 +13,8 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
 	- [[Matriz Inversa]]
 	- [[ Método de lo Absurdo]] 
 	- [[Rango de una Matriz]]
+
+
+## Unidad 2: Funcion Determinante
+- **Concepto clave**: Operaciones con matrices, matriz inversa y rango de una matriz.
+- Contenido:
