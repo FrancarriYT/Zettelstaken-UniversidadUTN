@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "Sucesiones y recurrencia",
+      "path": "08 - Nuevos/Sucesiones y recurrencia.md"
+    },
+    {
+      "basename": "Lógica y Estructuras Discretas",
+      "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
+    },
+    {
+      "basename": "Análisis Matemático I",
+      "path": "02 - Areas/indices/Análisis Matemático I.md"
+    },
+    {
       "basename": "Composición de Funciones (F. Compuesta)",
       "path": "05 - Notas en bruto/Composición de Funciones (F. Compuesta).md"
     },
@@ -97,10 +109,6 @@
       "path": "08 - Nuevos/Funciones Inversas.md"
     },
     {
-      "basename": "Análisis Matemático I",
-      "path": "02 - Areas/indices/Análisis Matemático I.md"
-    },
-    {
       "basename": "FuncionInversa",
       "path": "99 - Meta/attachments/FuncionInversa.png"
     },
@@ -138,6 +146,9 @@
     }
   ],
   "omittedPaths": [],
+  "omittedTags": [],
+  "updateOn": "file-open",
+  "omitBookmarks": false,
   "maxLength": null,
   "openType": "tab"
 }
