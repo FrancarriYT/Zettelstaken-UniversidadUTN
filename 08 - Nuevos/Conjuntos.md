@@ -24,10 +24,10 @@ Un **conjunto** es una colección bien definida de objetos distintos llamados **
 2. **Intersección**: $A \cap B = \{x \mid x \in A \land x \in B\}$
    - Ejemplo: $\{1,2\} \cap \{2,3\} = \{2\}$
 
-3. **Diferencia**: $A \setminus B = \{x \mid x \in A \land x \notin B\}$
+1. **Diferencia**: $A - B = \{x \mid x \in A \land x \notin B\}$
    - Ejemplo: $\{1,2\} \setminus \{2,3\} = \{1\}$
 
-4. **Complemento**: Si $A \subseteq U$, entonces $A^c = U \setminus A$
+1. **Complemento**: Si $A \subseteq U$, entonces $A^c = U - A$
 
 ## Propiedades Algebraicas
 Se aplican las mismas leyes que estudiamos en la unidad 1 de proposiciones como [[Leyes Lógicas]].
