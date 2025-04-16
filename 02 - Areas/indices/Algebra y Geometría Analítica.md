@@ -22,5 +22,5 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
      - [[Determinante de una matriz]]
      - [[Relación entre determinante e inversibilidad]]
      - [[Menor Complementario y Cofactor]]  
-     - [[Desarrollo por Cofactores y Regla de Laplace]]] 
-     - [[]]
+     - [[Desarrollo por Cofactores y Regla de Laplace]]
+     - [[Fórmula para la inversa de una matriz]]
