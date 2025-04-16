@@ -5,6 +5,10 @@
       "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
     },
     {
+      "basename": "Determinante de una matriz",
+      "path": "05 - Notas en bruto/Determinante de una matriz.md"
+    },
+    {
       "basename": "Desarrollo por Cofactores y Regla de Laplace",
       "path": "05 - Notas en bruto/Desarrollo por Cofactores y Regla de Laplace.md"
     },
@@ -15,10 +19,6 @@
     {
       "basename": "Análisis Matemático I",
       "path": "02 - Areas/indices/Análisis Matemático I.md"
-    },
-    {
-      "basename": "Determinante de una matriz",
-      "path": "05 - Notas en bruto/Determinante de una matriz.md"
     },
     {
       "basename": "Producto Elemental",
