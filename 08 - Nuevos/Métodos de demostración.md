@@ -3,7 +3,7 @@ date: 2025-03-30T21:19
 Status: 
 tags:
 ---
-**Etiquetas**: [[Lógica]][[Lógica y Estructuras Discretas]]
+**Etiquetas**: [[Lógica y Estructuras Discretas]]
 
 # Métodos de demostración
 
@@ -41,7 +41,10 @@ Para ello se utiliza su equivalencia lógica con la proposición:
 ### En cambio si $\forall_x$: ($P(x)$ $\to$ $Q(x)$) es una proposición falsa❌:
 
 ## ❌REFUTACIÓN:
-### Basta exhibir un elemento 𝒂 del universo del discurso, para el cual 𝑷(𝒂) es verdadera y 𝑸(𝒂) falsa, lo cual permite mostrar que la proposición ∃𝒙: 𝑷(𝒙) ∧ $\neg$𝑸(𝒙) es verdadera. Por lo tanto, se está refutando una proposición universal mostrando un contraejemplo.
+
+Basta exhibir un elemento 𝒂 del universo del discurso, para el cual 𝑷(𝒂) es verdadera y 𝑸(𝒂) falsa, lo cual permite mostrar que la proposición ∃𝒙: 𝑷(𝒙) ∧ $\neg$𝑸(𝒙) es verdadera. Por lo tanto, se está refutando una proposición universal mostrando un contraejemplo.
+
+
 #### Vease también o relacionado
 
 #### Referencias

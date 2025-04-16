@@ -38,9 +38,11 @@ Glosario Lógico:
 - [[Particiones de Conjuntos]]
 - [[Conjuntos Potencia]]
 - [[Producto Cartesiano]]
-- [[Conjuntos Finitos]]
-- [[Principios de la Suma y el Producto]]
-- [[Principio de Inclusión y Exclusión]]
+- [[Principio del Producto de Conjuntos]]
+- [[Principio de la Suma de Conjuntos]]
+- [[Principio de la Diferencia de Conjuntos]]
 - [[Permutaciones]]
 - [[Combinaciones]]
-- 
+
+ EXTRA:
+ - [[Diferencia entre Permutaciones y Combinaciones]]
