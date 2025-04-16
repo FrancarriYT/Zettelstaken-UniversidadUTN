@@ -1,16 +1,184 @@
 {
   "recentFiles": [
     {
-      "basename": "Sucesiones y recurrencia",
-      "path": "08 - Nuevos/Sucesiones y recurrencia.md"
+      "basename": "Fórmula para la inversa de una matriz",
+      "path": "Fórmula para la inversa de una matriz.md"
+    },
+    {
+      "basename": "Desarrollo por Cofactores y Regla de Laplace",
+      "path": "05 - Notas en bruto/Desarrollo por Cofactores y Regla de Laplace.md"
+    },
+    {
+      "basename": "Algebra y Geometría Analítica",
+      "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
+    },
+    {
+      "basename": "Análisis Matemático I",
+      "path": "02 - Areas/indices/Análisis Matemático I.md"
+    },
+    {
+      "basename": "Determinante de una matriz",
+      "path": "05 - Notas en bruto/Determinante de una matriz.md"
+    },
+    {
+      "basename": "Producto Elemental",
+      "path": "05 - Notas en bruto/Producto Elemental.md"
+    },
+    {
+      "basename": "Matriz Inversa",
+      "path": "05 - Notas en bruto/Matriz Inversa.md"
+    },
+    {
+      "basename": "Entorno Simétrico y Entorno Reducido",
+      "path": "05 - Notas en bruto/Entorno Simétrico y Entorno Reducido.md"
+    },
+    {
+      "basename": "Derivadas de Funciones Compuestas",
+      "path": "08 - Nuevos/Derivadas de Funciones Compuestas.md"
     },
     {
       "basename": "Lógica y Estructuras Discretas",
       "path": "02 - Areas/indices/Lógica y Estructuras Discretas.md"
     },
     {
-      "basename": "Análisis Matemático I",
-      "path": "02 - Areas/indices/Análisis Matemático I.md"
+      "basename": "Inducción Matemática",
+      "path": "05 - Notas en bruto/Inducción Matemática.md"
+    },
+    {
+      "basename": "Menor Complementario y Cofactor",
+      "path": "05 - Notas en bruto/Menor Complementario y Cofactor.md"
+    },
+    {
+      "basename": "Asíntotas Horizontales",
+      "path": "05 - Notas en bruto/Asíntotas Horizontales.md"
+    },
+    {
+      "basename": "Conectivos Lógicos",
+      "path": "05 - Notas en bruto/Conectivos Lógicos.md"
+    },
+    {
+      "basename": "Relación entre determinante e inversibilidad",
+      "path": "05 - Notas en bruto/Relación entre determinante e inversibilidad.md"
+    },
+    {
+      "basename": "Rango de una Matriz",
+      "path": "05 - Notas en bruto/Rango de una Matriz.md"
+    },
+    {
+      "basename": "Sucesiones y recurrencia",
+      "path": "08 - Nuevos/Sucesiones y recurrencia.md"
+    },
+    {
+      "basename": "Lógica",
+      "path": "02 - Areas/etiquetas/Lógica.md"
+    },
+    {
+      "basename": "Matemática Discreta",
+      "path": "02 - Areas/etiquetas/Matemática Discreta.md"
+    },
+    {
+      "basename": "Conjuntos Potencia",
+      "path": "08 - Nuevos/Conjuntos Potencia.md"
+    },
+    {
+      "basename": "Particiones de Conjuntos",
+      "path": "08 - Nuevos/Particiones de Conjuntos.md"
+    },
+    {
+      "basename": "Subconjuntos",
+      "path": "08 - Nuevos/Subconjuntos.md"
+    },
+    {
+      "basename": "Conjunto Vació (∅)",
+      "path": "08 - Nuevos/Conjunto Vació (∅).md"
+    },
+    {
+      "basename": "Operaciones Entre Conjuntos",
+      "path": "08 - Nuevos/Operaciones Entre Conjuntos.md"
+    },
+    {
+      "basename": "Uniones e intersecciones de una Colección Indexada de Conjuntos",
+      "path": "08 - Nuevos/Uniones e intersecciones de una Colección Indexada de Conjuntos.md"
+    },
+    {
+      "basename": "Relaciones Entre Conjuntos",
+      "path": "08 - Nuevos/Relaciones Entre Conjuntos.md"
+    },
+    {
+      "basename": "Diagramas de Venn",
+      "path": "08 - Nuevos/Diagramas de Venn.md"
+    },
+    {
+      "basename": "Igualdad",
+      "path": "08 - Nuevos/Igualdad.md"
+    },
+    {
+      "basename": "Conjuntos",
+      "path": "08 - Nuevos/Conjuntos.md"
+    },
+    {
+      "basename": "Leyes Lógicas",
+      "path": "05 - Notas en bruto/Leyes Lógicas.md"
+    },
+    {
+      "basename": "Relaciones Lógicas",
+      "path": "05 - Notas en bruto/Relaciones Lógicas.md"
+    },
+    {
+      "basename": "Tipos de Proposiciones Compuestas",
+      "path": "05 - Notas en bruto/Tipos de Proposiciones Compuestas.md"
+    },
+    {
+      "basename": "Proposición",
+      "path": "05 - Notas en bruto/Proposición.md"
+    },
+    {
+      "basename": "Métodos de demostración",
+      "path": "08 - Nuevos/Métodos de demostración.md"
+    },
+    {
+      "basename": "Cuantificadores Anidados",
+      "path": "05 - Notas en bruto/Cuantificadores Anidados.md"
+    },
+    {
+      "basename": "Cuantificadores Lógicos y proposiciones generales",
+      "path": "05 - Notas en bruto/Cuantificadores Lógicos y proposiciones generales.md"
+    },
+    {
+      "basename": "Funciones Proposicionales o Predicado",
+      "path": "08 - Nuevos/Funciones Proposicionales o Predicado.md"
+    },
+    {
+      "basename": "Razonamiento",
+      "path": "05 - Notas en bruto/Razonamiento.md"
+    },
+    {
+      "basename": "Producto Cartesiano",
+      "path": "08 - Nuevos/Producto Cartesiano.md"
+    },
+    {
+      "basename": "Tablas de Verdad",
+      "path": "05 - Notas en bruto/Tablas de Verdad.md"
+    },
+    {
+      "basename": "Prioridad de Conectivos Lógicos",
+      "path": "05 - Notas en bruto/Prioridad de Conectivos Lógicos.md"
+    },
+    {
+      "basename": "Implicaciones Asociadas",
+      "path": "05 - Notas en bruto/Implicaciones Asociadas.md"
+    },
+    {
+      "basename": "Tipos de condicionales",
+      "path": "05 - Notas en bruto/Tipos de condicionales.md"
+    },
+    {
+      "basename": "Lógica de Conectivos",
+      "path": "05 - Notas en bruto/Lógica de Conectivos.md"
+    },
+    {
+      "basename": "Lógica Proposicional",
+      "path": "05 - Notas en bruto/Lógica Proposicional.md"
     },
     {
       "basename": "Composición de Funciones (F. Compuesta)",
@@ -19,10 +187,6 @@
     {
       "basename": "Proposiciones Generales",
       "path": "05 - Notas en bruto/Proposiciones Generales.md"
-    },
-    {
-      "basename": "Razonamiento",
-      "path": "05 - Notas en bruto/Razonamiento.md"
     },
     {
       "basename": "Recta Secante y Tangente",
@@ -35,114 +199,6 @@
     {
       "basename": "Matriz Triangular Superior",
       "path": "05 - Notas en bruto/Matriz Triangular Superior.md"
-    },
-    {
-      "basename": "Números Reales",
-      "path": "05 - Notas en bruto/Números Reales.md"
-    },
-    {
-      "basename": "Operaciones con Funciones",
-      "path": "05 - Notas en bruto/Operaciones con Funciones.md"
-    },
-    {
-      "basename": "Operaciones con Matrices",
-      "path": "05 - Notas en bruto/Operaciones con Matrices.md"
-    },
-    {
-      "basename": "Prioridad de Conectivos Lógicos",
-      "path": "05 - Notas en bruto/Prioridad de Conectivos Lógicos.md"
-    },
-    {
-      "basename": "Relaciones Lógicas",
-      "path": "05 - Notas en bruto/Relaciones Lógicas.md"
-    },
-    {
-      "basename": "Tipos de Proposiciones Compuestas",
-      "path": "05 - Notas en bruto/Tipos de Proposiciones Compuestas.md"
-    },
-    {
-      "basename": "Traslación y Reflexión de Gráficas",
-      "path": "05 - Notas en bruto/Traslación y Reflexión de Gráficas.md"
-    },
-    {
-      "basename": "Traza de Matriz Cuadrada",
-      "path": "05 - Notas en bruto/Traza de Matriz Cuadrada.md"
-    },
-    {
-      "basename": "Función Inyectiva, Sobreyectiva y Biyectiva",
-      "path": "05 - Notas en bruto/Función Inyectiva, Sobreyectiva y Biyectiva.md"
-    },
-    {
-      "basename": "Entorno Simétrico y Entorno Reducido",
-      "path": "05 - Notas en bruto/Entorno Simétrico y Entorno Reducido.md"
-    },
-    {
-      "basename": "Funciones",
-      "path": "05 - Notas en bruto/Funciones.md"
-    },
-    {
-      "basename": "Dominio, Dominio Natural y Dominio Restringido",
-      "path": "05 - Notas en bruto/Dominio, Dominio Natural y Dominio Restringido.md"
-    },
-    {
-      "basename": "Definición de Límite",
-      "path": "05 - Notas en bruto/Definición de Límite.md"
-    },
-    {
-      "basename": "Cuantificadores Lógicos",
-      "path": "05 - Notas en bruto/Cuantificadores Lógicos.md"
-    },
-    {
-      "basename": "Coordenadas Cartesianas",
-      "path": "05 - Notas en bruto/Coordenadas Cartesianas.md"
-    },
-    {
-      "basename": "Conectivos Lógicos",
-      "path": "05 - Notas en bruto/Conectivos Lógicos.md"
-    },
-    {
-      "basename": "Matemática",
-      "path": "02 - Areas/etiquetas/Matemática.md"
-    },
-    {
-      "basename": "Funciones Inversas",
-      "path": "08 - Nuevos/Funciones Inversas.md"
-    },
-    {
-      "basename": "FuncionInversa",
-      "path": "99 - Meta/attachments/FuncionInversa.png"
-    },
-    {
-      "basename": "Matriz Cuadrada",
-      "path": "05 - Notas en bruto/Matriz Cuadrada.md"
-    },
-    {
-      "basename": "flashcards",
-      "path": "flashcards.md"
-    },
-    {
-      "basename": "20250320",
-      "path": "06 - Diario/20250320.md"
-    },
-    {
-      "basename": "20250318",
-      "path": "06 - Diario/20250318.md"
-    },
-    {
-      "basename": "20250314",
-      "path": "06 - Diario/20250314.md"
-    },
-    {
-      "basename": "20250313",
-      "path": "06 - Diario/20250313.md"
-    },
-    {
-      "basename": "20250312",
-      "path": "06 - Diario/20250312.md"
-    },
-    {
-      "basename": "20250317",
-      "path": "06 - Diario/20250317.md"
     }
   ],
   "omittedPaths": [],

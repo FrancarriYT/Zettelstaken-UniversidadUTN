@@ -15,6 +15,12 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
 	- [[Rango de una Matriz]]
 
 
-## Unidad 2: Funcion Determinante
-- **Concepto clave**: Operaciones con matrices, matriz inversa y rango de una matriz.
+## Unidad 2: Función Determinante
+- **Concepto clave**: Determinante, menores complementarios, cofactores y inversa de una matriz utilizando determinantes.
 - Contenido:
+     - [[Producto Elemental]] 
+     - [[Determinante de una matriz]]
+     - [[Relación entre determinante e inversibilidad]]
+     - [[Menor Complementario y Cofactor]]  
+     - [[Desarrollo por Cofactores y Regla de Laplace]]] 
+     - [[]]
