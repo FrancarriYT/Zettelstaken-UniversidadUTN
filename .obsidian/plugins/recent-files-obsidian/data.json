@@ -1,6 +1,22 @@
 {
   "recentFiles": [
     {
+      "basename": "Clasificación de sistemas lineales según la solución",
+      "path": "05 - Notas en bruto/Clasificación de sistemas lineales según la solución.md"
+    },
+    {
+      "basename": "Conjunto Solución",
+      "path": "05 - Notas en bruto/Conjunto Solución.md"
+    },
+    {
+      "basename": "Conjunto Vació (∅)",
+      "path": "05 - Notas en bruto/Conjunto Vació (∅).md"
+    },
+    {
+      "basename": "Combinaciones",
+      "path": "05 - Notas en bruto/Combinaciones.md"
+    },
+    {
       "basename": "Algebra y Geometría Analítica",
       "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
     },
@@ -34,7 +50,7 @@
     },
     {
       "basename": "Derivadas de Funciones Compuestas",
-      "path": "08 - Nuevos/Derivadas de Funciones Compuestas.md"
+      "path": "05 - Notas en bruto/Derivadas de Funciones Compuestas.md"
     },
     {
       "basename": "Lógica y Estructuras Discretas",
@@ -66,7 +82,7 @@
     },
     {
       "basename": "Sucesiones y recurrencia",
-      "path": "08 - Nuevos/Sucesiones y recurrencia.md"
+      "path": "05 - Notas en bruto/Sucesiones y recurrencia.md"
     },
     {
       "basename": "Lógica",
@@ -78,43 +94,39 @@
     },
     {
       "basename": "Conjuntos Potencia",
-      "path": "08 - Nuevos/Conjuntos Potencia.md"
+      "path": "05 - Notas en bruto/Conjuntos Potencia.md"
     },
     {
       "basename": "Particiones de Conjuntos",
-      "path": "08 - Nuevos/Particiones de Conjuntos.md"
+      "path": "05 - Notas en bruto/Particiones de Conjuntos.md"
     },
     {
       "basename": "Subconjuntos",
-      "path": "08 - Nuevos/Subconjuntos.md"
-    },
-    {
-      "basename": "Conjunto Vació (∅)",
-      "path": "08 - Nuevos/Conjunto Vació (∅).md"
+      "path": "05 - Notas en bruto/Subconjuntos.md"
     },
     {
       "basename": "Operaciones Entre Conjuntos",
-      "path": "08 - Nuevos/Operaciones Entre Conjuntos.md"
+      "path": "05 - Notas en bruto/Operaciones Entre Conjuntos.md"
     },
     {
       "basename": "Uniones e intersecciones de una Colección Indexada de Conjuntos",
-      "path": "08 - Nuevos/Uniones e intersecciones de una Colección Indexada de Conjuntos.md"
+      "path": "05 - Notas en bruto/Uniones e intersecciones de una Colección Indexada de Conjuntos.md"
     },
     {
       "basename": "Relaciones Entre Conjuntos",
-      "path": "08 - Nuevos/Relaciones Entre Conjuntos.md"
+      "path": "05 - Notas en bruto/Relaciones Entre Conjuntos.md"
     },
     {
       "basename": "Diagramas de Venn",
-      "path": "08 - Nuevos/Diagramas de Venn.md"
+      "path": "05 - Notas en bruto/Diagramas de Venn.md"
     },
     {
       "basename": "Igualdad",
-      "path": "08 - Nuevos/Igualdad.md"
+      "path": "05 - Notas en bruto/Igualdad.md"
     },
     {
       "basename": "Conjuntos",
-      "path": "08 - Nuevos/Conjuntos.md"
+      "path": "05 - Notas en bruto/Conjuntos.md"
     },
     {
       "basename": "Leyes Lógicas",
@@ -134,7 +146,7 @@
     },
     {
       "basename": "Métodos de demostración",
-      "path": "08 - Nuevos/Métodos de demostración.md"
+      "path": "05 - Notas en bruto/Métodos de demostración.md"
     },
     {
       "basename": "Cuantificadores Anidados",
@@ -146,7 +158,7 @@
     },
     {
       "basename": "Funciones Proposicionales o Predicado",
-      "path": "08 - Nuevos/Funciones Proposicionales o Predicado.md"
+      "path": "05 - Notas en bruto/Funciones Proposicionales o Predicado.md"
     },
     {
       "basename": "Razonamiento",
@@ -187,18 +199,6 @@
     {
       "basename": "Proposiciones Generales",
       "path": "05 - Notas en bruto/Proposiciones Generales.md"
-    },
-    {
-      "basename": "Recta Secante y Tangente",
-      "path": "05 - Notas en bruto/Recta Secante y Tangente.md"
-    },
-    {
-      "basename": "Valor Absoluto",
-      "path": "05 - Notas en bruto/Valor Absoluto.md"
-    },
-    {
-      "basename": "Matriz Triangular Superior",
-      "path": "05 - Notas en bruto/Matriz Triangular Superior.md"
     }
   ],
   "omittedPaths": [],
