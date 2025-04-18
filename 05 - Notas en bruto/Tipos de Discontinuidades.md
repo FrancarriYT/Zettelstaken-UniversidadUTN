@@ -9,11 +9,11 @@ tags: []
 
 ## Clasificación de Discontinuidades
 
-| Tipo                    | Características                                                  | Ejemplo Visual                              | Comportamiento del Límite                        |
-| ----------------------- | ---------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------ |
-| **Removible**           | $\lim_{x\to a} f(x)$ existe pero $f(a)$ no existe o es diferente | ![Hueco](discontinuidadRemovibleLímite.png) | $\lim_{x\to a} f(x) = L \neq f(a)$               |
-| **De Salto**            | Límites laterales existen pero son diferentes                    | ![Salto](ContinuidadLateralLímite.png)      | $\lim_{x\to a^-} f(x) \neq \lim_{x\to a^+} f(x)$ |
-| **Infinita O Esencial** | Al menos un límite lateral es infinito                           | ![Asíntota](DiscontinuidadInfinita.png)     | $\lim_{x\to a} f(x) = \pm\infty$                 |
+| Tipo                     | Características                                                  | Ejemplo Visual                              | Comportamiento del Límite                        |
+| ------------------------ | ---------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------ |
+| **Removible O Evitable** | $\lim_{x\to a} f(x)$ existe pero $f(a)$ no existe o es diferente | ![Hueco](discontinuidadRemovibleLímite.png) | $\lim_{x\to a} f(x) = L \neq f(a)$               |
+| **De Salto**             | Límites laterales existen pero son diferentes                    | ![Salto](ContinuidadLateralLímite.png)      | $\lim_{x\to a^-} f(x) \neq \lim_{x\to a^+} f(x)$ |
+| **Infinita O Esencial**  | Al menos un límite lateral es infinito                           | ![Asíntota](DiscontinuidadInfinita.png)     | $\lim_{x\to a} f(x) = \pm\infty$                 |
 ## Ejemplos Clave
 
 1. **Discontinuidad Removible**:
