@@ -24,3 +24,16 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
      - [[Menor Complementario y Cofactor]]  
      - [[Desarrollo por Cofactores y Regla de Laplace]]
      - [[Fórmula para la inversa de una matriz]]
+
+
+## Unidad 3: Sistema de Ecuaciones Lineales (SEL)
+- **Concepto clave**: La representación, análisis y solución de problemas lineales.
+- **Contenido:** 
+    - [[Definición de sistema de ecuaciones lineales]]
+    - [[Solución de una Ecuación Lineal]] 
+    - [[Incógnitas de una Ecuación Lineal]] 
+    - [[Conjunto Solución]] 
+    - [[Clasificación de sistemas lineales según la solución]] 
+    - [[Resolución de sistemas lineales]]
+    - [[Sistemas Cuadrados]]
+    - [[Teorema de equivalencias lógicas]]

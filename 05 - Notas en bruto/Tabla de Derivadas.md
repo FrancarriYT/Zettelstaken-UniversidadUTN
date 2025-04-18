@@ -1,15 +1,14 @@
 ---
-date: 2025-04-10T19:24
+date: 2025-04-17T18:52
 Status: 
 tags: []
 ---
 **Etiquetas**: [[Análisis Matemático I]]
 
-# Derivadas Laterales
-asdasdasd
+# Tabla de Derivadas
 
+![[TablaDeDerivadas.png]]
 ---
 #### Vease también o relacionado
 
 #### Referencias
-
