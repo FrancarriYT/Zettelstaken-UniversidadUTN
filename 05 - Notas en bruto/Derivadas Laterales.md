@@ -41,7 +41,6 @@ $f(x) = \sqrt{x}$ en $x=0$:
 - $f'_-(0)$ no existe (fuera del dominio).
 
 **Interpretación:** Tangente vertical en $x=0$.
-
 ## 3. Aplicaciones Prácticas
 
 ### a) Optimización de funciones a trozos

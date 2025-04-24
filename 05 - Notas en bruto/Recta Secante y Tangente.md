@@ -16,7 +16,6 @@ Una **recta secante** (del latín *secans*, que significa "cortar") es una recta
   - $P(a, f(a))$ es el punto fijo.
   - $Q(x, f(x))$ es un punto cercano a $P$.
 
----
 
 ## Definición de Recta Tangente
 Una **recta tangente** (del latín *tangens*, que significa "tocar") es una recta que toca una curva en un **único punto**, compartiendo la misma dirección que la curva en ese punto. La pendiente de la recta tangente se define como el límite de las pendientes de las rectas secantes cuando $Q$ se acerca a $P$.
@@ -27,7 +26,6 @@ Una **recta tangente** (del latín *tangens*, que significa "tocar") es una rect
   $m = f'(a)$
   Donde $f'(a)$ es la derivada de $f$ en $( x = a )$.
 ![[PendienteRectaTangente.png]]
----
 
 ## Ejemplo: Recta Tangente a una Parábola
 Consideremos la parábola \( y = x^2 \) y el punto \( P(1, 1) \).
@@ -46,14 +44,12 @@ Consideremos la parábola \( y = x^2 \) y el punto \( P(1, 1) \).
 
    $y - 1 = 2(x - 1) \quad \Rightarrow \quad y = 2x - 1$
 
----
 
 ## Visualización del Proceso de Límite
 Cuando $Q$ se aproxima a $P$ a lo largo de la curva, las rectas secantes $PQ$ giran alrededor de P y se aproximan a la recta tangente $t$. Este proceso se ilustra en la siguiente figura (*Sección 2.1 Stewart unidad 2, figura 3*):
 
 ![[ProcesoLímiteTangencial.png]]
 
----
 
 ## Aplicaciones
 - **Recta secante**: Aproximación de tasas de cambio promedio.
