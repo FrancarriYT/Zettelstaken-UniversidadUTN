@@ -118,7 +118,7 @@ Vemos que la $det(B) = -6$, es decir, $det(B) = 3 . (-2) = 3det(A)$
 
 Si $A$ = $\begin{bmatrix} 1 & 2 \\ 3 & 4 \\ \end{bmatrix}$ y su $det(A) = -2$
 
-   $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \\ \end{bmatrix} \sim \begin{bmatrix} 3 & 6 \\ 3 & 4 \\ \end{bmatrix}$ = B
+   $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \\ \end{bmatrix} \sim \begin{bmatrix} 7 & 10 \\ 3 & 4 \\ \end{bmatrix}$ = B
          $(F_{1} + 2F_{2} \rightarrow F_{1}')$
 
 Vemos que la $det(B) = -2$, es decir, $det(B) = det(A)$
