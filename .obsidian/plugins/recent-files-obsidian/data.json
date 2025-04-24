@@ -1,56 +1,84 @@
 {
   "recentFiles": [
     {
-      "basename": "Clasificación de sistemas lineales según la solución",
-      "path": "05 - Notas en bruto/Clasificación de sistemas lineales según la solución.md"
-    },
-    {
-      "basename": "Conjunto Solución",
-      "path": "05 - Notas en bruto/Conjunto Solución.md"
-    },
-    {
-      "basename": "Conjunto Vació (∅)",
-      "path": "05 - Notas en bruto/Conjunto Vació (∅).md"
-    },
-    {
-      "basename": "Combinaciones",
-      "path": "05 - Notas en bruto/Combinaciones.md"
-    },
-    {
-      "basename": "Algebra y Geometría Analítica",
-      "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
-    },
-    {
-      "basename": "Determinante de una matriz",
-      "path": "05 - Notas en bruto/Determinante de una matriz.md"
-    },
-    {
-      "basename": "Desarrollo por Cofactores y Regla de Laplace",
-      "path": "05 - Notas en bruto/Desarrollo por Cofactores y Regla de Laplace.md"
-    },
-    {
-      "basename": "Fórmula para la inversa de una matriz",
-      "path": "Fórmula para la inversa de una matriz.md"
+      "basename": "Indeterminaciones",
+      "path": "05 - Notas en bruto/Indeterminaciones.md"
     },
     {
       "basename": "Análisis Matemático I",
       "path": "02 - Areas/indices/Análisis Matemático I.md"
     },
     {
-      "basename": "Producto Elemental",
-      "path": "05 - Notas en bruto/Producto Elemental.md"
+      "basename": "Límites Infinitos",
+      "path": "05 - Notas en bruto/Límites Infinitos.md"
+    },
+    {
+      "basename": "Continuidad de Funciones",
+      "path": "05 - Notas en bruto/Continuidad de Funciones.md"
+    },
+    {
+      "basename": "Tipos de Discontinuidades",
+      "path": "05 - Notas en bruto/Tipos de Discontinuidades.md"
+    },
+    {
+      "basename": "Definición de Límite",
+      "path": "05 - Notas en bruto/Definición de Límite.md"
+    },
+    {
+      "basename": "Recta Secante y Tangente",
+      "path": "05 - Notas en bruto/Recta Secante y Tangente.md"
+    },
+    {
+      "basename": "Derivada de la Exponencial",
+      "path": "08 - Nuevos/Derivada de la Exponencial.md"
+    },
+    {
+      "basename": "Derivadas Laterales",
+      "path": "08 - Nuevos/Derivadas Laterales.md"
+    },
+    {
+      "basename": "Derivadas de Funciones Compuestas",
+      "path": "08 - Nuevos/Derivadas de Funciones Compuestas.md"
+    },
+    {
+      "basename": "Teorema de la Compresión",
+      "path": "05 - Notas en bruto/Teorema de la Compresión.md"
+    },
+    {
+      "basename": "Fórmula para la inversa de una matriz",
+      "path": "Fórmula para la inversa de una matriz.md"
+    },
+    {
+      "basename": "Algebra y Geometría Analítica",
+      "path": "02 - Areas/indices/Algebra y Geometría Analítica.md"
+    },
+    {
+      "basename": "Límites Laterales",
+      "path": "05 - Notas en bruto/Límites Laterales.md"
+    },
+    {
+      "basename": "Menor Complementario y Cofactor",
+      "path": "05 - Notas en bruto/Menor Complementario y Cofactor.md"
+    },
+    {
+      "basename": "Determinante de una matriz",
+      "path": "05 - Notas en bruto/Determinante de una matriz.md"
     },
     {
       "basename": "Matriz Inversa",
       "path": "05 - Notas en bruto/Matriz Inversa.md"
     },
     {
-      "basename": "Entorno Simétrico y Entorno Reducido",
-      "path": "05 - Notas en bruto/Entorno Simétrico y Entorno Reducido.md"
+      "basename": "Desarrollo por Cofactores y Regla de Laplace",
+      "path": "05 - Notas en bruto/Desarrollo por Cofactores y Regla de Laplace.md"
     },
     {
-      "basename": "Derivadas de Funciones Compuestas",
-      "path": "05 - Notas en bruto/Derivadas de Funciones Compuestas.md"
+      "basename": "Producto Elemental",
+      "path": "05 - Notas en bruto/Producto Elemental.md"
+    },
+    {
+      "basename": "Entorno Simétrico y Entorno Reducido",
+      "path": "05 - Notas en bruto/Entorno Simétrico y Entorno Reducido.md"
     },
     {
       "basename": "Lógica y Estructuras Discretas",
@@ -59,10 +87,6 @@
     {
       "basename": "Inducción Matemática",
       "path": "05 - Notas en bruto/Inducción Matemática.md"
-    },
-    {
-      "basename": "Menor Complementario y Cofactor",
-      "path": "05 - Notas en bruto/Menor Complementario y Cofactor.md"
     },
     {
       "basename": "Asíntotas Horizontales",
@@ -82,7 +106,7 @@
     },
     {
       "basename": "Sucesiones y recurrencia",
-      "path": "05 - Notas en bruto/Sucesiones y recurrencia.md"
+      "path": "08 - Nuevos/Sucesiones y recurrencia.md"
     },
     {
       "basename": "Lógica",
@@ -94,39 +118,43 @@
     },
     {
       "basename": "Conjuntos Potencia",
-      "path": "05 - Notas en bruto/Conjuntos Potencia.md"
+      "path": "08 - Nuevos/Conjuntos Potencia.md"
     },
     {
       "basename": "Particiones de Conjuntos",
-      "path": "05 - Notas en bruto/Particiones de Conjuntos.md"
+      "path": "08 - Nuevos/Particiones de Conjuntos.md"
     },
     {
       "basename": "Subconjuntos",
-      "path": "05 - Notas en bruto/Subconjuntos.md"
+      "path": "08 - Nuevos/Subconjuntos.md"
+    },
+    {
+      "basename": "Conjunto Vació (∅)",
+      "path": "08 - Nuevos/Conjunto Vació (∅).md"
     },
     {
       "basename": "Operaciones Entre Conjuntos",
-      "path": "05 - Notas en bruto/Operaciones Entre Conjuntos.md"
+      "path": "08 - Nuevos/Operaciones Entre Conjuntos.md"
     },
     {
       "basename": "Uniones e intersecciones de una Colección Indexada de Conjuntos",
-      "path": "05 - Notas en bruto/Uniones e intersecciones de una Colección Indexada de Conjuntos.md"
+      "path": "08 - Nuevos/Uniones e intersecciones de una Colección Indexada de Conjuntos.md"
     },
     {
       "basename": "Relaciones Entre Conjuntos",
-      "path": "05 - Notas en bruto/Relaciones Entre Conjuntos.md"
+      "path": "08 - Nuevos/Relaciones Entre Conjuntos.md"
     },
     {
       "basename": "Diagramas de Venn",
-      "path": "05 - Notas en bruto/Diagramas de Venn.md"
+      "path": "08 - Nuevos/Diagramas de Venn.md"
     },
     {
       "basename": "Igualdad",
-      "path": "05 - Notas en bruto/Igualdad.md"
+      "path": "08 - Nuevos/Igualdad.md"
     },
     {
       "basename": "Conjuntos",
-      "path": "05 - Notas en bruto/Conjuntos.md"
+      "path": "08 - Nuevos/Conjuntos.md"
     },
     {
       "basename": "Leyes Lógicas",
@@ -146,7 +174,7 @@
     },
     {
       "basename": "Métodos de demostración",
-      "path": "05 - Notas en bruto/Métodos de demostración.md"
+      "path": "08 - Nuevos/Métodos de demostración.md"
     },
     {
       "basename": "Cuantificadores Anidados",
@@ -158,7 +186,7 @@
     },
     {
       "basename": "Funciones Proposicionales o Predicado",
-      "path": "05 - Notas en bruto/Funciones Proposicionales o Predicado.md"
+      "path": "08 - Nuevos/Funciones Proposicionales o Predicado.md"
     },
     {
       "basename": "Razonamiento",
@@ -171,34 +199,6 @@
     {
       "basename": "Tablas de Verdad",
       "path": "05 - Notas en bruto/Tablas de Verdad.md"
-    },
-    {
-      "basename": "Prioridad de Conectivos Lógicos",
-      "path": "05 - Notas en bruto/Prioridad de Conectivos Lógicos.md"
-    },
-    {
-      "basename": "Implicaciones Asociadas",
-      "path": "05 - Notas en bruto/Implicaciones Asociadas.md"
-    },
-    {
-      "basename": "Tipos de condicionales",
-      "path": "05 - Notas en bruto/Tipos de condicionales.md"
-    },
-    {
-      "basename": "Lógica de Conectivos",
-      "path": "05 - Notas en bruto/Lógica de Conectivos.md"
-    },
-    {
-      "basename": "Lógica Proposicional",
-      "path": "05 - Notas en bruto/Lógica Proposicional.md"
-    },
-    {
-      "basename": "Composición de Funciones (F. Compuesta)",
-      "path": "05 - Notas en bruto/Composición de Funciones (F. Compuesta).md"
-    },
-    {
-      "basename": "Proposiciones Generales",
-      "path": "05 - Notas en bruto/Proposiciones Generales.md"
     }
   ],
   "omittedPaths": [],
