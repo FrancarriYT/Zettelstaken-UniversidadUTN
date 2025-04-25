@@ -5,7 +5,12 @@
     "fontSize": 16,
     "emojiStyle": "native",
     "iconColor": null,
-    "recentlyUsedIcons": [],
+    "recentlyUsedIcons": [
+      "🍆",
+      "LiAlertTriangle",
+      "LiActivitySquare",
+      "LiAlignVerticalSpaceAround"
+    ],
     "recentlyUsedIconsSize": 5,
     "rules": [
       {
@@ -88,5 +93,6 @@
     "lucideIconPackType": "native",
     "debugMode": false,
     "useInternalPlugins": false
-  }
+  },
+  "03 - Recursos/Videos/Video. (208) Earl Nightingale - How to Master the Basic Fundamentals of Life and Success.md": "🍆"
 }

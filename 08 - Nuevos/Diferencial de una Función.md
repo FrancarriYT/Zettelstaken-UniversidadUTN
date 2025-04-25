@@ -1,0 +1,1 @@
+![[Diferencial de una Función-1.png]]
