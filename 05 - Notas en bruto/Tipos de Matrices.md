@@ -22,17 +22,17 @@ tags:
 - ### Matriz Fila (F) 
 Las matrices filas son las que en su orden solo tiene 1xm 
 
-![[Pasted image 20250325165519.png]]  
+![[Matriz Fila.png]]  
 
 - ### Matriz Columna (C) 
 Las matrices columna son las que en su orden solo tiene nx1 
 
-![[Pasted image 20250325165727.png]] 
+![[Matriz Columna.png]] 
 
 - ### Matriz Identidad (Ɪ)
 Es una matriz cuadrada (orden n) en donde todos los elementos de la digital principal igual a 1 y el resto de los elementos 0
 
-![[Pasted image 20250325170054.png]] 
+![[Matriz Identidad.png]] 
 
 - ### Matriz Nula 
 Es una matriz de orden nxm donde todos los elementos que la conforman son iguales a 0
