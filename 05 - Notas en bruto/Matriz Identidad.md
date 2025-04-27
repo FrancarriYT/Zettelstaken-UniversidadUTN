@@ -16,6 +16,9 @@ Ejemplos:
 
      $I_{3} = \begin{bmatrix} \color{green}1 & 0 & 0 \\ 0 & \color{green}1 & 0 \\ 0 & 0 & \color{green}1 \end{bmatrix}$
 
+
+(Caso especifico de la matriz escalar)
+
 ---
 #### Vease también o relacionado
 

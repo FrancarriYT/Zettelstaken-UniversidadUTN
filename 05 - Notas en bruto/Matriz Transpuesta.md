@@ -18,12 +18,17 @@ Ejemplo:
 #### Propiedades
 
 - $(A^T)^T = A$
-- $(A + B)^T = A^T + B^T$
-- $(A - B)^T = A^T - B^T$
+- $(A^n)^T = (A^T)^n$    $(n ∈ \mathbb{N})$
+- $(A^{-1})^{T}=( A^{T})^{-1}$
+- $(A \pm  B)^T = A^T \pm  B^T$
 - $(kA)^T = k.A^T$    $(k ∈ \mathbb{R})$
 - $(A.B)^T = B^T. A^T$
-- $(A^n)^T = (A^T)^n$    $(n ∈ \mathbb{N})$
 
+Extra:
+
+$(MTS)^{T}=MTI$
+$(MTI)^{T}=MTS$
+- $I^{T}=I$
 
 ---
 #### Vease también o relacionado

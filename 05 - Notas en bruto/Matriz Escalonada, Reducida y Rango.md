@@ -1,6 +1,12 @@
-# Rango de una Matriz
+---
+date: 2025-04-27T19:44
+Status: 
+tags: []
+---
+**Etiquetas**: [[Algebra y Geometría Analítica]]
 
-- ### Matriz Escalonada
+# Matriz Escalonada
+
 Es una matriz escalonada por filas si se cumple las siguientes condiciones: 
 
 1) Si una fila consta completamente de ceros, esta misma se encontrara en la parte de abajo de la matriz 
@@ -14,16 +20,18 @@ $$\begin{bmatrix} 3 & 1 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 1 & 2 \\ \end{bmatri
 $$\begin{bmatrix} 2 & 0\\ 0 & 1 \\ 0&0 \\ \end{bmatrix} \text{No Escalonada }$$
 
 
-- ### Matriz Escalonada-Reducida 
+# Matriz Escalonada-Reducida 
+
 Una matriz es escalonada y reducida por filas si satisface que: 
 
 1) Esta en forma escalonada por filas
 2) Cada fila que tiene a un 1 principal tiene ceros en todos los otros lugares
 
 Ejemplos: 
-![[Pasted image 20250325193822.png]] 
+![[Rango de una Matriz (Ejemplo).png]] 
 
-- ***Rango de una Matriz Escalonada o Escalonada Reducida*** 
+# Rango de una Matriz Escalonada o Escalonada Reducida 
+
 Dada una matriz de orden nxm se llama rango de A al número de filas NO NULAS que tenga una matriz escalonada equivalente de A. Es decir el rango de una matriz es el número de pivotes que presenta la matriz A al escalonarla
 
 Ejemplo:
@@ -32,3 +40,11 @@ $$A=\begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 2 \\ 0&0 &0 \\ \end{bmatrix} \mapsto p(
 El rango de la matriz Identidad es equivalente al orden que esta misma tiene: 
 
 $$I=\begin{bmatrix} 1 & 0&0 \\ 0& 1 & 0\\ 0&0 &1 \\ \end{bmatrix}\mapsto p(A)=3$$
+
+
+
+
+---
+#### Vease también o relacionado
+
+#### Referencias

@@ -16,5 +16,5 @@ C.(A.B) = C.Ɪ →  Premultiplico por C
 B=C → Por ser Ɪ elem. neutro 
 
 $$B\neq C \wedge B=C$$$$ABSURDO$$
-
+Por lo tanto, la inversa de A es unica.
 

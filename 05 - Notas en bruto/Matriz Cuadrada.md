@@ -18,7 +18,10 @@ Las matrices cuadradas se clasifican en los siguientes tipos:
 
 - [[Matriz Triangular Inferior]]
 - [[Matriz Triangular Superior]]
-- [[Matriz Diagonal]]
+- [[Matriz Diagonal y Matriz Escalar]]
+- [[Matriz Identidad]]
+  
+  
 ---
 #### Referencias
 - [[Matrices]]

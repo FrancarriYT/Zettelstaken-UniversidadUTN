@@ -20,7 +20,6 @@ Dada una matriz $A$ de nxn, la traza de A, denotada $tr(A)$, es la suma de los e
 
 
 
-
 ---
 #### Vease también o relacionado
 
