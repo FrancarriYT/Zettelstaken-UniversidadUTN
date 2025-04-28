@@ -3,7 +3,7 @@ date: 2025-04-17T19:07
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Regla De La Cadena
 ![[ReglaDeLaCadena.png]]

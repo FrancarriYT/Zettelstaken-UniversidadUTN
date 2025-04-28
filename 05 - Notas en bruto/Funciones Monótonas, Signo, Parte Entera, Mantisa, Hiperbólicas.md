@@ -1,3 +1,12 @@
+---
+date: 2025-04-28T17:16
+Status: 
+tags: []
+---
+**Etiquetas**: [[Relaciones y Funciones]]
+
+# Funciones Monótonas, Signo, Parte Entera, Mantisa, Hiperbólicas
+
 ## Función Monótona
 
 Una función es monótona si para todo X1 y X2 del domino de la función se verifica que: 

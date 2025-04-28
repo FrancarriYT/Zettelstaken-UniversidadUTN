@@ -3,7 +3,7 @@ date: 2025-03-13T18:54
 Status: 
 tags:
 ---
-**Etiquetas**: [[Matemática]] 
+**Etiquetas**: 
 
 # Números Reales
 

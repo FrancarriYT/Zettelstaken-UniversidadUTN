@@ -3,7 +3,7 @@ date: 2025-04-17T19:36
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Derivadas Implícitas
 

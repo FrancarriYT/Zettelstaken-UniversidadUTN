@@ -3,7 +3,7 @@ date: 2025-03-19T16:29
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Relaciones y Funciones]]
 
 # Operaciones con Funciones
 

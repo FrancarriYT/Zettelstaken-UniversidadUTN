@@ -3,7 +3,7 @@ date: 2025-03-20T11:12
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Relaciones y Funciones]]
 
 # Función Inyectiva
 

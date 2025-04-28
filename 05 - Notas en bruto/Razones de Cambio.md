@@ -3,7 +3,7 @@ date: 2025-03-26T19:31
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Razones de Cambio
 ![[RazonesDeCambio.png]]

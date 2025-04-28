@@ -3,7 +3,7 @@ date: 2025-04-17T18:47
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Rectas Tangentes Verticales vs Puntos Cuspidales
 

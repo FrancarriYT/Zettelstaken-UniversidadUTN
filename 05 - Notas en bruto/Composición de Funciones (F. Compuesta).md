@@ -3,7 +3,7 @@ date: 2025-03-20T10:09
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Relaciones y Funciones]]
 
 # Composición de Funciones (F. Compuesta)
 

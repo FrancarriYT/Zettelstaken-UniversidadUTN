@@ -3,7 +3,7 @@ date: 2025-03-25T22:32
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Tipos de Discontinuidades
 

@@ -3,7 +3,7 @@ date: 2025-03-18T19:40
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Recta Secante y Tangente
 ![[RectaSecanteYTangente.png]]

@@ -3,7 +3,7 @@ date: 2025-03-25T20:52
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Continuidad de Funciones
 

@@ -1,5 +1,10 @@
+---
+date: 2025-04-28T17:15
+Status: 
+tags:
+---
 # Funciones Inversas 
-
+**Etiquetas**: [[Relaciones y Funciones]]
 Es una ==función que realiza el camino contrario a otra función==. Por ejemplo, si una función asigna elementos de un conjunto a elementos de otro conjunto, la función inversa asigna los elementos del segundo conjunto a los del primero.
 
 Sea f una función biyectiva (uno en uno).  
@@ -32,3 +37,10 @@ IMPORTANTE: La función inversa debe llevar $f^{-1}(x) \text{ o } y^{-1}$
 - Si $f(a) = b$, entonces $f^{-1}(b) = a$
 
 - Si una función tiene una función inversa, es inyectiva.
+
+
+
+---
+#### Vease también o relacionado
+
+#### Referencias

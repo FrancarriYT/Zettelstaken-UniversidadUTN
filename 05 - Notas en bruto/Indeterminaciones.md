@@ -3,7 +3,7 @@ date: 2025-03-19T21:26
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Indeterminaciones
 

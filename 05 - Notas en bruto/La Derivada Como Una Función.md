@@ -3,7 +3,7 @@ date: 2025-04-01T20:33
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # La Derivada Como Una Función
 ### 1.1 Derivada en un punto 

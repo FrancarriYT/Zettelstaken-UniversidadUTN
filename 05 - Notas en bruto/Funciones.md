@@ -3,7 +3,7 @@ date: 2025-03-13T19:12
 Status: 
 tags: 
 ---
-**Etiquetas**: [[Matemática]]
+**Etiquetas**: [[Relaciones y Funciones]]
 # Funciones
 
 Las **funciones** son una de las ideas más importantes en matemáticas. Surgen cuando una cantidad depende de otra. Formalmente, una función es una regla que asigna a cada elemento de un conjunto (llamado **dominio**) exactamente un elemento de otro conjunto (llamado **codominio**).

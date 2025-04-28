@@ -3,7 +3,7 @@ date: 2025-04-10T19:24
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Derivadas Laterales
 

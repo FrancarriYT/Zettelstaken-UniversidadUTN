@@ -3,7 +3,7 @@ date: 2025-03-13T19:12
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática]]
+**Etiquetas**: [[Relaciones y Funciones]]
 
 # Valor Absoluto
 El **valor absoluto** de un número real $(a)$, denotado por $(|a|)$, se define como:
@@ -30,7 +30,7 @@ En otras palabras, el valor absoluto representa la distancia de un número al ce
 4. **Desigualdad triangular**: $(|a + b| \leq |a| + |b|)$.
 5. **Multiplicativa**: $(|a \cdot b| = |a| \cdot |b|)$.
 
-El valor absoluto es fundamental en el estudio de desigualdades, límites y funciones en [[Análisis Matemático I]].
+El valor absoluto es fundamental en el estudio de desigualdades, límites y funciones en Análisis Matemático I.
 
 ---
 #### Vease también o relacionado

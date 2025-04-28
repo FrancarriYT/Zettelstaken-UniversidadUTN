@@ -3,7 +3,7 @@ date: 2025-04-17T17:24
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Infinitésimos y Funciones Equivalentes en Límites
 ## 1. Infinitésimos (Funciones Infinitamente Pequeñas)

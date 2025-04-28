@@ -3,7 +3,7 @@ date: 2025-03-23T11:30
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Límites Infinitos
 

@@ -3,7 +3,7 @@ date: 2025-03-26T08:27
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Teorema del Valor Intermedio (TVI)
 

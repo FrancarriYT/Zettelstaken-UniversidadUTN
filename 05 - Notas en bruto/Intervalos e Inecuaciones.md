@@ -3,7 +3,7 @@ date: 2025-03-13T19:02
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática]]
+**Etiquetas**: [[Relaciones y Funciones]]s
 
 # Intervalos e Inecuaciones
 

@@ -3,7 +3,7 @@ date: 2025-03-13T20:53
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Relaciones y Funciones]]
 # Traslación, Alargamiento, Contracción y Reflexión de Gráficas 
 
 

@@ -3,7 +3,7 @@ date: 2025-04-02T13:25
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Regla del Múltiplo, Suma y Diferencia de la Derivación
 

@@ -7,37 +7,16 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 ## Unidad 1: Relaciones y Funciones
 - **Concepto clave**: Estudio de funciones, dominio, imagen y operaciones con funciones.
 - Contenido:
-	- [[Números Reales]]
-	- [[Intervalos e Inecuaciones]]
-	- [[Valor Absoluto]]
-	- [[Coordenadas Cartesianas]]
-	- [[Entorno Simétrico y Entorno Reducido]]
-	- [[Funciones]]
-	- [[Dominio, Dominio Natural y Dominio Restringido]]
-	- [[Traslación y Reflexión de Gráficas]]
-	- [[Funciones Pares e Impares]]
-	- [[Funciones Inversas]]
-	- [[Funciones Monótonas, Signo, Parte Entera, Mantisa, Hiperbólicas]]
+- [[Relaciones y Funciones]]
+
 
 ---
 
 ## Unidad 2: Límites y Continuidad
+
 - **Concepto clave**: Límites funcionales, continuidad y asíntotas.
 - Contenido:
-	- [[Definición de Límite]]
-	- [[Límites Laterales]]
-	- [[Límites Infinitos]]
-	- [[Indeterminaciones]]
-	- [[Teorema de la Compresión]]
-	- [[Continuidad de Funciones]]
-	- [[Tipos de Discontinuidades]]
-	- [[Límites Trigonométricos Fundamentales]]
-	- [[Asíntotas Horizontales]]
-	- [[Límites Infinitos al Infinito]]
-	- [[Infinitésimos y Funciones Equivalentes en Límites]]
-	- [[Teorema del Valor Intermedio (TVI)]]
-	- [[Teorema de Bolzano]]
-	- [[Teorema de Weierstrass]]
+- [[Límites y Continuidad]]
 
 
 ---
@@ -45,26 +24,8 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 ## Unidad 3: Derivadas y Diferenciales
 - **Concepto clave**: Derivadas, rectas tangentes y aplicaciones.
 - Contenido:
-	- [[Recta Secante y Tangente]]
-	- [[Recta Tangente Reducida]]
-	- [[Derivada de una Función]]
-	- [[Razones de Cambio]]
-	- [[La Derivada Como Una Función]]
-	- [[Derivadas Laterales]]
-	- [[Rectas Tangente Verticales]]
-	- [[Rectas Tangentes Verticales vs Puntos Cuspidales]]
-	- [[Derivada de Una Constante]]
-	- [[Derivada de la Potencia]]
-	- [[Regla del Múltiplo, Suma y Diferencia de la Derivación]]
-	- [[Regla del Producto y Regla del Cociente de la Derivación]]
-	- [[Derivada de la Exponencial]]
-	- [[Derivadas de Funciones Trigonométricas]]
-	- [[Regla De La Cadena]]
-	- [[Derivadas Implícitas]]
-	- [[Diferencial de una Función]]
-	- [[Crecimiento y Concavidad de Funciones]]
-	- [[Derivadas Sucesivas]]
-	EXTRA: [[Tabla de Derivadas]]
+- [[Derivadas y Diferenciales]]
+
 
 ---
 

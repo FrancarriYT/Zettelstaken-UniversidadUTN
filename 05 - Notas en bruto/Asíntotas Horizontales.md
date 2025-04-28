@@ -3,7 +3,7 @@ date: 2025-03-25T23:16
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Asíntotas Horizontales
 

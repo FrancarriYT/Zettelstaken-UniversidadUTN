@@ -3,7 +3,7 @@ date: 2025-03-18T19:58
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Derivada de una Función
 

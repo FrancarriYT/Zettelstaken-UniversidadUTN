@@ -3,7 +3,7 @@ date: 2025-03-13T20:06
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática]]
+**Etiquetas**: [[Relaciones y Funciones]]
 
 # Funciones Pares e Impares
 
@@ -104,7 +104,7 @@ Una función puede **no ser par ni impar** si no cumple ninguna de las dos condi
 ---
 
 ## Véase también o relacionado
-- [[Funciones: Definición y Dominio]]
+
 
 
 

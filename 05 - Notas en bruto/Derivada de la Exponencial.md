@@ -3,7 +3,7 @@ date: 2025-04-02T13:48
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Derivada de la Exponencial
 

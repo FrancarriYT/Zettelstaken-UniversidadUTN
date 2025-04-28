@@ -3,7 +3,7 @@ date: 2025-03-26T08:37
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Teorema de Weierstrass
 ![[TeoremaDeWeierstrass.png]]

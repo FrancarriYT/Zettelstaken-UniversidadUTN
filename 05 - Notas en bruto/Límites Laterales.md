@@ -3,7 +3,7 @@ date: 2025-03-19T21:25
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Límites Laterales
 

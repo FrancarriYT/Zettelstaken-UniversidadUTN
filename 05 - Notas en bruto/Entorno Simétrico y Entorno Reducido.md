@@ -3,7 +3,7 @@ date: 2025-03-19T14:19
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Relaciones y Funciones]]
 
 # Entorno Simétrico
 

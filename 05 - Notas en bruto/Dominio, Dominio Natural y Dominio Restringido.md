@@ -3,7 +3,7 @@ date: 2025-03-19T15:39
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Relaciones y Funciones]]
 
 # Dominio
 

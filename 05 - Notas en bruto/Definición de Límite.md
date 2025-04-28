@@ -3,7 +3,7 @@ date: 2025-03-19T20:57
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Definición de Límite
 ![[LimiteImagen.png]]

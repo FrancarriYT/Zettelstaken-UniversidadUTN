@@ -3,7 +3,7 @@ date: 2025-03-25T20:38
 Status: 
 tags: []
 ---
-**Etiquetas**: [[
+**Etiquetas**: [[Límites y Continuidad]]
 
 # Teorema de la Compresión
 

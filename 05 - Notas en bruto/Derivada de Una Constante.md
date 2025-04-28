@@ -3,7 +3,7 @@ date: 2025-04-02T12:32
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Derivada de Una Constante
 

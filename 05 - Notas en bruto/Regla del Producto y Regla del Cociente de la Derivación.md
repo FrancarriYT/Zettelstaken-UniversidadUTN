@@ -3,7 +3,7 @@ date: 2025-04-17T17:44
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Análisis Matemático I]]
+**Etiquetas**: [[Derivadas y Diferenciales]]
 
 # Regla del Producto y Regla del Cociente de la Derivación
 ## 1. Regla del Producto

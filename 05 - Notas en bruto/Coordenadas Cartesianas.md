@@ -3,7 +3,7 @@ date: 2025-03-13T19:12
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática]] [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Algebra y Geometría Analítica]]
 
 # Coordenadas Cartesianas
 
