@@ -3,7 +3,7 @@ date: 2025-04-12T20:49
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática Discreta]]
+**Etiquetas**: [[Teoría de Conjuntos]]
 
 # Permutaciones
 

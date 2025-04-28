@@ -2,7 +2,7 @@
 
 **Status:** #Kid
 
-**Etiquetas**: [[Lógica y Estructuras Discretas]] [[02 - Areas/etiquetas/Lógica]]
+**Etiquetas**: [[Lógica Proposicional]]
 
 # Cuantificación y proposiciones generales
 

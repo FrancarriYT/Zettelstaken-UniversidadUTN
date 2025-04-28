@@ -2,7 +2,7 @@
 
 Status: #Kid 
 
-Tags: [[Lógica y Estructuras Discretas]] [[02 - Areas/etiquetas/Lógica]]
+Tags: [[Lógica Proposicional]]
 
 # Lógica de Conectivos
 
@@ -70,5 +70,5 @@ Si apruebo el primer parcial de lógica, entonces no rindo el recuperatorio del 
 ### Referencias  
 
 - [[1 Lógica UTN 2024.pdf]]
-- [[Lógica Proposicional]]
+- [[Definición de Lógica Proposicional]]
 - [[Conectivos Lógicos]]

@@ -3,7 +3,7 @@ date: 2025-04-09T16:32
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Lógica y Estructuras Discretas]]
+**Etiquetas**: [[Demostraciones, Inducciones y Recurrencias]]
 
 # Sucesiones y recurrencia
 

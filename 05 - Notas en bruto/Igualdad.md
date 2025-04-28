@@ -3,7 +3,7 @@ date: 2025-04-12T14:21
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática Discreta]]
+**Etiquetas**: [[Teoría de Conjuntos]]
 
 # Igualdad
 

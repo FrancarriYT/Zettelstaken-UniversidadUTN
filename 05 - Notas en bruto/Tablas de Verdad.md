@@ -3,7 +3,7 @@ date: 2025-04-01T21:17
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Lógica]]
+**Etiquetas**: [[Lógica Proposicional]]
 
 # Tablas de Verdad
 

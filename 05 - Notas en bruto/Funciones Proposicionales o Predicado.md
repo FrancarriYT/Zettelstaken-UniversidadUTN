@@ -3,7 +3,7 @@ date: 2025-04-02T17:34
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Lógica]]
+**Etiquetas**: [[Lógica Proposicional]]
 
 # Funciones Proposicionales o Predicado
 

@@ -3,7 +3,7 @@ date: 2025-03-31T01:46
 Status: 
 tags:
 ---
-**Etiquetas**: [[Lógica]][[Lógica y Estructuras Discretas]]
+**Etiquetas**: [[Demostraciones, Inducciones y Recurrencias]]
 
 # Inducción Matemática
 

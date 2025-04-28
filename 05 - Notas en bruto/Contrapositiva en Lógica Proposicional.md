@@ -3,7 +3,7 @@ date: 2025-04-02T17:30
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Lógica]]
+**Etiquetas**: [[Lógica Proposicional]]
 
 # Contrapositiva en Lógica Proposicional
 La **contrapositiva** de una implicación p → q es la proposición ¬q → ¬p.

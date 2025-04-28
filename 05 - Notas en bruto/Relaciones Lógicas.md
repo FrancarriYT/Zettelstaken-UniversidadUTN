@@ -3,7 +3,7 @@ date: 2025-03-18T20:59
 Status: 
 tags:
 ---
-**Etiquetas**: [[Lógica y Estructuras Discretas]][[02 - Areas/etiquetas/Lógica]]
+**Etiquetas**: [[Lógica Proposicional]]
 
 # Relaciones Lógicas
 

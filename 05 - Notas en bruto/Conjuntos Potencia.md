@@ -3,7 +3,7 @@ date: 2025-04-12T15:44
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática Discreta]]
+**Etiquetas**: [[Teoría de Conjuntos]]
 
 # Conjuntos Potencia
 Dado un conjunto **A**, su **conjunto potencia** (o conjunto de partes), denotado por **𝒫(A)**, es la colección de todos los subconjuntos posibles de **A**, incluidos el conjunto vacío y el propio **A**:

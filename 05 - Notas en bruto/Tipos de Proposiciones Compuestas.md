@@ -2,7 +2,7 @@
 
 Status: #Kid 
 
-Tags: [[Lógica y Estructuras Discretas]] [[02 - Areas/etiquetas/Lógica]]
+Tags: [[Lógica Proposicional]]
 
 # Tipos de Proposiciones Compuestas
 

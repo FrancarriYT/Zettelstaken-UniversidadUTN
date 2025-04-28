@@ -3,7 +3,7 @@ date: 2025-03-28T17:11
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Lógica]]
+**Etiquetas**: [[Lógica Proposicional]]
 # Proposición
 
  Una proposición es una oración que es verdadera o falsa, pero no ambas (debido al principio de tercer excluido). Las proposiciones son los bloques básicos para crear cualquier teoría lógica. 

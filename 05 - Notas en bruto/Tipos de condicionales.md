@@ -3,7 +3,7 @@ date: 2025-04-01T21:27
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Lógica]]
+**Etiquetas**: [[Lógica Proposicional]]
 
 # Tipos de condicionales
 

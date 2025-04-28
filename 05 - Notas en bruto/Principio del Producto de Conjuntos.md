@@ -3,7 +3,7 @@ date: 2025-04-12T18:00
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática Discreta]]
+**Etiquetas**: [[Teoría de Conjuntos]]
 
 # Principio del Producto de Conjuntos
 

@@ -2,9 +2,9 @@
 
 Status: #Kid
 
-Tags: [[Lógica y Estructuras Discretas]] [[02 - Areas/etiquetas/Lógica]]
+Tags: [[Lógica Proposicional]]
 
-# Lógica Proposicional
+# Definición de Lógica Proposicional
 
 La lógica proposicional es una rama de la lógica matemática que estudia el razonamiento formal a partir de proposiciones, es decir, enunciados declarativos que pueden ser únicamente verdaderos o falsos. Se basa en la estructura y relaciones entre estas proposiciones, utilizando operadores lógicos como la conjunción (∧), disyunción (∨), negación (¬), implicación (→) y bicondicional (↔).
 

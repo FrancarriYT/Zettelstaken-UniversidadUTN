@@ -3,7 +3,7 @@ date: 2025-04-12T21:06
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática Discreta]]
+**Etiquetas**: [[Teoría de Conjuntos]]
 
 # Principio de la Diferencia de Conjuntos
 ## Definición Formal

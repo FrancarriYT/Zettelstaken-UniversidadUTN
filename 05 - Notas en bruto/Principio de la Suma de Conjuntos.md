@@ -3,7 +3,7 @@ date: 2025-04-12T21:01
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática Discreta]]
+**Etiquetas**: [[Teoría de Conjuntos]]
 
 # Principio de la Suma de Conjuntos
 

@@ -3,7 +3,7 @@ date: 2025-04-12T15:10
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática Discreta]]
+**Etiquetas**: [[Teoría de Conjuntos]]
 
 # Uniones e intersecciones de una Colección Indexada de Conjuntos
 ## Definición Formal

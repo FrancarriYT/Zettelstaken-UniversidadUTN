@@ -3,7 +3,7 @@ date: 2025-04-12T14:26
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matemática Discreta]]
+**Etiquetas**: [[Teoría de Conjuntos]]
 
 # Diagramas de Venn
 ![[JohnVenn.png]]

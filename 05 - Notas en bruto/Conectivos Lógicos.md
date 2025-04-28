@@ -2,7 +2,7 @@
 
 **Status:** #Kid  
 
-**Tags:** [[Lógica y Estructuras Discretas]] [[02 - Areas/etiquetas/Lógica]]  
+**Tags:** [[Lógica Proposicional]]
 
 # Conectivos Lógicos  
 
@@ -45,4 +45,4 @@ Si y solo sí...
 ### Referencias
 
 - [[1 Lógica UTN 2024.pdf]]
-- [[Lógica Proposicional]]
+- [[Definición de Lógica Proposicional]]
