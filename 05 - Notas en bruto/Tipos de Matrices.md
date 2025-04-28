@@ -39,9 +39,3 @@ Ejemplo:
 A es semejante de B (A∼B), amabas matrices de igual orden, se dice que A es equivalente a B cuando esta última se obtiene mediante una o unas operaciones elementales aplicada a la matriz B
  
 Ejemplo:
-
-
-- ### Matriz Elemental 
-Sea una matriz cuadrada que se obtiene al realizarse una y solo una operación elemental a la matriz Identidad 
-
-![[Pasted image 20250325191513.png]]  
