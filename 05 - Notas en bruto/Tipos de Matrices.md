@@ -6,7 +6,7 @@ tags:
 
 
 
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Matrices]]
 
 # Tipos de Matrices
 ### Clasificación
@@ -17,7 +17,6 @@ Las matrices se clasifican en los siguientes tipos:
 - [[Matriz Nula]]
 - [[Matriz Fila y Matriz Columna]]
 - [[Matriz Transpuesta]]
-- [[Traza de Matriz Cuadrada]]
 - [[Matriz Simétrica]]
 - [[Matriz Antisimétrica]]
 - [[Matriz Escalonada, Reducida y Rango]]

@@ -3,7 +3,7 @@ date: 2025-04-15T20:55
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Función Determinante]]
 
 # Desarrollo por Cofactores
 

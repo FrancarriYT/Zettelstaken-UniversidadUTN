@@ -3,7 +3,7 @@ date: 2025-04-15T21:52
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Función Determinante]]
 
 # Fórmula para la inversa de una matriz
 

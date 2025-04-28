@@ -3,7 +3,7 @@ date: 2025-03-18T17:27
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Matrices]]
 
 # Operaciones con Matrices
 ## Suma de Matrices

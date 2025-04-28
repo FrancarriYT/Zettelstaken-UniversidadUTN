@@ -3,7 +3,7 @@ date: 2025-04-27T20:46
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Matrices]]
 
 # Matrices Inversibles
 

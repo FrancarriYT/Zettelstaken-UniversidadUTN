@@ -1,4 +1,13 @@
-##  Solución de una ecuación lineal  
+---
+date: 2025-04-28T18:07
+Status: 
+tags: []
+---
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+# Solución de una Ecuación Lineal
+
+Solución de una ecuación lineal  
 
 $$𝑎1𝑥1 + 𝑎2𝑥2+….+ 𝑎𝑛𝑥𝑛=b  $$
 es una n-upla (𝑠1, 𝑠2, . . , 𝑠𝑛) que satisface la ecuación cuando se hace la sustitución

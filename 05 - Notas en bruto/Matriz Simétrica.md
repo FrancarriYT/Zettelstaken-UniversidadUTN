@@ -3,7 +3,7 @@ date: 2025-03-18T20:21
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Tipos de Matrices]]
 
 # Matriz Simétrica
 

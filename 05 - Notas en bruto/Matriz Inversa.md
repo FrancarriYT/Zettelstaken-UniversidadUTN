@@ -1,4 +1,12 @@
-# Matriz Inversa 
+---
+date: 2025-04-28T18:03
+Status: 
+tags: []
+---
+**Etiquetas**: [[Matrices]]
+
+# Matriz Inversa
+
 
 Sea una matriz CUADRADA de orden n, se llama inversa de A a una matriz B de igual orden tal que B . A = A . B = Ɪ , se dice que B es la invertible de A 
 

@@ -1,4 +1,12 @@
-## Incógnitas de una Ecuación Lineal 
+---
+date: 2025-04-28T18:08
+Status: 
+tags: []
+---
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+# Incógnitas de una Ecuación Lineal
+
 
 1) Una ecuación lineal en una incógnita x o una ecuación lineal en IR, es una expresión de la forma 
 

@@ -3,7 +3,7 @@ date: 2025-04-27T19:44
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Matrices]]
 
 # Matriz Escalonada
 

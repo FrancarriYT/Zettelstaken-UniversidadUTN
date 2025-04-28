@@ -4,7 +4,7 @@ Status: Writting
 tags:
   - Kid
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]] 
+**Etiquetas**: [[Matrices]] 
 
 # Matrices
 

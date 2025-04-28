@@ -4,7 +4,7 @@ Status:
 tags:
   - Kid
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]] 
+**Etiquetas**: [[Matriz Cuadrada]] 
 
 # Matriz Triangular Superior
 

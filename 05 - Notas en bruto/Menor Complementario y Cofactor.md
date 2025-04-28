@@ -3,7 +3,7 @@ date: 2025-04-15T19:33
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Función Determinante]]
 
 # Menor Complementario
 

@@ -3,7 +3,7 @@ date: 2025-04-15T19:00
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Función Determinante]]
 
 # Relación entre determinante e inversibilidad
 

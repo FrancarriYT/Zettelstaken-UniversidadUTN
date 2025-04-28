@@ -3,7 +3,7 @@ date: 2025-03-12T21:07
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]] 
+**Etiquetas**: [[Tipos de Matrices]] 
 
 # Matriz Cuadrada
 
@@ -24,4 +24,4 @@ Las matrices cuadradas se clasifican en los siguientes tipos:
   
 ---
 #### Referencias
-- [[Matrices]]
+- [[Definición de Matrices]]

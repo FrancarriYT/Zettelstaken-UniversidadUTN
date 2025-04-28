@@ -3,7 +3,7 @@ date: 2025-03-18T19:44
 Status: 
 tags:
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Tipos de Matrices]]
 
 # Matriz Transpuesta
 

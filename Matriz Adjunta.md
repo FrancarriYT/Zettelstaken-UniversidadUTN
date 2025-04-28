@@ -3,7 +3,7 @@ date: 2025-04-27T21:05
 Status: 
 tags: []
 ---
-**Etiquetas**: [[
+**Etiquetas**: [[Función Determinante]]
 
 # Matriz Adjunta
 

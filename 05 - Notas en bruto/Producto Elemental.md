@@ -3,7 +3,7 @@ date: 2025-04-09T15:37
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Función Determinante]]
 
 # Producto Elemental
 

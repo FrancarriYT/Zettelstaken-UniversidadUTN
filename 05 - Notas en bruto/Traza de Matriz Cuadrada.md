@@ -3,7 +3,7 @@ date: 2025-03-18T20:08
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Matrices]]
 
 # Traza de Matriz Cuadrada
 

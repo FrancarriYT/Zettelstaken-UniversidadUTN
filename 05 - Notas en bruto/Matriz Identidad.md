@@ -3,7 +3,7 @@ date: 2025-03-18T17:21
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Matriz Cuadrada]]
 
 # Matriz Identidad
 

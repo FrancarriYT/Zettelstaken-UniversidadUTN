@@ -4,7 +4,7 @@ Status: Writting
 tags:
   - Kid
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Tipos de Matrices]]
 
 # Matriz Nula
 
@@ -18,4 +18,4 @@ Ejemplo: Matriz nula de 3x2
 
 ---
 #### Referencias
-- [[Matrices]]
+- [[Definición de Matrices]]

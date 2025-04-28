@@ -3,7 +3,7 @@ date: 2025-04-27T19:03
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Matriz Cuadrada]]
 
 # Matriz Diagonal
 

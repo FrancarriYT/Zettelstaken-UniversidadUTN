@@ -1,4 +1,11 @@
-## Definición de sistema de ecuaciones lineales 
+---
+date: 2025-04-28T18:07
+Status: 
+tags: []
+---
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+# Definición de sistema de ecuaciones lineales
 
 Un sistema de m ecuaciones lineales con n incógnitas o variables x1, x2, …, xn es un conjunto finito de la forma
 

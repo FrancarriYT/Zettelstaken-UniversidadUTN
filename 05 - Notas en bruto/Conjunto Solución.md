@@ -1,4 +1,12 @@
-## Conjunto Solución 
+---
+date: 2025-04-28T18:08
+Status: 
+tags: []
+---
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+# Conjunto Solución
+
 
 Definiciones: 
 1) Una solución del sistema expresado en forma escalar es la n-upla ordenada (s1, s2, …, sn) de números reales tales que al sustituirla simultáneamente en las m ecuaciones del sistema: x1 por s1; x2 por s2 y así siguiendo hasta xn por sn, ordenadamente, se verifican las ecuaciones.

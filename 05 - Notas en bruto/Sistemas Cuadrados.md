@@ -1,4 +1,12 @@
-## Sistemas Cuadrados 
+---
+date: 2025-04-28T18:09
+Status: 
+tags: []
+---
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+# Sistemas Cuadrados
+
 
 Teorema: Si A es una matriz inversible o no singular, el sistema lineal dado por AX = B es compatible determinado de solución única
 $$X=A^{-1}.B$$

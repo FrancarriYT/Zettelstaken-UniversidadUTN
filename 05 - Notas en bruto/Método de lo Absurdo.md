@@ -1,4 +1,11 @@
-# Método de lo Absurdo 
+---
+date: 2025-04-28T18:03
+Status: 
+tags:
+---
+**Etiquetas**: [[Matrices]]
+
+# Método de lo Absurdo
 
 $$p \to q$$ Partir de suponer que se cumple el antecedente y que NO se cumple el consecuente, llegar a un ABSURDO
 

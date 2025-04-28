@@ -4,7 +4,7 @@ Status:
 tags:
   - Kid
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Tipos de Matrices]]
 
 # Matriz Fila y Matriz Columna
 

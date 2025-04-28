@@ -3,7 +3,7 @@ date: 2025-04-09T14:26
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Algebra y Geometría Analítica]]
+**Etiquetas**: [[Función Determinante]]
 
 # Determinante de una matriz (nxn)
 

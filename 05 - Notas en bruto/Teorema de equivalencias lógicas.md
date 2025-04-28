@@ -1,4 +1,12 @@
-## Teorema de equivalencias lógicas 
+---
+date: 2025-04-28T18:09
+Status: 
+tags: []
+---
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+# Teorema de equivalencias lógicas
+
 
 Si A es una matriz de orden n, las siguientes proposiciones son lógicamente equivalentes: 
 1) A es no singular o inversible. 

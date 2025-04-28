@@ -1,4 +1,11 @@
-## Clasificación de sistemas lineales según la solución 
+---
+date: 2025-04-28T18:08
+Status: 
+tags: []
+---
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+# Clasificación de sistemas lineales según la solución
 
 ### Teorema de Rouché- Frobenius o Kronecker
  

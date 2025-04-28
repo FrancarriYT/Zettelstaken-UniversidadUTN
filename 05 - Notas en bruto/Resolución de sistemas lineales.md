@@ -1,4 +1,12 @@
-## Resolución de Sistemas
+---
+date: 2025-04-28T18:08
+Status: 
+tags: []
+---
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+# Resolución de sistemas lineales
+
 
 o [[Método de eliminación de Gauss]]
 o [[Método de eliminación de Gauss-Jordan]]
