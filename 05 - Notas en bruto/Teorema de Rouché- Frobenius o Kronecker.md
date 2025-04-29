@@ -1,13 +1,74 @@
-## Teorema de Rouché- Frobenius o Kronecker
+---
+date: 2025-04-29T14:41
+Status: 
+tags: []
+---
+**Etiquetas**: [[Teorema de Rouché- Frobenius o Kronecker]]
+
+# Teorema de Rouché- Frobenius o Kronecker
+
+1) Si el rango de la matriz original es distinta al rango de la matriz ampliada, entonces el SEL se clasifica como Sistema Incompatible.
+$$P(A)\neq P(A)´\to S.I$$
+$Ejemplo$:
+
+$$\begin{bmatrix} 1 & 0 & 2 &\vdots 5 \\ 0 & 1 & 1 &\vdots 3 \\ 0 & 0 & 1 &\vdots 2 \end{bmatrix}$$
+
+✔ $\text{Rango matriz de coeficientes }$ = $3$  
+✔ $\text{Rango matriz de matriz ampliada }$ = $3$ 
+✔ $\text{Numero de incognitas }$ = $3$ 
+
+$\color{red}Contraejemplo:$
+
+$$\begin{bmatrix} 1 & 0 & 2 &\vdots 5 \\ 0 & 1 & 1 &\vdots 3 \\ 0 & 0 & 0 &\vdots 1 \end{bmatrix}$$
+
+✔ $\text{Rango matriz de coeficientes }$ = $2$  
+❌ $\text{Rango matriz de matriz ampliada }$ = $3$ 
+✔ $\text{Numero de incognitas }$ = $3$ 
+
+2) Si los rangos son iguales, pero inferiores a la cantidad de incógnitas, entonces el SEL se clasifica como Sistema Compatible Indeterminado.
+$$P(A)= P(A)´ < n \to S.C.I$$
+
+$Ejemplo$:
+
+$$\begin{bmatrix} 1 & 0 & 2 &\vdots 5 \\ 0 & 1 & 1 &\vdots 3 \\ 0 & 0 & 0 &\vdots 0 \end{bmatrix}$$
+
+✔ $\text{Rango matriz de coeficientes }$ = $2$  
+✔ $\text{Rango matriz de matriz ampliada }$ = $2$ 
+❌ $\text{Numero de incognitas }$ = $3$ 
+
+$\color{red}Contraejemplo:$
+
+$$\begin{bmatrix} 1 & 0 & 2 &\vdots 5 \\ 0 & 1 & 1 &\vdots 3 \\ 0 & 0 & 1 &\vdots 2 \end{bmatrix}$$
+
+✔ $\text{Rango matriz de coeficientes }$ = $3$  
+✔ $\text{Rango matriz de matriz ampliada }$ = $3$ 
+✔ $\text{Numero de incognitas }$ = $3$ 
+
+Es un SCD → NO ES SCI
+
+3) Si el rango de la matriz A es igual al rango de la matriz ampliada e igual al números de incógnitas, entonces el SEL se clasifica como Sistema Compatible Determinado.
+$$P(A)= P(A)´ = n \to S.C.D$$
+
+$Ejemplo$:
+
+$$\begin{bmatrix} 1 & 0 & 2 &\vdots 5 \\ 0 & 1 & 1 &\vdots 3 \\ 0 & 0 & 0 &\vdots 1 \end{bmatrix}$$
+
+✔ $\text{Rango matriz de coeficientes }$ = $2$  
+❌ $\text{Rango matriz de matriz ampliada }$ = $3$ 
+
+$\color{red}Contraejemplo:$
+
+$$\begin{bmatrix} 1 & 0 & 2 &\vdots 5 \\ 0 & 1 & 1 &\vdots 3 \\ 0 & 0 & 0 &\vdots 0 \end{bmatrix}$$
+
+✔ $\text{Rango matriz de coeficientes }$ = $2$  
+✔ $\text{Rango matriz de matriz ampliada }$ = $2$ 
+✔ $\text{Numero de incognitas }$ = $3$ 
+
+Es un SCI → NO ES SI
 
 
-Este teorema ofrece una herramienta para, sin llegar a la solución de un SEL, saber si tiene o no solución, analizando el rango de la matriz de coeficientes A y el de la matriz ampliada con los términos independientes A|B = A’ del sistema.
 
-El rango de la matriz A, rango(A), indica también el número de variables o incógnitas principales del SEL, son las variables que tienen el uno principal en la forma escalonada o escalonada reducida de A. Estas incógnitas dependen (o son función) de las restantes, llamadas variables libres, que toman valores arbitrarios de un determinado conjunto; el valor que se le asigna a una variable libre se denomina parámetro
+---
+#### Vease también o relacionado
 
-
-o Tiene una única solución (en este caso se llama sistema compatible determinado)
-
-o  Tiene un número infinito de soluciones (sistema compatible indeterminado)
-
-o No tiene solución (sistema inconsistente).
+#### Referencias

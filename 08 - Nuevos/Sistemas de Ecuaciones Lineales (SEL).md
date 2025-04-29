@@ -12,7 +12,7 @@ Contenido:
     - [[Solución de una Ecuación Lineal]] 
     - [[Incógnitas de una Ecuación Lineal]] 
     - [[Conjunto Solución]] 
-    - [[Clasificación de sistemas lineales según la solución]] 
+    - [[Clasificación de SEL según la solución]] 
     - [[Resolución de sistemas lineales]]
     - [[Sistemas Cuadrados]]
     - [[Teorema de equivalencias lógicas]]
