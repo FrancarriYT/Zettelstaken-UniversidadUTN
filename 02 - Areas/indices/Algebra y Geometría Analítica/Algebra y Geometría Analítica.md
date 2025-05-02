@@ -18,3 +18,14 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
 - **Concepto clave**: La representación, análisis y solución de problemas lineales.
 - **Contenido:** 
 - [[Sistemas de Ecuaciones Lineales (SEL)]]
+
+## Unidad 4: Vectores y Espacios Vectoriales
+- **Concepto clave**: Producto escalar, vectorial y mixto, Ortogonalidad. Rectas y planos
+- **Contenido:** 
+- [[Vectores y Espacios Vectoriales]]
+
+
+
+
+
+
