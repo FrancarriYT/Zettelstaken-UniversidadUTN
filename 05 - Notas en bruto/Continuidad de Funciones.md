@@ -6,7 +6,6 @@ tags: []
 **Etiquetas**: [[Límites y Continuidad]]
 
 # Continuidad de Funciones
-
  La continuidad en las funciones se rige bajo los siguientes puntos:
 
 ## 1. Definición Formal de Continuidad
@@ -69,7 +68,6 @@ son continuas en su dominio (donde $Q(x) \neq 0$).
 **Ejemplo**:
 1. $f(x) = \frac{x^2+1}{x-3}$ es continua en $\mathbb{R}\setminus\{3\}$
 2. $g(x) = \frac{1}{x^2+1}$ es continua en todo $\mathbb{R}$
-
 **Caso especial**:
 Discontinuidades removibles cuando $P(a)=Q(a)=0$ pero $\lim_{x\to a} R(x)$ existe.
 ## 7. Catálogo de Funciones Continuas

@@ -17,7 +17,7 @@ kanban-plugin: board
 ## Terminado
 
 **Complete**
-- [ ] Hacer lógica
+- [x] Hacer lógica
 	#editar #crear #corregir
 
 
