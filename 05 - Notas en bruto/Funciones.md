@@ -8,8 +8,6 @@ tags:
 
 Las **funciones** son una de las ideas más importantes en matemáticas. Surgen cuando una cantidad depende de otra. Formalmente, una función es una regla que asigna a cada elemento de un conjunto (llamado **dominio**) exactamente un elemento de otro conjunto (llamado **codominio**).
 
----
-
 ## Definición de Función
 
 Una **función** $f$ es una regla que asigna a cada elemento $x$ de un conjunto $D$ (el dominio) exactamente un elemento, denotado por $f(x)$, en un conjunto $E$ (el codominio). Simbólicamente, se escribe:
@@ -20,8 +18,6 @@ $$
 
 - **Variable independiente**: $x$ (pertenece al dominio $D$).
 - **Variable dependiente**: $f(x)$ (pertenece al codominio $E$).
-
----
 
 ## Representación de Funciones
 
@@ -45,8 +41,6 @@ Las funciones pueden representarse de varias maneras:
 4. **Algebraicamente**: Una fórmula explícita.  
    Ejemplo: $f(x) = 2x + 3$.
 
----
-
 ## Dominio y Rango
 
 - **Dominio**: Conjunto de todos los valores de entrada ($x$) para los cuales la función está definida.  
@@ -54,8 +48,6 @@ Las funciones pueden representarse de varias maneras:
 
 - **Rango**: Conjunto de todos los valores de salida ($f(x)$) que la función puede tomar.  
   Ejemplo: Para $f(x) = x^2$, el rango es $(f(x) \geq 0)$.
-
----
 
 ## Ejemplos de Funciones
 
@@ -74,7 +66,6 @@ Las funciones pueden representarse de varias maneras:
    - Dominio: $(x \geq 0)$.  
    - Rango: $(f(x) \geq 0)$.
 ![[FuncionRaizCuadrada.png]]
----
 
 ## Notación y Evaluación de Funciones
 
@@ -83,7 +74,6 @@ Para evaluar una función en un punto específico, sustituimos el valor de $x$ e
 - $f(2) = 3(2)^2 - 2(2) + 1 = 12 - 4 + 1 = 9$.
 - $f(a + h) = 3(a + h)^2 - 2(a + h) + 1$.
 
----
 
 ## Prueba de la Recta Vertical (Unicidad)
 

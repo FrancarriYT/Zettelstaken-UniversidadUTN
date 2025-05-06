@@ -3,7 +3,7 @@ date: 2025-04-28T18:07
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL)]]
+**Etiquetas**: [[Sistemas de Ecuaciones Lineales (SEL) 1]]
 
 # Solución de una Ecuación Lineal
 

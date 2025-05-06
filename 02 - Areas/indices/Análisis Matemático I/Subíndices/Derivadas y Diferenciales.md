@@ -22,12 +22,16 @@ Contenido:
 	- [[Regla del Producto y Regla del Cociente de la Derivación]]
 	- [[Derivada de la Exponencial]]
 	- [[Derivadas de Funciones Trigonométricas]]
+	- [[Derivadas de las Funciones Trigonométricas Recíprocas]]
 	- [[Regla De La Cadena]]
+	- [[Derivadas Sucesivas]]
 	- [[Derivadas Implícitas]]
 	- [[Diferencial de una Función]]
 	- [[Crecimiento y Concavidad de Funciones]]
-	- [[Derivadas Sucesivas]]
-	EXTRA: [[Tabla de Derivadas]]
+	EXTRA: 
+		[[Tabla de Derivadas]]
+		[[Derivadas de las Funciones ArcoTrigonométricas]]
+		[[Derivada de las Funciones Hiperbólicas]]
 
 ---
 #### Vease también o relacionado

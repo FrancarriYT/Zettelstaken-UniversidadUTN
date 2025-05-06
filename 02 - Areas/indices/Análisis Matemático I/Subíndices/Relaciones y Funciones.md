@@ -18,6 +18,7 @@ Contenido:
 	- [[Función Inyectiva, Sobreyectiva y Biyectiva]]
 	- [[Traslación y Reflexión de Gráficas]]
 	- [[Funciones Pares e Impares]]
+	- [[Función Periódica]]
 	- [[Operaciones con Funciones]]
 	- [[Composición de Funciones (F. Compuesta)]]
 	- [[Funciones Inversas]]
