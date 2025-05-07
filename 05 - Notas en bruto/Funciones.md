@@ -74,15 +74,11 @@ Para evaluar una función en un punto específico, sustituimos el valor de $x$ e
 - $f(2) = 3(2)^2 - 2(2) + 1 = 12 - 4 + 1 = 9$.
 - $f(a + h) = 3(a + h)^2 - 2(a + h) + 1$.
 
-
 ## Prueba de la Recta Vertical (Unicidad)
 
 Una curva en el plano cartesiano es la gráfica de una función si y solo si **ninguna recta vertical** corta la curva más de una vez. Esto garantiza que cada valor de $x$ tiene un único valor de $f(x)$ y que la función cumple el principio de unicidad.
-
-
-
+![[PruebaDeUnicidad.png]]
 ---
-
 ## Véase también o relacionado
 - [[Coordenadas Cartesianas]]
 

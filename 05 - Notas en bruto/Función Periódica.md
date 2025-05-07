@@ -7,8 +7,13 @@ tags: []
 
 # Función Periódica
 
- Si $f(x+p) = f(x)$ para toda $x$ en $D$, donde $p$ es una constante positiva, entonces f se llama Función Periódica y el número $p$ más pequeño se le llama *“periodo”* .
+ Una función $f$ con dominio $D \subseteq \mathbb{R}$ se dice **periódica** si existe un número real positivo $p > 0$ tal que
 
+$$f(x+p)=f(x)$$
+
+para todo $x \in D$ tal que $x + p \in D$.
+
+El **menor** número positivo $p$ con esta propiedad, si existe, se llama el **período** de la función.
 ## Ejemplos
 
 ### Ejemplo 1

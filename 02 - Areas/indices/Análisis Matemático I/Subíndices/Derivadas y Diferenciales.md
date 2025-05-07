@@ -29,9 +29,12 @@ Contenido:
 	- [[Diferencial de una Función]]
 	- [[Crecimiento y Concavidad de Funciones]]
 	EXTRA: 
-		[[Tabla de Derivadas]]
-		[[Derivadas de las Funciones ArcoTrigonométricas]]
-		[[Derivada de las Funciones Hiperbólicas]]
+		-[[Tabla de Derivadas]]
+		-[[Derivadas de las Funciones ArcoTrigonométricas]]
+		-[[Derivada de las Funciones Hiperbólicas]]
+		-[[Derivada de la Función Inversa y su Demostración]]
+	Demostraciones:
+		-[[Demostraciones de las Derivadas]]
 
 ---
 #### Vease también o relacionado

@@ -5,50 +5,62 @@ tags: []
 ---
 **Etiquetas**: [[Relaciones y Funciones]]
 
-# Entorno Simétrico
+# Entorno Simétrico 
+Sea $a \in \mathbb{R}$ un punto central y $h > 0$ su radio. Se define el **entorno simétrico** como:
 
-Si $a$ es un punto cualquiera de la recta real y $r$ un número real positivo.
-Entorno de centro $a$ y radio $h$ al intervalo abierto. $E = (a, h)$
+$$
+E(a; h) = \{ x \in \mathbb{R} \mid |x - a| < h \} = (a - h, a + h)
+$$
 
-$$(a - h, a + h)$$
+### Características Clave:
+1. **Centro**: Punto medio $a$ del intervalo
+2. **Radio**: Distancia $h$ desde el centro a los extremos
+3. **Representación Geométrica**:
+   ![[EntornoSimetrico(grafico).jpg]]
 
-![[EntornoSimetrico(grafico).jpg]]
+### Propiedades:
+- **Fórmulas de conversión**:
+  - Para un intervalo $(x_1, x_2)$:
+    $$
+    a = \frac{x_1 + x_2}{2}, \quad h = \frac{|x_1 - x_2|}{2}
+    $$
 
+### Ejemplo Resuelto:
+**Dado** $E(2; 4)$:
+- Extremos: 
+  $$x_1 = 2 + 4 = 6, \quad x_2 = 2 - 4 = -2$$
+- Intervalo: 
+  $$I = (-2, 6)$$
+- Notación alternativa: 
+  $$E = \{x \mid |x - 2| < 4\}$$
 
-     $\text{Centro del Entorno } a = \dfrac{x_{1} + x_{2}}{2}$
+## Entorno Reducido 
+Un entorno que excluye su propio centro:
 
-     $\text{Radio del Entorno } h = \dfrac {|x_{1} - x_{2}|}{2}$
+$$
+E^*(a; h) = E(a; h) \setminus \{a\} = \{x \in \mathbb{R} \mid 0 < |x - a| < h\}
+$$
 
-     $(a - h, a + h) = E_{(a , h)}$
-
-Ejemplo:
-$a) E(2;4)$
-
-$x_{1} = a+r = 2+4 = 6$
-$x_{2} = a-r = 2-4 = -2$
-$\Rightarrow I = (-2,6)$
-$* |x-a| < r$
-$\Rightarrow E=|x-2|<4$
-
-
-# Entorno Reducido ($E\text{' } \text{o } E^*$)
-
-Es un entorno en el cual se excluye el centro $a$.
-
-$$E^*(a;h) = \left\{ x \mid x \in \mathbb{R} \wedge |x - a| < h \wedge x \neq a \right\}$$
-$$\text{Ó }$$
-$$E^*(a;h) = \left\{ x \mid x \in \mathbb{R} \wedge 0 < |x - a| < h \right\}$$
-
+### Representación Gráfica:
 ![[EntornoReducido(grafico).jpg]]
 
-$$ x ∈ \mathbb{R} \Leftrightarrow 0 < |x - a| < h$$
+### Ejemplo Resuelto:
+**Dado** $E^*(-2; 0.5)$:
+- Extremos: 
+  $$x_1 = -2 + 0.5 = -1.5, \quad x_2 = -2 - 0.5 = -2.5$$
+- Intervalo: 
+  $$I = (-2.5, -2) \cup (-2, -1.5)$$
+- Notación alternativa: 
+  $$E^* = \{x \mid 0 < |x + 2| < 0.5\}$$
 
-$b) E^* (-2; 0,5)$
 
-$x_{1} = a+r = -2+0,5 = -1,5$
-$x_{2} = a-r = -2-0,5 = -2.5$
-$\Rightarrow I = (-2,5 ; -2)u(-2;-1,5)  \text{ (No estoy seguro si tiene que estar I) }$
-$\Rightarrow E^* = 0<|x+2|<0,5$
+
+### Comparación Visual
+| Concepto         | Notación    | Incluye el centro | Representación Matemática |
+| ---------------- | ----------- | ----------------- | ------------------------- |
+| Entorno estándar | $E(a; h)$   | Sí                | $x - a< h$                |
+| Entorno reducido | $E^*(a; h)$ | No                | $0 <x - a< h$             |
+
 
 
 ---
