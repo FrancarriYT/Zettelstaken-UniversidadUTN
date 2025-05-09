@@ -16,8 +16,6 @@ $$
 
 **Interpretación**: Pendiente de la recta secante que une los puntos $(x_1, f(x_1))$ y $(x_2, f(x_2))$.
 
----
-
 ## 2. Razón de Cambio Instantánea
 ![[RazonDeCambioInstantanea.png]]
 La **razón de cambio instantánea** de $y$ respecto a $x$ en $x = a$ es la derivada de $f$ en $a$:
@@ -31,16 +29,12 @@ $$
 - **Física**: Velocidad instantánea (si $y$ es posición y $x$ es tiempo).
 - **Económica**: Costo marginal (si $y$ es costo y $x$ es cantidad producida).
 
----
-
 ## 3. Unidades
 Las unidades de la razón de cambio son:
 $$
 \frac{\text{Unidades de } y}{\text{Unidades de } x}
 $$
 *Ejemplo*: Si $C(x)$ es costo en dólares y $x$ es producción en yardas, $C'(x)$ se mide en **dólares/yarda**.
-
----
 
 ## Ejemplo (Stewart, Ejemplo 6)
 **Contexto**: $C(x) =$ costo (en dólares) de producir $x$ yardas de tejido.
@@ -56,8 +50,6 @@ $$
 3. **Comparación**:  
    - $C'(50) > C'(500)$ (economías de escala iniciales).  
    - $C'(5000) > C'(500)$ (ineficiencias a gran escala).
-
----
 
 ## Ejemplo con Tabla de Valores (Stewart, Ejemplo 7)
 **Contexto**: $D(t) =$ deuda nacional (en miles de millones de dólares) en el año $t$.

@@ -73,7 +73,6 @@ La definición se visualiza mediante dos "entornos":
   $$E^*(c, \delta) = \{x \in \mathbb{R} \mid 0 < |x - c| < \delta\}$$  
 - **Importancia**: El límite ignora el valor de $f(c)$ (si existe), centrándose en el comportamiento **alrededor** de $c$.
 
----
 ## Ejemplo 1: Límite de una Función Polinómica
 
 Consideremos la función $f(x) = x^2 - x + 2$. Queremos encontrar:

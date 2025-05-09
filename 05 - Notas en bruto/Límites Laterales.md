@@ -7,7 +7,7 @@ tags: []
 
 # Límites Laterales
 
-holAA veces, el comportamiento de una función cuando $x$ se acerca a $a$ por la izquierda es diferente de cuando $x$ se acerca por la derecha. Por eso definimos los **límites laterales**:
+A veces, el comportamiento de una función cuando $x$ se acerca a $a$ por la izquierda es diferente de cuando $x$ se acerca por la derecha. Por eso definimos los **límites laterales**:
 
 - **Límite por la izquierda**:
   $$
