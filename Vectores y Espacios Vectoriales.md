@@ -10,7 +10,6 @@ tags:
 Contenido:
     - [[Introducción Geométrica (Vectores)]]
     - [[Clasificación de Vectores]]
-<<<<<<< HEAD
     - [[Operaciones con Vectores]]
     - [[Vectores en R3 y Rn]]
     - [[Ángulos directores]]
@@ -18,9 +17,8 @@ Contenido:
     -[[Producto mixto]] 
     -[[Interpretación Geométrica]]
     -[[RECTAS EN R3]] 
-=======
     - [[Operaciones en R²]]
->>>>>>> 251e6d05cceed6f917ac66c888481238bf3e259f
+
 
 
 
