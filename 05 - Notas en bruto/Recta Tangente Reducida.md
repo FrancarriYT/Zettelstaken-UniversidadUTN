@@ -25,9 +25,6 @@ $$
 m = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 $$
 
-
----
-
 ## Ejemplo (Stewart, Ej. 2)
 **Problema**: Hallar la ecuación de la recta tangente a $y = \frac{3}{x}$ en $(3,1)$.
 

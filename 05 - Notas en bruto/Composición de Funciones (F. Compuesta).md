@@ -74,24 +74,6 @@ $(g o g)(x) = g[g(x)]$
          $= x - 2$
 $$Dom(g o g) = Domg = \mathbb{R}$$
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ---
 #### Vease también o relacionado
 

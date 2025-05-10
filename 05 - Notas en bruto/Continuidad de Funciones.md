@@ -59,8 +59,6 @@ son continuas en todo $\mathbb{R}$ (sobre $(-\infty, \infty)$).
 3. $a_kx^k$ es continua (constante × continua)
 4. $P(x)$ es suma de funciones continuas
 
----
-
 b) **Funciones racionales**  
 $$R(x) = \frac{P(x)}{Q(x)}$$  
 son continuas en su dominio (donde $Q(x) \neq 0$).

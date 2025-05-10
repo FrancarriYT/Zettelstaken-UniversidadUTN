@@ -20,11 +20,10 @@ $$
 \lim_{x \to a} g(x) = L
 $$
 
----
 
 ## Explicación Visual
 
-**Gráfico conceptual** (describir en lugar de dibujar):](<Sean $f(x)$, $g(x)$ y $h(x)$ funciones definidas en un intervalo abierto alrededor de $a$ (excepto posiblemente en $a$). Si:
+Sean $f(x)$, $g(x)$ y $h(x)$ funciones definidas en un intervalo abierto alrededor de $a$ (excepto posiblemente en $a$). Si:
 
 1. $$f(x) \leq g(x) \leq h(x) \quad \forall x \neq a \text{ cerca de } a$$
 2. $$\lim_{x \to a} f(x) = \lim_{x \to a} h(x) = L$$
@@ -53,7 +52,6 @@ $$
 \lim_{x \to 0} x^2 \sin\left(\frac{1}{x}\right) = 0
 $$
 
----
 
 ## Aplicaciones Importantes
 
@@ -69,8 +67,6 @@ $$
 
 3. **Sucesiones**:
    Si $a_n \leq b_n \leq c_n$ y $\lim a_n = \lim c_n = L$, entonces $\lim b_n = L$
-
----
 
 ## Casos Especiales
 
