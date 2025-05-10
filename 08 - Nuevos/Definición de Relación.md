@@ -25,7 +25,7 @@ $$ L = \{(x, y) \in \mathbb{R} \times \mathbb{R} \mid x < y\} $$
 2. ¿$- \sqrt{17} \, L \, -\sqrt{14}$?  
    - **Sí**, ya que $-4.123 < -3.742$  
 
-![[RelacionEjemploXY.png]]
+![[RelacionEjemploXY.png|700]]
 #### Vease también o relacionado
 
 #### Referencias

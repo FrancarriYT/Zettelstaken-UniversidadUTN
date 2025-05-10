@@ -3,7 +3,7 @@ date: 2025-05-09T19:48
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Relaciones De Conjuntos]]
+**Etiquetas**: [[Ejemplos de Relaciones]]
 
 # Relación de Congruencia Módulo 2
 
@@ -51,6 +51,6 @@ Por definición de $E$, $n E 1$. $\blacksquare$
   - $[0] = \{\ldots, -2, 0, 2, \ldots\}$ (pares)  
   - $[1] = \{\ldots, -1, 1, 3, \ldots\}$ (impares)
 #### Vease también o relacionado
-
+- [[Relaciones de Equivalencia]]
 #### Referencias
 - [[Sussana, S. Matemáticas Discretas – Editorial de la UNGS (EPP)]] (8.1)

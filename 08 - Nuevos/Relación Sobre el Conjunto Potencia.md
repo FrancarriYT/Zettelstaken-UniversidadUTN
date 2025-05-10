@@ -3,7 +3,7 @@ date: 2025-05-09T19:51
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Relaciones De Conjuntos]]
+**Etiquetas**: [[Ejemplos de Relaciones]]
 
 # Relación Sobre el Conjunto Potencia
 
@@ -47,5 +47,6 @@ Para $X = \{a, b, c\}$, la matriz $M_S$ tendría:
 ---
 #### Vease también o relacionado
 - [[Conjuntos Potencia]]
+- [[Relaciones
 #### Referencias
 - [[Sussana, S. Matemáticas Discretas – Editorial de la UNGS (EPP)]] (8.1)

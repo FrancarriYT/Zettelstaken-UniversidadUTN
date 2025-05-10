@@ -58,10 +58,6 @@ $\sum_{i=1}^{k+1} i . (i + 2) + (k + 1) . (k + 3) = \color{green}\frac{(k+1) . (
 
 
 
-
-
-
-
 ---
 #### Vease también o relacionado
 
