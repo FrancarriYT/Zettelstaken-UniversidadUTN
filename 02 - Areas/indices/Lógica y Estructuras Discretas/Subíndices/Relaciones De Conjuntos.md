@@ -1,7 +1,8 @@
 ---
 date: 2025-05-09T19:40
 Status: 
-tags: []
+tags:
+  - Subíndice
 ---
 **Etiquetas**: [[Lógica y Estructuras Discretas]]
 
@@ -15,20 +16,25 @@ tags: []
 - [[Propiedades de Relaciones Sobre Conjuntos Infinitos]]
 - [[Relaciones de Equivalencia]]  
 - [[Clases de Equivalencia]]  
-- [[Conjunto Cociente]]  
-- [[Relaciones de Orden]] (*Parcial, Total*)  
-- [[Funciones: Definición y Tipos]] (*Inyectivas, Sobreyectivas, Biyectivas*)  
-- [[Composición de Funciones]]  
-- [[Función Inversa]]  
+- [[Partición Inducida por una Relación de Equivalencia]]
+- [[Clases de Equivalencia en Congruencia Módulo n]]
+- [[Relaciones de Orden Parcial]]
+- [[Orden Lexicográfico]]
+- [[Diagrama de Hasse]]
+- [[Ordenes Parciales vs Totales]]
+- [[Elementos máximo, mínimo, mayor y menor]]
 
 **Ejemplos de Relaciones:**  
-- [[Relación de Congruencia Módulo 2]]
-- [[Relación Sobre el Conjunto Potencia]]
-**Extra:**  
+[[Ejemplos de Relaciones]]
 
+**Ejemplos de Clases de Equivalencia:**  
+[[Ejemplos de Clases de Equivalencia]]
+
+**Extra:**  
+- [[Cerraduras Transitivas]]
 - [[Representación Matricial de Relaciones]] (*Matrices de Adyacencia*)  
 - [[Relaciones n-arias]] (*Bases de Datos Relacionales*)  
-- [[Congruencia módulo n]] 
+- [[Relaciones de Identificadores de Lenguajes]]
 ---
 #### Vease también o relacionado
 
