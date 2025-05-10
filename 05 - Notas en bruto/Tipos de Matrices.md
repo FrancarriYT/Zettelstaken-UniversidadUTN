@@ -3,9 +3,6 @@ date: 2025-04-23T14:25
 Status: 
 tags:
 ---
-
-
-
 **Etiquetas**: [[Matrices]]
 
 # Tipos de Matrices

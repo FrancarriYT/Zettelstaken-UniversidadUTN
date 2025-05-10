@@ -8,10 +8,9 @@ tags:
 
 # Vectores y Espacios Vectoriales
 Contenido:
-    - [[Vectores, Norma y Distancia entre P.]]
+    - [[Introducción Geométrica (Vectores)]]
     - [[Clasificación de Vectores]]
-    - [[Operaciones con Vectores]]
-    - [[Vectores en R3 y Rn]]
+    - [[Operaciones en R²]]
 
 
 
