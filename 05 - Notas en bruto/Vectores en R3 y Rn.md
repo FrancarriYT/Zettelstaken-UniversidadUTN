@@ -40,9 +40,7 @@ Propiedades:
 
 
 
-
-
-
+ 
 
 
 
