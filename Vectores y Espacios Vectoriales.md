@@ -10,14 +10,15 @@ tags:
 Contenido:
     - [[Introducción Geométrica (Vectores)]]
     - [[Clasificación de Vectores]]
-    - [[Operaciones con Vectores]]
-    - [[Vectores en R3 y Rn]]
+    - [[Vectores Unitarios]]
+    - [[Suma de Vectores y Multi. por un Escalar]]
+    - [[Producto Escalar (Punto)]]
+    - [[V. Paralelos y V. Ortogonales]]
     - [[Ángulos directores]]
-    -[[Producto vectorial o producto cruz]]
+    -[[Producto Vectorial (Cruz)]]
     -[[Producto mixto]] 
     -[[Interpretación Geométrica]]
     -[[RECTAS EN R3]] 
-    - [[Operaciones en R²]]
 
 
 

@@ -1,3 +1,10 @@
+---
+date: 2025-05-11T16:45
+Status: 
+tags: []
+---
+**Etiquetas**: [[Vectores y Espacios Vectoriales]]
+
 # Producto vectorial o producto cruz 
 
 El producto vectorial, también conocido como producto cruz, es una ==operación matemática que se realiza con dos vectores en un espacio tridimensional, donde el resultado es un nuevo vector que es perpendicular a los dos vectores originales.
@@ -43,3 +50,8 @@ $$
 $$u•(uxv)= u1(u2v3-u3v2) + u2(u3v1-u1v3) + u3(u1v2-u2v1)$$ $$u•(uxv)= u1u2v3 - u1u3v2 + u2u3v1 - u2u1v3 + u3 u1v2 - u3u2v1$$ 
 $$u•(uxv)=0$$ 
 
+
+---
+#### Vease también o relacionado
+
+#### Referencias

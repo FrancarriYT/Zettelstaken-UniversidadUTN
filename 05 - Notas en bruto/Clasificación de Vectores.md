@@ -28,15 +28,6 @@ Se anota como $-v$
 $v= \begin{bmatrix} v_{1} \\ v_{2} \\ . \\ . \\ v_{n} \end{bmatrix}$ , $-v= \begin{bmatrix} -v_{1} \\ -v_{2} \\ . \\ . \\ -v_{n} \end{bmatrix}$
 
 
-## Vectores Paralelos
-Dos vectores no nulos son paralelos si uno de ellos es un múltiplo escalar del otro.
-
-$u$ y $v$ vectores de $R^n$ son paralelos si existe un número real $k$ tal que $u = 𝑘v$
-
-$Ejemplo$: 
-Dados $u = (1,2,3)$ y $v = (-3, -6, -9)$ vectores de $R$³. 
-Dichos vectores son paralelos pues $v = -3u$
-
 
 
 
