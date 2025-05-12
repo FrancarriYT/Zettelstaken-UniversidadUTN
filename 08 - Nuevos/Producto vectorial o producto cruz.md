@@ -1,4 +1,4 @@
-# Producto vectorial o producto cruz 
+#  Producto vectorial o producto cruz 
 
 El producto vectorial, también conocido como producto cruz, es una ==operación matemática que se realiza con dos vectores en un espacio tridimensional, donde el resultado es un nuevo vector que es perpendicular a los dos vectores originales.
 
