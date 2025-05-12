@@ -16,8 +16,8 @@ $v = (v_{1};v_{2})$
 $u + v = (u_{1} + v_{1};u_{2} + v_{2})$
 
 #### Propiedades
+Sean $u$, $v$ y $w$ vectores de $R$ⁿ
 
-Sean $u$, $v$ y $w$ vectores de $R^{2}$
 - $u + v = v + u$ **(Conmutativa)**
 - $u + (v+w) = (u+v) +w$ **(Asociativa)**
 - Si se define a $0 = (0, 0)$, entonces $u+0 = u$ **(Elemento Neutro)**
@@ -33,6 +33,8 @@ Siendo α un número real, y $v$ un vector de $R^{2}$ :
 $5 . (-1, 3) = (-5, 15)$
 
 Propiedades:
+Sean $u$ y $v$ vectores en $R$ⁿ y sean $k$ y $c$ escalares reales
+
 - α . $(u+v)$ = α $u$ + α $v$ 
 - (α+β) . $u$ = α $u$ + β $u$ 
 - (α.β) . $u$ = α. (β $u$)

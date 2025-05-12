@@ -31,6 +31,16 @@ Sea $v$ un vector de Rⁿ y $k$ un escalar real.
 - Desigualdad triangular: Para todos los vectores $u$ y $v$ de $R^n$ se verifica que:
   $||u+v|| ≤ ||u|| + ||v||$
 
+## Distancia entre dos puntos
+
+$P_{1}$ y $P_{2}$ es la norma del vector $\overrightarrow{P_{1}P_{2}}$ .
+
+## Distancia euclidiana entre vectores: 
+
+La distancia entre dos vectores $u$ y $v$ se define como: 
+$d(u,v)$ = $||u - v||$
+
+
 
 # Vectores en R²
 
