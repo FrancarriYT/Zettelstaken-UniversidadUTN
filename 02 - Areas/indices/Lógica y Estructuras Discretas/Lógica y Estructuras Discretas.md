@@ -17,7 +17,8 @@ Contenido:
 - [[Relaciones De Conjuntos]]
 ## Unidad 5
 Contenido:
-- [[Estructuras algebraicas]]
-- [[Propiedades de grupos]]
+- [[Estructuras Algebraicas]]
+- [[Propiedades de Estructuras Algebraicas]]
+- 
 - [[Álgebra de Boole]]
-- [[Subgrupo y Teorema de Lagrange]]
+-
