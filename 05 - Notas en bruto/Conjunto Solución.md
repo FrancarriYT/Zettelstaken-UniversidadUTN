@@ -13,7 +13,7 @@ Definiciones:
 
  2) El conjunto solución de un SEL es el conjunto de todas las soluciones del sistema y se anota, S. En símbolos:
 
-$$S=\begin{Bmatrix} s= & (s_{1},s_{2},...,s_{n}) & \epsilon \mathbb{R}^{n} \\ \end{Bmatrix}$$
+$$S=\begin{Bmatrix} s= & (s_{1},s_{2},...,s_{n}) & \in  \mathbb{R}^{n} \\ \end{Bmatrix}$$
 Analógicamente: 
 
 $$S=\begin{Bmatrix} s= & \begin{bmatrix} s_{1} \\ s_{2} \\ . \\ . \\ s_{n} \end{bmatrix} & \epsilon \mathbb{R}^{1xn} & \wedge & A.s=B \\ \end{Bmatrix}$$ 

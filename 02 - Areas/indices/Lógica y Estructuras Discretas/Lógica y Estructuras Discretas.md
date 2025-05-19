@@ -18,7 +18,8 @@ Contenido:
 ## Unidad 5
 Contenido:
 - [[Estructuras Algebraicas]]
-- [[Propiedades de Estructuras Algebraicas]]
-- 
+- [[Propiedades de Estructuras Algebraicas]] 
+- [[Ejemplos de Estructuras Algebraicas]]
+- [[Aritmética Modular]]
 - [[Álgebra de Boole]]
 -
