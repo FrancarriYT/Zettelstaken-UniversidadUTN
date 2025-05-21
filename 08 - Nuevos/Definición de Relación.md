@@ -19,7 +19,7 @@ $$ L = \{(x, y) \in \mathbb{R} \times \mathbb{R} \mid x < y\} $$
 - **Asimétrica**: Si $x < y$, entonces $y \nless x$  
 - **Transitiva**: Si $x < y$ y $y < z$, entonces $x < z$  
 
-**Preguntas típicas:**  
+**Preguntas:**  
 1. ¿$57 \, L \, 53$?  
    - **No**, porque $57 > 53$  
 2. ¿$- \sqrt{17} \, L \, -\sqrt{14}$?  

@@ -11,6 +11,8 @@ Contenido:
     - [[Introducción Geométrica (Vectores)]]
     - [[Clasificación de Vectores]]
     - [[Operaciones con Vectores]]
+    - [[Producto Escalar (Punto)]]
+    - [[V. Paralelos y V. Ortogonales]]
     - [[Ángulos directores]]
     - [[Producto vectorial o producto cruz]]
     - [[Producto mixto]] 
