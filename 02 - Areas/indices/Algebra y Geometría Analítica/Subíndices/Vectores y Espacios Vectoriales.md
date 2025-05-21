@@ -11,14 +11,13 @@ Contenido:
     - [[Introducción Geométrica (Vectores)]]
     - [[Clasificación de Vectores]]
     - [[Operaciones con Vectores]]
-    - [[Vectores en R3 y Rn]]
     - [[Ángulos directores]]
     - [[Producto vectorial o producto cruz]]
     - [[Producto mixto]] 
     - [[Interpretación Geométrica]]
-    - [[Rectas en R3]] 
+    - [[RECTAS EN R³]] 
     - [[Proyección Ortogonal]] 
-	- [[Planos en R3]] 
+	- [[Planos en R³]] 
 	- [[Operaciones en R²]]
 
 
