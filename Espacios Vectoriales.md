@@ -8,6 +8,7 @@ tags: []
 # Espacios Vectoriales
 Contenido:
     - [[Introducción (Espacios Vectoriales)]]
+    - [[Subespacios Vectoriales + Triviales]]
     - [[Combinación Lineal]]
     - [[Espacio Generado]]
     - [[Independencia Lineal]]

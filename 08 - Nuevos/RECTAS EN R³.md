@@ -4,7 +4,7 @@ y es paralela al vector no nulo $v=(a,b,c)$. La recta *l* contiene al punto $P\l
 Además, por definición de suma de vectores, tenemos que $\overrightarrow{OP} = \overrightarrow{OP_0} + \overrightarrow{P_0P}$ o que $\overrightarrow{P_0P} = \overrightarrow{OP} - \overrightarrow{OP_0}$
 
 
-![[Pasted image 20250511163637.png]]
+![[Rectas en R³.png]]
 
 De donde obtenemos que la ecuación vectorial (o paramétrica vectorial) de una recta $l$ en 𝑅3 es:  $$\overrightarrow{OP} = \overrightarrow{OP_0} + t \cdot \overrightarrow{P_0P}, \quad t \in \mathbb{R}$$$$(x,y,z)=\left( x_0, y_0, z_0 \right) + t \cdot \left( v_1, v_2, v_3 \right),\quad t \in \mathbb{R}$$
 donde $P_0$ es un punto conocido de la recta y $v$ es el ***vector director*** paralelo a la recta $l$ 
