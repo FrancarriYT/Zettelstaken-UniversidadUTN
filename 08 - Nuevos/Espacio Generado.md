@@ -1,3 +1,12 @@
+---
+date: 2025-05-25T19:40
+Status: 
+tags: []
+---
+**Etiquetas**: [[Espacios Vectoriales]]
+
+# Espacio Generado
+
 ## Propiedad
 Si $v_1, v_2, ... v_k$ son vectores en un espacio vectorial $V$, entonces: 
 ***a)*** El conjunto $W$ de todas las combinaciones lineales de $v_1, v_2, ... v_k$ es un subespacio de $V$.
@@ -40,3 +49,8 @@ El problema se reduce entonces a determinar si este sistema es compatible para t
 ## Propiedad
 Si $S= \{v_1, v_2, \dots, v_k\}$ y $S’= \{w_1, w_2, \dots, w_k\}$ son dos conjuntos de vectores en un espacio vectorial $V$, entonces $$𝑔𝑒𝑛\{v_1, v_2, \dots, v_k\}=𝑔𝑒𝑛\{w_1, w_2, \dots, w_k\}$$
 si y solo si todo vector en $S$ es una combinación lineal de los vectores en $S’$ y, recíprocamente, todo vector en $S’$ es una combinación lineal de los vectores en $S$.
+
+---
+#### Vease también o relacionado
+
+#### Referencias
