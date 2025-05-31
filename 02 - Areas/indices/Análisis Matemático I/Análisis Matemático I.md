@@ -32,10 +32,13 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 ## Unidad 4: Aplicaciones del Cálculo Diferencial
 - **Concepto clave**: Extremos relativos, teoremas del valor medio y optimización.
 - Contenido:
+	- [[Aproximación Lineal de una Función]] 
+	- [[Polinomio de Taylor y polinomio de Mc Laurin]] 
 	- [[Extremos Relativos y Absolutos]]
-	- [[Puntos Críticos]]
-	- [[Criterios para Extremos Relativos]]
+	- [[Puntos Críticos]] 
 	- [[Puntos de Inflexión]]
+	- [[Función Creciente y Decreciente]]
+	- [[Concavidad y Convexidad]] 
 	- [[Teorema de Rolle]]
 	- [[Teorema de Lagrange]]
 	- [[Regla de L'Hôpital]]
