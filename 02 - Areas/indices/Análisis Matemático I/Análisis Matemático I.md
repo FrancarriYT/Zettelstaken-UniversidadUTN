@@ -29,34 +29,10 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 
 ---
 
-## Unidad 4: Aplicaciones del Cálculo Diferencial
-- **Concepto clave**: Extremos relativos, teoremas del valor medio y optimización.
-- Contenido:
-	- [[Aproximación Lineal de una Función]] 
-	- [[Polinomio de Taylor y polinomio de Mc Laurin]] 
-	- [[Extremos Relativos y Absolutos]]
-	- [[Puntos Críticos]] 
-	- [[Puntos de Inflexión]]
-	- [[Función Creciente y Decreciente]]
-	- [[Concavidad y Convexidad]] 
-	- [[Teorema de Rolle]]
-	- [[Teorema de Lagrange]]
-	- [[Regla de L'Hôpital]]
-	- [[Aplicaciones de Optimización]]
-
----
-
 ## Unidad 5: Integrales
 - **Concepto clave**: Integrales indefinidas y definidas, métodos de integración.
 - Contenido:
-	- [[Integral Indefinida]]
-	- [[Tabla de Integrales Inmediatas]]
-	- [[Métodos de Integración: Sustitución, Partes y Fracciones Simples]]
-	- [[Integrales Definidas]]
-	- [[Sumas de Riemann]]
-	- [[Teorema Fundamental del Cálculo]]
-	- [[Regla de Barrow]]
-	- [[Cambio de Variables en Integrales Definidas]]
+	- [[Integrales]]
 
 ---
 
