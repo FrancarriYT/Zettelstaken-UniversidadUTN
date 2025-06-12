@@ -3,7 +3,7 @@ date: 2025-04-27T20:46
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Matrices]]
+  **Etiquetas**: [[Matrices]]
 
 # Matrices Inversibles
 
