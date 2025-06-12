@@ -28,7 +28,12 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 
 
 ---
+## Unidad 4: Aplicaciones del Cálculo Diferencial
+- **Concepto clave**: Aplicaciones de las derivadas, Crecimiento y decrecimiento de una función, puntos críticos, regla de L'Hôpital, Teorema de Lagrangel, teorema del Valor Medio.
+- Contenido:
+- [[Aplicaciones del Cálculo Diferencial]]
 
+--- 
 ## Unidad 5: Integrales
 - **Concepto clave**: Integrales indefinidas y definidas, métodos de integración.
 - Contenido:

@@ -3,7 +3,7 @@ date: 2025-05-26T18:11
 Status: 
 tags: []
 ---
-**Etiquetas**: [[Aproximación Lineal de una Función]]
+ **Etiquetas**: [[Aproximación Lineal de una Función]]
 
 # Polinomio de Taylor y polinomio de Mc Laurin
 
