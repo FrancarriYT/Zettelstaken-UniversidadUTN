@@ -12,7 +12,7 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
 ## Unidad 2: Función Determinante
 - **Concepto clave**: Determinante, menores complementarios, cofactores y inversa de una matriz utilizando determinantes.
 - Contenido:
-[[Función Determinante]]
+- [[Función Determinante]]
 
 ## Unidad 3: Sistema de Ecuaciones Lineales (SEL)
 - **Concepto clave**: La representación, análisis y solución de problemas lineales.
@@ -29,6 +29,9 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
 - **Contenido:** 
 - [[Espacios Vectoriales]]
 
-
+## Unidad 6: Transformaciones Líneales
+- **Concepto clave**: Transformación Lineal, Nucleo e imagen de una transformación lineal y más.
+- **Contenido:** 
+- [[Transformaciones Lineales]]
 
 
