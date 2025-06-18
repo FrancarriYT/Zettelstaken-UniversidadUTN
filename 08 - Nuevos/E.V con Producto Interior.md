@@ -7,7 +7,7 @@ tags: []
 
 # E.V con Producto Interior
 
-Sea $V$ un espacio vectoria. Sean 𝑢, 𝑣, 𝑤 vectores de 𝑉 y k un escalar real. 
+Sea $V$ un espacio vectorial. Sean 𝑢, 𝑣, 𝑤 vectores de 𝑉 y k un escalar real. 
 Se llama $\color{lightblue}\text{Funcion Producto Interior}$ a una función que a cada par de vectores $u$ y $v$ de $V$ le asocia un número real denotado por $<u, v>$ que verifica los siguientes axiomas:
 
 - $A_{1}$: Axioma de simetría: $<u, v>$ = $<v, u>$
@@ -29,9 +29,27 @@ d) $u.u ≥0$ y además $u.u = 0$ si y sólo si $u = 0$.
 #### Propiedades:
 Sea $V$ un E.V con una función producto interior y sean $u$, $v$, $w$ vectores de $V$ y $k$ ∈ $\mathbb{R}$. Entonces se cumple que:
 
-- $<u,0>$ = $0$
-- $<u,v + w>$ = $<u,v> + <u, w>$ (aditividad a derecha)
-- $<u, k. v>$ = $k . <u, v>$ (homogeneidad a la derecha)
+a) $<u,0>$ = $0$
+
+$\color{red}Demostración$
+
+$<u, \overrightarrow{0}>$ = $<\overrightarrow{0}, u>$ = $<0 . v , u>$ = $0 . <v,u>$ = 0
+
+$=_1$ : Por Ax. de Simetria
+$=_2$ : Para cualquier $v$ ∈ $V$, por propiedad de E.V (veremos que 0 sera un escalar k)
+$=_3$ : Por Ax. de Homogeneidad
+(en el $=_4$ veremos que 0 es un k ∈ $\mathbb{R}$ y lo mismo para $<v,u>$)
+
+b) $<u,v + w>$ = $<u,v> + <u, w>$ (aditividad a derecha)
+
+$\color{red}Demostración$
+
+$<u,v+w>$ = $<u+w, u>$ = $<v,u> + <w,u>$ = $<u,v> + <u,w>$ 
+
+
+
+
+c) $<u, k. v>$ = $k . <u, v>$ (homogeneidad a la derecha)
 
 
 
