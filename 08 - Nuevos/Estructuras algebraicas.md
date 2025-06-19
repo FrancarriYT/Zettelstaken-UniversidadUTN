@@ -8,20 +8,25 @@ tags: []
 # Estructuras Algebraicas
 
 ## Operación Binaria 0️⃣1️⃣1️⃣0️⃣
-### Nota: cuando se use $*$ como operación significa que puede ser cualquiera de las mismas (+, -, x, :, etc.)
+### Nota: 
+Cuando se use $*$ como operación significa que puede ser cualquiera de las mismas (+, -, x, :, etc.)
 
-### Definición: En un conjunto no vacío ($A\neq \emptyset$) , A es una función  $*: A\times A \to A$ se escribe $a * b$ (en vez de $* (a,b)$ y cumple con:
+### Definición: 
+En un conjunto no vacío ($A\neq \emptyset$) , A es una función  $*: A\times A \to A$ se escribe $a * b$ (en vez de $* (a,b)$ y cumple con:
 #### -Asociativa: $\forall a,b,c \in A : (a*b)*c=a*(b*c)$ 
 
 #### -Conmutativa: $\forall a,b,c \in A : a*b=b*a$ 
 
 ## Semigrupo
 
-### Definición: Sea $S \neq \emptyset$ y $*$ una operación binaria sobre $S$, el sistema algebraico $(S,*)$ es un $\textcolor{red}{semigrupo}$ si $*$ es asociativa:$$(\forall a,b,c \in S):(a*b)*c=a*(b*c)$$
+### Definición: 
+Sea $S \neq \emptyset$ y $*$ una operación binaria sobre $S$, el sistema algebraico $(S,*)$ es un $\textcolor{red}{semigrupo}$ si $*$ es asociativa:$$(\forall a,b,c \in S):(a*b)*c=a*(b*c)$$
 ## Monoide
-### Definición: Sea $(S,*)$ un semigrupo, si existe el elemento identidad respecto a la operación binaria $*$ sobre $S$, entonces es un $\textcolor{red}{monoide}$ que cumple$$(\forall a,b,c \in S):(a*b)*c=a*(b*c)$$ y $$(\exists e \in S)(\forall a \in S): e*a=a*e=a$$
+### Definición: 
+Sea $(S,*)$ un semigrupo, si existe el elemento identidad respecto a la operación binaria $*$ sobre $S$, entonces es un $\textcolor{red}{monoide}$ que cumple$$(\forall a,b,c \in S):(a*b)*c=a*(b*c)$$ y $$(\exists e \in S)(\forall a \in S): e*a=a*e=a$$
 ## Grupo
-### Definición: Sea $G\neq \emptyset$ y $*$ una operación binaria sobre $G$, el sistema algebraico $(G,*)$ es grupo si cumple:$$(\forall a,b,c \in G):(a*b)*c=a*(b*c)$$$$(\forall a,b,c \in G):(a*b)*c=a*(b*c)$$$$(\forall a \in G)(\exists a^{-1} \in G): a * a^{-1} = a^{-1} * a = e$$
+### Definición: 
+Sea $G\neq \emptyset$ y $*$ una operación binaria sobre $G$, el sistema algebraico $(G,*)$ es grupo si cumple:$$(\forall a,b,c \in G):(a*b)*c=a*(b*c)$$$$(\forall a,b,c \in G):(a*b)*c=a*(b*c)$$$$(\forall a \in G)(\exists a^{-1} \in G): a * a^{-1} = a^{-1} * a = e$$
 ## Particularidades de $(G,*)$ 
 
 Si $(G,*)$ es conmutativo, se le llama abeliano o conmutativo
