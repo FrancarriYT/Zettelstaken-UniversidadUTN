@@ -26,7 +26,7 @@ $A = [[T(v_1)]_{B’} \text{ } \text{ } [T(v_2)]_{B’} \text{ ... } [T(v_n)]_{B
 (La matriz asociada a una T.L con respecto a las bases canónicas en dominio y codominio se llama $\color{lightblue}\text{matriz asociada estándar}$).
 
 
-#### Propiedad
+#### Propiedades:
 
 Sea $T: V → W$ una transformación lineal y sea $A$ la matriz asociada a $T$ con respecto a las bases $B$ en el dominio y $B'$ en el codominio.
 

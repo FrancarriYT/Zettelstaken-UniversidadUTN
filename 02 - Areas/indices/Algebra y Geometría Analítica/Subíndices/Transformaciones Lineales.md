@@ -14,6 +14,10 @@ Contenidos:
 - [[Núcleo e Imagen de una TL]]
 - [[T. de la Dim. y Clasificaciones de T.L]]
 - [[Matriz Asociada a una TL]]
+- [[Cambio de Base]]
+- [[Matriz Semejante]]
+- [[Transformaciones Geométricas]]
+- [[Transformación Lineal Rotación]]
 
 ---
 #### Vease también o relacionado
