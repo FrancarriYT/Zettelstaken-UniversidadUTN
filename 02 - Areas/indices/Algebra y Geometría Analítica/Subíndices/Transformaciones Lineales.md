@@ -9,7 +9,11 @@ tags: []
 
 Contenidos:
 - [[Definición de Transformación Lineal]]
+- [[T.L Identidad, Nula y Matricial]]
 - [[Propiedades de la Transformaciones Lineales]]
+- [[Núcleo e Imagen de una TL]]
+- [[T. de la Dim. y Clasificaciones de T.L]]
+- [[Matriz Asociada a una TL]]
 
 ---
 #### Vease también o relacionado

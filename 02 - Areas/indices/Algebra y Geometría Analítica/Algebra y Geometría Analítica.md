@@ -25,7 +25,7 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
 - [[Vectores y Espacios Vectoriales]]
 
 ## Unidad 5: Espacios Vectoriales
-- **Concepto clave**: Producto escalar, vectorial y mixto, Ortogonalidad. Rectas y planos
+- **Concepto clave**: Combinación Lineal, Espacio generado, Base. Producto Interior.
 - **Contenido:** 
 - [[Espacios Vectoriales]]
 
