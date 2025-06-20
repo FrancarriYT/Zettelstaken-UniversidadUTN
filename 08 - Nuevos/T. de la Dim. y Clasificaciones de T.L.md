@@ -35,6 +35,7 @@ Sea $T: V → W$ una transformación lineal.
 
 - Se dice que $T$ es un $\color{lightblue}automorfismo$ si $T$ es un endomorfismo biyectivo.
 
+- Se dice que $T$ es un $\color{lightblue}homomorfismo$ si $T$ es simplemente una Transformación Lineal.
 
 
 
