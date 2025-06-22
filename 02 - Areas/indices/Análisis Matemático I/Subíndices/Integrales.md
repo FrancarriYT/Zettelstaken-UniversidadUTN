@@ -12,6 +12,10 @@ Contenido:
 	- [[El problema del Área y la Suma De Riemman]]
 	- [[Integral Definida]]
 	- [[Propiedades de la Integración Definida]]
+	- [[Teorema Fundamental del Cálculo]]
+	- [[La Derivación y la Integración como Procesos Inversos]]
+	- [[Integrales Indefinidas]]
+	- [[Regla de la Sustitución]]
 	  
 ---
 #### Vease también o relacionado

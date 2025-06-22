@@ -70,3 +70,5 @@ tags: []
 
 #### Referencias
 - [[Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed]] (4.9)
+
+

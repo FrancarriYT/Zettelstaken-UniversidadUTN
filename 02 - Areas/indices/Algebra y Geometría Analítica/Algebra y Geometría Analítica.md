@@ -34,4 +34,7 @@ El Álgebra y la Geometría Analítica son disciplinas fundamentales en la forma
 - **Contenido:** 
 - [[Transformaciones Lineales]]
 
-
+## Unidad 7: Valores Propios
+- **Concepto clave**: Valores propios de un vector, Diagonalización.
+- **Contenido:** 
+- [[EigenVectores o Valores Propios]]
