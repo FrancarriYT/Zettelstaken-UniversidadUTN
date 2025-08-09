@@ -79,8 +79,8 @@ El Análisis Matemático es una disciplina fundamental en la formación de ingen
 - [[TP 8: Aplicaciones del Cálculo Integral]]
 - [[TP 9: Sucesiones, Series y Series de Potencias]]
 
----
 
+---
 ## Bibliografía
 - Bibliografía Obligatoria
 	- [[Stewart, James. Cálculo de una variable. Trascendentes tempranas. 7ª Ed]].
