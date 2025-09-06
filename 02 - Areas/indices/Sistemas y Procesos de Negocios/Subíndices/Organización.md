@@ -5,10 +5,12 @@ tags: []
 ---
 **Etiquetas**: [[Sistemas y Procesos de Negocios]]
 
-# Organigramas
+# Organización
 
 Contenidos: 
-- [[Organización]]
+- [[Organización (Def.)]]
+- [[Sistemas]]
+- [[Recursos organizacionales]]
 - [[Empresa]]
 - [[Administración y Proceso Administrativo]]
 

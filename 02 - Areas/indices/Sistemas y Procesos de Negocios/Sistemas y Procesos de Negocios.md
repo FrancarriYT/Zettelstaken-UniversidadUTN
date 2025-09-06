@@ -2,4 +2,4 @@
 
 ## Unidad 1
 Contenido: 
-- [[Organigramas]]
+- [[02 - Areas/indices/Sistemas y Procesos de Negocios/Subíndices/Organización]]
