@@ -1,4 +1,4 @@
-5Lógica y Estructuras Discretas es una materia de la UTN en ingeniería en Sistemas de información que introduce conceptos de lógica matemática, teoría de conjuntos, relaciones, combinatoria, grafos y algoritmos. Su objetivo es desarrollar el pensamiento lógico y formal, fundamentales para la informática y la resolución de problemas en ingeniería en sistemas de información.
+Lógica y Estructuras Discretas es una materia de la UTN en ingeniería en Sistemas de información que introduce conceptos de lógica matemática, teoría de conjuntos, relaciones, combinatoria, grafos y algoritmos. Su objetivo es desarrollar el pensamiento lógico y formal, fundamentales para la informática y la resolución de problemas en ingeniería en sistemas de información.
 
 ## Unidad 1
 Contenido: 
