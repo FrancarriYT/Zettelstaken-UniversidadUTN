@@ -5,6 +5,26 @@ tags: []
 ---
 **Etiquetas**: [[02 - Areas/indices/Sistemas y Procesos de Negocios/Subíndices/Organización]]
 
+---
+## La organización como sistema social
+
+Existen diferentes concepciones de la organización en el pensamiento administrativo tradicional.
+
+. $\color{lightblue}\text{Enfoque institucionalista}$: “La organización es el conj. de relaciones entre todos los miembros”
+. $\color{lightblue}\text{Enfoque instrumental (o mecanicista)}$: “La organización es un instrumento donde los recursos humanos y materiales son piezas intercambiables.”
+. $\color{lightblue}\text{Enfoque evolucista (o biologicista)}$: “La organización es como un organismo viviente que se adapta a las exigencias del contexto.”
+(dato, evolucista e instrumental son opuestas una de la otra)
+
+Para otros es un sistema de cultura compartida. Este es el enfoque basado en la cultura que forman sus miembros al compartir creencias, valores, principios, ceremonias, etc.
+
+(las organizaciones basadas en los fines están en la sección de [[Objetivos]])
+
+Esquematización:
+
+![[Organizacion como sistema social.png]]
+
+---
+
 # Sistemas
 (Leer antes “La organización como sistema social”, esa es la sección social)
 
@@ -25,7 +45,7 @@ c) Salidas o outputs: productos o resultados que el sistema devuelve al ambiente
 ![[Elementos de funcionamiento de un sistema.png]]
 
 
-## Limites
+## Limites del sistema
 
 ¿Cómo se establecen los limites de un sistema?
 En funcion de dos aspectos:
