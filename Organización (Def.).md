@@ -19,6 +19,7 @@ Ejemplos:
 . Obras sociales
 . Bancos
 . Empresas en general
+![[Organización.png]]
 
 Características (elementos):
 . Objetivos y metas
