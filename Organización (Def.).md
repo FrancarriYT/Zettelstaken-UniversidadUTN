@@ -30,12 +30,10 @@ Características (elementos):
 . Posee elementos relacionados
 . Complejidad
 
-Estas ultimas nos dejan la frase “La organización como sistema”
+Estas ultimas nos dejan la frase “La organización como sistema”  
 
 
-
-
-
+             
 ---
 #### Vease también o relacionado
 
