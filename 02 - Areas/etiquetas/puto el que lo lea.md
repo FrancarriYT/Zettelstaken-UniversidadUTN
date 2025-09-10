@@ -1,0 +1,1 @@
+hagan un puto obsidian de fisica @tizi
