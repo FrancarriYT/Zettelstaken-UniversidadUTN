@@ -7,7 +7,7 @@ tags: []
 
 # Organización
 
-Conjunto de personas que cooperan entre si para alcanzar un fin común. (Def. breve, no definitiva)
+Conjunto de personas que cooperan entre si para alcanzar un fin común. (Def. breve, no definitiva). 
 
 Ejemplos:
 . Hospitales
