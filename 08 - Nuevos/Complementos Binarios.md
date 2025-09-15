@@ -10,17 +10,17 @@ tags: []
 
 Para un número binario con **m bits enteros** y **k bits fraccionarios**:
 
-| Tipo | Expresión | Observación |
-|---|---|---|
+| Tipo                     | Expresión                         | Observación             |
+| ------------------------ | --------------------------------- | ----------------------- |
 | **Complemento a 1** (C1) | $\boxed{C_1(N)=2^{\,m}-N-2^{-k}}$ | Invertir todos los bits |
-| **Complemento a 2** (C2) | $\boxed{C_2(N)=2^{\,m}-N}$ | C1 + 1 |
+| **Complemento a 2** (C2) | $\boxed{C_2(N)=2^{\,m}-N}$        | C1 + 1                  |
 
 ### Método rápido en binario puro (sin fracción)
 
-| Acción | Complemento a 1 | Complemento a 2 |
-|---|---|---|
-| Paso 1 | **$\textcolor{Green}{\text{Invertir bits}}$** (0 ↔ 1) | **$\textcolor{Green}{\text{Invertir bits}}$** |
-| Paso 2 | — | **$\textcolor{Red}{\text{Sumar 1}}$** al resultado |
+| Acción | Complemento a 1                                       | Complemento a 2                                    |
+| ------ | ----------------------------------------------------- | -------------------------------------------------- |
+| Paso 1 | **$\textcolor{Green}{\text{Invertir bits}}$** (0 ↔ 1) | **$\textcolor{Green}{\text{Invertir bits}}$**      |
+| Paso 2 | —                                                     | **$\textcolor{Red}{\text{Sumar 1}}$** al resultado |
 
 ### Ejemplo concreto  
 Convertir **$\textcolor{Blue}{10011}$** (5 bits):
