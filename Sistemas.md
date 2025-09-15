@@ -10,14 +10,24 @@ tags: []
 
 Existen diferentes concepciones de la organización en el pensamiento administrativo tradicional.
 
-. $\color{lightblue}\text{Enfoque institucionalista}$: “La organización es el conj. de relaciones entre todos los miembros”
-. $\color{lightblue}\text{Enfoque instrumental (o mecanicista)}$: “La organización es un instrumento donde los recursos humanos y materiales son piezas intercambiables.”
-. $\color{lightblue}\text{Enfoque evolucista (o biologicista)}$: “La organización es como un organismo viviente que se adapta a las exigencias del contexto.”
-(dato, evolucista e instrumental son opuestas una de la otra)
+$\color{lightblue}\text{. Enfoque institucionalista}$: “La organización es el conj. de relaciones entre todos los miembros”
+$\color{lightblue}\text{. Enfoque instrumental (o mecanicista)}$: “La organización es un instrumento donde los recursos humanos y materiales son piezas intercambiables.”
+$\color{lightblue}\text{. Enfoque evolucista (o biologicista)}$: “La organización es como un organismo viviente que se adapta a las exigencias del contexto.”
+(evolucista e instrumental son opuestas una de la otra)
 
 Para otros es un sistema de cultura compartida. Este es el enfoque basado en la cultura que forman sus miembros al compartir creencias, valores, principios, ceremonias, etc.
 
-(las organizaciones basadas en los fines están en la sección de [[Objetivos]])
+Algunos autores suponen que las organizaciones deben dividirse entre:
+(Objetivos en base a los fines) 
+
+| Con fines de lucro    | Sin fines de lucro        |
+| --------------------- | ------------------------- |
+| $\text{Comerciales}$  | $\text{Culturales}$       |
+| $\text{Financieras}$  | $\text{Religiosas}$       |
+| $\text{Industriales}$ | $\text{Asistenciales}$    |
+| $\text{De servicios}$ | $\text{De beneficiencia}$ |
+| $\text{Otras}$        | $\text{Otras}$            |
+
 
 Esquematización:
 
@@ -32,8 +42,8 @@ Unidad compleja formada por muchas partes, diferentes entre sí, que están inte
 
 Características (elementos):
 . Partes que lo integran
-. Holismo: es un todo en funcionamiento y los cambios en una parte afectan a todo el sistema.
-. Sinergia: efecto interactivo de la partes en el funcionamiento del sistema. La suma de las partes trabajando juntas es mayor que la suma de las partes trabajando separadas.
+. $\color{lightblue}\text{Holismo}$: es un todo en funcionamiento y los cambios en una parte afectan a todo el sistema.
+. $\color{lightblue}\text{Sinergia}$: efecto interactivo de la partes en el funcionamiento del sistema. La suma de las partes trabajando juntas es mayor que la suma de las partes trabajando separadas.
 . Objetivo que lo impulsa.
 
 ## Funcionamiento del sistema
@@ -55,7 +65,8 @@ Así, podemos decir que todo lo que está fuera del sistema constituye su ambien
 
 ![[Limites del sistema.png]]
 
-Los sistemas, debido a su complejidad, pueden dividirse en $\color{pink}\text{sistemas menores}$ o $\color{pink}\text{subsistemas}$. Los subsistemas tienen, a su vez, objetivos y funciones precisas, relacionándose con el resto de los subsistemas del mismo sistema por medio de entradas y salidas. 
+Los sistemas, debido a su complejidad, pueden dividirse en $\color{pink}\text{sistemas menores}$ o $\color{pink}\text{subsistemas}$. 
+Los subsistemas tienen, a su vez, objetivos y funciones precisas, relacionándose con el resto de los subsistemas del mismo sistema por medio de entradas y salidas. 
 Por definición, ningún subsistema se relaciona con sistemas distintos al suyo, salvo en el caso de los subsistemas de borde, en los que algunas de sus entradas y salidas son también las entradas y salidas del sistema del cual forman parte.
 
 ![[Sistemas y Subsistemas.png]]
