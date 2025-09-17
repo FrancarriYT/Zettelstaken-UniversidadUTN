@@ -6,7 +6,9 @@ tags: []
 **Etiquetas**: [[
 
 # Física I
- 
+
+### Laboratorios
+- [[Laboratorios De Física I]]
 
 ---
 #### Vease también o relacionado
