@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "🌡",
+      "🧑‍🏭",
       "🔎",
       "👯",
-      "LiBinary",
-      "BoBxMoney",
-      "🍆"
+      "LiBinary"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [
@@ -98,5 +98,7 @@
   "03 - Recursos/Videos/Video. (208) Earl Nightingale - How to Master the Basic Fundamentals of Life and Success.md": "🍆",
   "08 - Nuevos/Costo.md": "BoBxMoney",
   "02 - Areas/indices/Arquitectura de las Computadoras/Subíndices/Representación Numérica y Codificación.md": "LiBinary",
-  "02 - Areas/indices/Física I/Subíndices/Laboratorios De Física I.md": "🔎"
+  "02 - Areas/indices/Física I/Subíndices/Laboratorios De Física I.md": "🔎",
+  "02 - Areas/indices/Física I/Subíndices/Trabajo y Energía.md": "🧑‍🏭",
+  "02 - Areas/indices/Física I/Subíndices/Magnitudes y Unidades.md": "🌡"
 }
