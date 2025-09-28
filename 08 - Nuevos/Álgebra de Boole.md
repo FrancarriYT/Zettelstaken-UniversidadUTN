@@ -91,7 +91,7 @@ Sea B un álgebra booleana, entonces para cualesquiera a, b ∈ B se cumple:
 - $Reflexiva$
     $\forall a \in B: \ a \preceq a \quad \text{ya que por idempotencia } a \land a = a$
 
-- $Anticimetrica$
+- $Antisimétrica$
     ![[ordenalgebradeboole1.jpeg]]
 
 - $Transitiva$ 
