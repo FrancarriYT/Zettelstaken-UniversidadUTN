@@ -20,7 +20,7 @@ Estas técnicas nos proporcionan herramientas y métodos para visualizar, estruc
 
 Existen dos técnicas principales y altamente efectivas para representar y planificar la lógica de un programa:
 
-### 1. Diagrama de Flujos (o Organigrama)
+### 1. Diagrama de Flujos u Organigrama
 ![[DiagramaDeFlujo-2.png]]
 Imagina que estás dibujando un **mapa detallado** de cómo funcionará tu programa. Eso es un diagrama de flujos . Es una **técnica gráfica** que utiliza **símbolos estandarizados** (como rectángulos para acciones, rombos para decisiones, círculos para conectores y flechas para indicar la dirección del flujo) para representar las operaciones, las decisiones que se toman y el camino que seguirá el control del programa.
 

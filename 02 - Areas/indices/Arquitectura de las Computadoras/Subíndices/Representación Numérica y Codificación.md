@@ -20,6 +20,10 @@ Contenido:
 - [[Suma y Resta en Punto Flotante]]
 - [[]]
 - [[Multiplicación y División Punto Flotante]] (pendiente)
+
+- [[Códigos Detectores de Errores]]
+- [[Bits de Paridad]]
+- [[Código de Hamming]]
 ---
 #### Vease también o relacionado
 
